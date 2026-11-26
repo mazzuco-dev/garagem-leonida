@@ -18329,11 +18329,14 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-calder-cb69"
+      ],
       "sourceIds": [
         "ficha-calder",
         "referencia-calder-cb69",
-        "galeria-real-horizon-pc60"
+        "galeria-real-horizon-pc60",
+        "fonte-ref-foto-calder-cb69"
       ],
       "status": "published"
     },
@@ -18425,11 +18428,14 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-calder-torlan"
+      ],
       "sourceIds": [
         "ficha-torlan",
         "referencia-calder-torlan",
-        "galeria-real-azimut-atlantis-45"
+        "galeria-real-azimut-atlantis-45",
+        "fonte-ref-foto-calder-torlan"
       ],
       "status": "published"
     },
@@ -18669,10 +18675,13 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-crest-kayaks-kayak"
+      ],
       "sourceIds": [
         "ficha-kayak",
-        "galeria-real-crescent-ultralite"
+        "galeria-real-crescent-ultralite",
+        "fonte-ref-foto-crest-kayaks-kayak"
       ],
       "status": "published"
     },
@@ -19257,11 +19266,14 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-del-perro-erode"
+      ],
       "sourceIds": [
         "ficha-erode",
         "referencia-del-perro-erode",
-        "galeria-real-crestline-rs-75-50"
+        "galeria-real-crestline-rs-75-50",
+        "fonte-ref-foto-del-perro-erode"
       ],
       "status": "published"
     },
@@ -22175,12 +22187,15 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-shitzu-squalo"
+      ],
       "sourceIds": [
         "ficha-squalo",
         "referencia-shitzu-squalo",
         "gtabase-shitzu-squalo",
-        "galeria-real-chris-craft-stinger"
+        "galeria-real-chris-craft-stinger",
+        "fonte-ref-foto-shitzu-squalo"
       ],
       "status": "published"
     },
@@ -23510,12 +23525,15 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-willard-95-trotter"
+      ],
       "sourceIds": [
         "ficha-trotter",
         "referencia-willard-95-trotter",
         "gtabase-willard-95-trotter",
-        "galeria-real-rexhall-rose-air"
+        "galeria-real-rexhall-rose-air",
+        "fonte-ref-foto-willard-95-trotter"
       ],
       "status": "published"
     },
@@ -25559,11 +25577,14 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-calder-torlan"
+      ],
       "sourceIds": [
         "ficha-torlan",
         "referencia-calder-torlan",
-        "galeria-real-azimut-atlantis-45"
+        "galeria-real-azimut-atlantis-45",
+        "fonte-ref-foto-calder-torlan"
       ],
       "status": "published"
     },
@@ -25656,11 +25677,14 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-calder-cb69"
+      ],
       "sourceIds": [
         "ficha-calder",
         "referencia-calder-cb69",
-        "galeria-real-horizon-pc60"
+        "galeria-real-horizon-pc60",
+        "fonte-ref-foto-calder-cb69"
       ],
       "status": "published"
     },
@@ -26722,11 +26746,14 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-del-perro-erode"
+      ],
       "sourceIds": [
         "ficha-erode",
         "referencia-del-perro-erode",
-        "galeria-real-crestline-rs-75-50"
+        "galeria-real-crestline-rs-75-50",
+        "fonte-ref-foto-del-perro-erode"
       ],
       "status": "published"
     },
@@ -26753,11 +26780,14 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-del-perro-erode"
+      ],
       "sourceIds": [
         "ficha-erode",
         "referencia-del-perro-erode",
-        "galeria-real-crestline-rs-75-50"
+        "galeria-real-crestline-rs-75-50",
+        "fonte-ref-foto-del-perro-erode"
       ],
       "status": "published"
     },
@@ -30679,12 +30709,15 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-shitzu-squalo"
+      ],
       "sourceIds": [
         "ficha-squalo",
         "referencia-shitzu-squalo",
         "gtabase-shitzu-squalo",
-        "galeria-real-chris-craft-stinger"
+        "galeria-real-chris-craft-stinger",
+        "fonte-ref-foto-shitzu-squalo"
       ],
       "status": "published"
     },
@@ -30711,12 +30744,15 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-shitzu-squalo"
+      ],
       "sourceIds": [
         "ficha-squalo",
         "referencia-shitzu-squalo",
         "gtabase-shitzu-squalo",
-        "galeria-real-chris-craft-stinger"
+        "galeria-real-chris-craft-stinger",
+        "fonte-ref-foto-shitzu-squalo"
       ],
       "status": "published"
     },
@@ -30743,12 +30779,15 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-shitzu-squalo"
+      ],
       "sourceIds": [
         "ficha-squalo",
         "referencia-shitzu-squalo",
         "gtabase-shitzu-squalo",
-        "galeria-real-chris-craft-stinger"
+        "galeria-real-chris-craft-stinger",
+        "fonte-ref-foto-shitzu-squalo"
       ],
       "status": "published"
     },
@@ -46470,6 +46509,54 @@
       "title": "GTA VI Explorer · '95 Trotter",
       "url": "https://six.mics.dev/vehicles/95-trotter",
       "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-calder-cb69",
+      "type": "Fotografia",
+      "title": "Só no Relax no Horizon Power Catamarans PC60 Open Flybridge",
+      "url": "https://www.youtube.com/watch?v=zftJVahPMtk&t=14s",
+      "locator": "Mundo Mar TV Show · CC BY · https://support.google.com/youtube/answer/2797468 · Fotograma em 0:14, convertido para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-calder-torlan",
+      "type": "Fotografia",
+      "title": "Azimut Atlantis 43 a la venta en Cancún México",
+      "url": "https://www.youtube.com/watch?v=weBs0vXq7Dk&t=150s",
+      "locator": "YACHTCANCUN.COM · CC BY · https://support.google.com/youtube/answer/2797468 · Fotograma em 2:30, convertido para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-crest-kayaks-kayak",
+      "type": "Fotografia",
+      "title": "Kayak Crescent Crew Review, te explico los detalles!!!",
+      "url": "https://www.youtube.com/watch?v=pukv-4xp17o&t=8s",
+      "locator": "Del Pepino Adventures · CC BY · https://support.google.com/youtube/answer/2797468 · Fotograma em 0:08, convertido para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-del-perro-erode",
+      "type": "Fotografia",
+      "title": "6 NOUVEAUX DJI AVINOX E-BIKES ! (Exclu depuis l'Eurobike !)",
+      "url": "https://www.youtube.com/watch?v=76YEoTEW3Vs&t=140s",
+      "locator": "Aurélien Fontenoy · CC BY · https://support.google.com/youtube/answer/2797468 · Fotograma em 2:20, convertido para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-willard-95-trotter",
+      "type": "Fotografia",
+      "title": "1998 Rexhall Aerbus",
+      "url": "https://www.youtube.com/watch?v=DOYK2n_w-5Q&t=0s",
+      "locator": "Gander RV of North Ocala · CC BY · https://support.google.com/youtube/answer/2797468 · Fotograma em 0:00, convertido para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-shitzu-squalo",
+      "type": "Fotografia",
+      "title": "1985 Chris Craft Stinger 260 SL Limited For Sale by BoatPro in Knoxville, TN.",
+      "url": "https://www.flickr.com/photos/boatpro_knoxville/16372564206/",
+      "locator": "BoatPro Knoxville · CC BY-NC-SA 2.0 · https://creativecommons.org/licenses/by-nc-sa/2.0/ · Conversão para WebP sob a mesma licença",
+      "checkedAt": "2026-11-26"
     }
   ],
   "assets": [
@@ -54644,6 +54731,66 @@
       "credit": "aldenjewell",
       "usageBasis": "CC BY 2.0",
       "sourceId": "fonte-ref-foto-willard-92-grouse"
+    },
+    {
+      "id": "ref-foto-calder-cb69",
+      "path": "/media/marcas/calder/comparacoes/horizon_pc60_open_flybridge.webp",
+      "alt": "Horizon PC60 Open Flybridge, com o posto de comando superior aberto.",
+      "caption": "Horizon PC60 Open Flybridge, com o posto de comando superior aberto.",
+      "kind": "Fotografia",
+      "credit": "Mundo Mar TV Show",
+      "usageBasis": "CC BY",
+      "sourceId": "fonte-ref-foto-calder-cb69"
+    },
+    {
+      "id": "ref-foto-calder-torlan",
+      "path": "/media/marcas/calder/comparacoes/azimut_atlantis_43_2018.webp",
+      "alt": "Azimut Atlantis 43 de 2018, modelo que antecedeu o Atlantis 45 na mesma série.",
+      "caption": "Azimut Atlantis 43 de 2018, modelo que antecedeu o Atlantis 45 na mesma série.",
+      "kind": "Fotografia",
+      "credit": "YACHTCANCUN.COM",
+      "usageBasis": "CC BY",
+      "sourceId": "fonte-ref-foto-calder-torlan"
+    },
+    {
+      "id": "ref-foto-crest-kayaks-kayak",
+      "path": "/media/marcas/crest-kayaks/comparacoes/crescent_crew.webp",
+      "alt": "Crescent CREW, caiaque de convés aberto com dois assentos. O UltraLite usado na comparação é individual.",
+      "caption": "Crescent CREW, caiaque de convés aberto com dois assentos. O UltraLite usado na comparação é individual.",
+      "kind": "Fotografia",
+      "credit": "Del Pepino Adventures",
+      "usageBasis": "CC BY",
+      "sourceId": "fonte-ref-foto-crest-kayaks-kayak"
+    },
+    {
+      "id": "ref-foto-del-perro-erode",
+      "path": "/media/marcas/del-perro/comparacoes/crestline_rs_181_spectre_edition.webp",
+      "alt": "Crestline RS 181 Spectre Edition, da linha RS de mountain bikes elétricas, exposta na Eurobike 2025.",
+      "caption": "Crestline RS 181 Spectre Edition, da linha RS de mountain bikes elétricas, exposta na Eurobike 2025.",
+      "kind": "Fotografia",
+      "credit": "Aurélien Fontenoy",
+      "usageBasis": "CC BY",
+      "sourceId": "fonte-ref-foto-del-perro-erode"
+    },
+    {
+      "id": "ref-foto-willard-95-trotter",
+      "path": "/media/marcas/willard/comparacoes/rexhall_aerbus_1998.webp",
+      "alt": "Rexhall Aerbus de 1998, outro motorhome integral da fabricante do Rose Air.",
+      "caption": "Rexhall Aerbus de 1998, outro motorhome integral da fabricante do Rose Air.",
+      "kind": "Fotografia",
+      "credit": "Gander RV of North Ocala",
+      "usageBasis": "CC BY",
+      "sourceId": "fonte-ref-foto-willard-95-trotter"
+    },
+    {
+      "id": "ref-foto-shitzu-squalo",
+      "path": "/media/marcas/shitzu/comparacoes/chris_craft_stinger_260_sl_limited_1985.webp",
+      "alt": "Chris-Craft Stinger 260 SL Limited de 1985. A referência do Squalo é a Stinger 390 X.",
+      "caption": "Chris-Craft Stinger 260 SL Limited de 1985. A referência do Squalo é a Stinger 390 X.",
+      "kind": "Fotografia",
+      "credit": "BoatPro Knoxville",
+      "usageBasis": "CC BY-NC-SA 2.0",
+      "sourceId": "fonte-ref-foto-shitzu-squalo"
     }
   ]
 }
