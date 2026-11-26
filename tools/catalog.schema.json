@@ -249,7 +249,7 @@
             "minLength": 1
           },
           "confidence": {
-            "enum": ["possible", "strong", "official"]
+            "enum": ["possible", "strong", "official", "analogue"]
           },
           "observations": {
             "type": "array",
@@ -355,7 +355,7 @@
           },
           "path": {
             "type": "string",
-            "pattern": "^/media/marcas/[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9_-]+\\.webp$"
+            "pattern": "^/media/marcas/[a-z0-9]+(-[a-z0-9]+)*/(comparacoes/)?[a-z0-9_-]+\\.webp$"
           },
           "alt": {
             "type": "string",

@@ -30,6 +30,7 @@ export class DetailPage {
       )!,
     })) ?? [];
   readonly labels: Record<string, string> = {
+    analogue: 'Referência visual',
     possible: 'Possível inspiração',
     strong: 'Inspiração forte',
     official: 'Oficial',

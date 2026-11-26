@@ -49,12 +49,12 @@ if (origin) {
   const objects = await Promise.all(
     assets.map(async (asset) => {
       const match =
-        /^\/media\/marcas\/([a-z0-9]+(?:-[a-z0-9]+)*)\/([a-z0-9]+(?:[_-][a-z0-9]+)*)\.webp$/.exec(
+        /^\/media\/marcas\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(comparacoes\/)?([a-z0-9]+(?:[_-][a-z0-9]+)*)\.webp$/.exec(
           asset.path,
         );
       assert(match, 'Caminho WebP inválido: ' + asset.path);
       const folder = match[1].replaceAll('-', '_');
-      const filename = match[2].replaceAll('-', '_') + '.webp';
+      const filename = (match[2] ?? '') + match[3].replaceAll('-', '_') + '.webp';
       const key = 'garagem-leonida/' + folder + '/' + filename;
       assert(!keys.has(key), 'Chave duplicada: ' + key);
       keys.add(key);
