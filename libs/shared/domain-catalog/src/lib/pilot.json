@@ -18380,11 +18380,14 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-calder-marquis"
+      ],
       "sourceIds": [
         "ficha-marquis",
         "referencia-calder-marquis",
-        "galeria-real-adjutor-iate-a-vela"
+        "galeria-real-adjutor-iate-a-vela",
+        "fonte-ref-foto-calder-marquis"
       ],
       "status": "published"
     },
@@ -46557,6 +46560,14 @@
       "url": "https://www.flickr.com/photos/boatpro_knoxville/16372564206/",
       "locator": "BoatPro Knoxville · CC BY-NC-SA 2.0 · https://creativecommons.org/licenses/by-nc-sa/2.0/ · Conversão para WebP sob a mesma licença",
       "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-calder-marquis",
+      "type": "Fotografia",
+      "title": "Yachting Developments · Cygnus Montanus delivered",
+      "url": "https://www.charterworld.com/news/pr-cygnus-montanus-delivered-owners",
+      "locator": "Matt Crawford / Yachting Developments · Foto de divulgação do estaleiro · Foto externa creditada a Matt Crawford no comunicado de entrega do Cygnus Montanus · Conversão para WebP",
+      "checkedAt": "2026-11-26"
     }
   ],
   "assets": [
@@ -54791,6 +54802,16 @@
       "credit": "BoatPro Knoxville",
       "usageBasis": "CC BY-NC-SA 2.0",
       "sourceId": "fonte-ref-foto-shitzu-squalo"
+    },
+    {
+      "id": "ref-foto-calder-marquis",
+      "path": "/media/marcas/calder/comparacoes/yachting_developments_cygnus_montanus.webp",
+      "alt": "Cygnus Montanus (2016), veleiro de cruzeiro de 33,83 m da Yachting Developments, com projeto de German Frers. O Adjutor usado como referência mede 25,91 m e foi projetado por Bill Langan.",
+      "caption": "Cygnus Montanus (2016), veleiro de cruzeiro de 33,83 m da Yachting Developments, com projeto de German Frers. O Adjutor usado como referência mede 25,91 m e foi projetado por Bill Langan.",
+      "kind": "Fotografia",
+      "credit": "Matt Crawford / Yachting Developments",
+      "usageBasis": "Foto de divulgação do estaleiro",
+      "sourceId": "fonte-ref-foto-calder-marquis"
     }
   ]
 }
