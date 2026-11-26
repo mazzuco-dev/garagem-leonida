@@ -28,6 +28,7 @@ for (const [collection, records] of Object.entries(catalog)) {
 const links = {
   brandId: 'brands',
   vehicleId: 'vehicles',
+  vehicleAssetId: 'assets',
   variantOfId: 'vehicles',
   realModelId: 'realModels',
   assetIds: 'assets',
@@ -54,6 +55,35 @@ function checkLinks(owner, item) {
 }
 for (const { collection, record } of byId.values()) {
   checkLinks(record, record);
+  if (collection === 'brands' && record.status === 'published') {
+    assert(
+      catalog.vehicles.some(
+        (v) =>
+          v.brandId === record.id &&
+          v.status === 'published' &&
+          v.sourceIds.length > 0,
+      ),
+      'Marca sem veículo publicado com fonte: ' + record.slug,
+    );
+    assert.equal(
+      byId.get(record.logoAssetId)?.record.path,
+      '/media/marcas/' + record.slug + '/logo.webp',
+      'Logo obrigatório na pasta da marca: ' + record.slug,
+    );
+  }
+  if (collection === 'vehicles' && record.status === 'published') {
+    const brand = byId.get(record.brandId).record;
+    assert(record.assetIds.length, 'Veículo sem imagem: ' + record.slug);
+    for (const id of record.assetIds) {
+      const path = byId.get(id).record.path;
+      assert(
+        path.startsWith('/media/marcas/' + brand.slug + '/') &&
+          /^[a-z0-9]+(?:_[a-z0-9]+)*\.webp$/.test(path.split('/').pop()) &&
+          !path.endsWith('/logo.webp'),
+        'Imagem fora do padrão da marca: ' + path,
+      );
+    }
+  }
   if (record.status === 'published' && 'sourceIds' in record)
     assert(record.sourceIds.length, 'Fonte obrigatória: ' + record.id);
   if (collection === 'comparisons') {

@@ -46,6 +46,7 @@ export interface Catalog {
   })[];
   comparisons: (Publication & {
     vehicleId: string;
+    vehicleAssetId?: string;
     realModelId: string;
     confidence: string;
     sourceIds: string[];

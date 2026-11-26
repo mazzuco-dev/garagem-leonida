@@ -45,40 +45,70 @@ if (origin) {
       },
     });
   }
-  for (const asset of assets) {
-    assert(
-      /^\/media\/marcas\/[a-z0-9-]+\/[a-z0-9_-]+\.webp$/.test(asset.path),
-      'Caminho WebP inválido: ' + asset.path,
-    );
-    const body = await readFile(
-      new URL('../apps/web/public' + asset.path, import.meta.url),
-    );
-    const hash = createHash('sha256').update(body).digest('hex').slice(0, 24);
-    const relativePath = asset.path
-      .slice('/media/'.length)
-      .replace(/\.webp$/, '-' + hash + '.webp');
-    const key = 'garagem-leonida/' + relativePath;
-    urls[asset.id] = new URL(key, cdn).href;
-    if (client) {
-      await client.send(
-        new PutObjectCommand({
-          Bucket: process.env.R2_BUCKET,
-          Key: key,
-          Body: body,
-          ContentType: 'image/webp',
-          CacheControl: 'public, max-age=31536000, immutable',
-        }),
+  const keys = new Set();
+  const objects = await Promise.all(
+    assets.map(async (asset) => {
+      const match =
+        /^\/media\/marcas\/([a-z0-9]+(?:-[a-z0-9]+)*)\/([a-z0-9]+(?:[_-][a-z0-9]+)*)\.webp$/.exec(
+          asset.path,
+        );
+      assert(match, 'Caminho WebP inválido: ' + asset.path);
+      const folder = match[1].replaceAll('-', '_');
+      const filename = match[2].replaceAll('-', '_') + '.webp';
+      const key = 'garagem-leonida/' + folder + '/' + filename;
+      assert(!keys.has(key), 'Chave duplicada: ' + key);
+      keys.add(key);
+      const body = await readFile(
+        new URL('../apps/web/public' + asset.path, import.meta.url),
       );
-      const response = await fetch(urls[asset.id], {
-        method: 'HEAD',
-        signal: AbortSignal.timeout(15000),
-      });
-      assert(
-        response.ok &&
-          response.headers.get('content-type')?.startsWith('image/webp'),
-        'Falha de entrega em ' + urls[asset.id],
-      );
+      const hash = createHash('sha256').update(body).digest('hex');
+      const url = new URL(key, cdn);
+      url.searchParams.set('v', hash.slice(0, 24));
+      return { key, body, hash, url: url.href, id: asset.id };
+    }),
+  );
+  for (const obj of objects) urls[obj.id] = obj.url;
+  if (client) {
+    const pending = objects.values();
+    async function publishNext() {
+      for (const { key, body, hash, url } of pending) {
+        try {
+          await client.send(
+            new PutObjectCommand({
+              Bucket: process.env.R2_BUCKET,
+              Key: key,
+              Body: body,
+              ContentType: 'image/webp',
+              CacheControl: 'public, max-age=3600, must-revalidate',
+            }),
+          );
+          const response = await fetch(url, {
+            signal: AbortSignal.timeout(20000),
+          });
+          assert(
+            response.ok &&
+              response.headers.get('content-type')?.startsWith('image/webp'),
+            'CDN HTTP ' + response.status,
+          );
+          const delivered = createHash('sha256')
+            .update(Buffer.from(await response.arrayBuffer()))
+            .digest('hex');
+          assert.equal(delivered, hash, 'Conteúdo divergente no CDN');
+          console.log('Verificado: ' + key);
+        } catch (error) {
+          const status = error.$metadata?.httpStatusCode;
+          throw new Error(
+            'Falha em ' +
+              key +
+              ' (' +
+              (status ? error.name : error.message) +
+              (status ? ' HTTP ' + status : '') +
+              ').',
+          );
+        }
+      }
     }
+    await Promise.all(Array.from({ length: 6 }, publishNext));
   }
 } else {
   assert(mode === 'prepare', 'Configure MEDIA_CDN_URL para publicar.');

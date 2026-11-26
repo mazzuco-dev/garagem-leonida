@@ -70,7 +70,10 @@
   @if (kind !== 'marcas') {
     <h2>{{ kind === 'home' ? 'Veículos em destaque' : 'Resultados' }}</h2>
     <div class="tiles">
-      @for (v of vehicles(); track v.slug) {
+      @for (
+        v of kind === 'home' ? vehicles().slice(0, 6) : vehicles();
+        track v.slug
+      ) {
         <a class="tile" [href]="base + '/veiculos/' + v.slug"
           ><garage-photo [asset]="v.photo" /><strong>{{ v.name }}</strong
           ><span>{{ v.brand }} · {{ v.category }}</span>
@@ -82,5 +85,10 @@
         <p>Nenhum veículo encontrado para esses filtros.</p>
       }
     </div>
+    @if (kind === 'home') {
+      <a class="brand-directory" [href]="base + '/veiculos'"
+        >Ver todos os veículos →</a
+      >
+    }
   }
 </section>

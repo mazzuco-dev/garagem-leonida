@@ -23,7 +23,7 @@ export class SearchBox {
   selector: 'garage-photo',
   template: `
     @if (asset(); as a) {
-      <img [src]="a.path" [alt]="a.alt" (error)="hideImage($event)" />
+      <img loading="lazy" decoding="async" [src]="a.path" [alt]="a.alt" (error)="hideImage($event)" />
     }
   `,
 })

@@ -240,6 +240,10 @@
             "type": "string",
             "minLength": 1
           },
+          "vehicleAssetId": {
+            "type": "string",
+            "minLength": 1
+          },
           "realModelId": {
             "type": "string",
             "minLength": 1

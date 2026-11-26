@@ -34,8 +34,16 @@ console.log(
 const index = JSON.parse(await page('/api/index'));
 const directory = await page(base + '/marcas');
 for (const brand of index.brands) {
+  assert(
+    index.vehicles.some((v) => v.brandSlug === brand.slug),
+    brand.slug,
+  );
   assert(directory.includes(base + '/marcas/' + brand.slug), brand.name);
-  if (brand.logo) assert(directory.includes(brand.logo), brand.logo);
+  assert(brand.logo && directory.includes(brand.logo), brand.name);
+  assert(
+    new URL(brand.logo, origin).pathname.endsWith('/logo.webp'),
+    brand.logo,
+  );
 }
 const grotti = index.brands.find((brand) => brand.slug === 'grotti');
 assert(grotti?.logo);

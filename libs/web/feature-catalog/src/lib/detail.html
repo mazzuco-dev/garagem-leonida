@@ -94,7 +94,9 @@
             @let m = item.model;
             <div class="pair">
               <figure>
-                <garage-photo [asset]="asset(v.assetIds[0])" />
+                <garage-photo
+                  [asset]="asset(c.vehicleAssetId ?? v.assetIds[0])"
+                />
                 <figcaption>
                   {{ brand.name.split(' ')[0] }} {{ v.name }}
                 </figcaption>

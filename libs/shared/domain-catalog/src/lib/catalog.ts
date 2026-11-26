@@ -3,10 +3,15 @@ export type * from './contracts';
 export const base = '/garagem-de-leonida';
 
 export function publicCatalog(data: Catalog): Catalog {
-  const brands = data.brands.filter((item) => item.status === 'published');
-  const vehicles = data.vehicles.filter(
-    (item) =>
-      item.status === 'published' && brands.some((b) => b.id === item.brandId),
+  const documentedVehicles = data.vehicles.filter(
+    (item) => item.status === 'published' && item.sourceIds.length > 0,
+  );
+  const manufacturers = new Set(documentedVehicles.map((v) => v.brandId));
+  const brands = data.brands.filter(
+    (item) => item.status === 'published' && manufacturers.has(item.id),
+  );
+  const vehicles = documentedVehicles.filter(
+    (item) => brands.some((b) => b.id === item.brandId),
   );
   const appearances = data.appearances.filter(
     (item) =>
@@ -24,7 +29,7 @@ export function publicCatalog(data: Catalog): Catalog {
     ...brands.flatMap((b) => [b.heroAssetId, b.logoAssetId]),
     ...vehicles.flatMap((v) => v.assetIds),
     ...appearances.map((a) => a.assetId),
-    ...comparisons.flatMap((c) => c.assetIds),
+    ...comparisons.flatMap((c) => [c.vehicleAssetId, ...c.assetIds]),
   ]);
   const assets = data.assets.filter((a) => usedAssets.has(a.id));
   const usedSources = new Set([
