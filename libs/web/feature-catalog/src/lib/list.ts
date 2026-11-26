@@ -3,9 +3,9 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router } from '@angular/router';
 import { CatalogIndex } from '@garage/web/data-access-catalog';
 import { base, normalize, search } from '@garage/shared/domain-catalog';
-import { CatalogPhoto, SearchBox } from '@garage/web/ui-catalog';
+import { VehicleGallery, SearchBox } from '@garage/web/ui-catalog';
 
-@Component({ imports: [CatalogPhoto, SearchBox], templateUrl: './list.html' })
+@Component({ imports: [VehicleGallery, SearchBox], templateUrl: './list.html' })
 export class ListPage {
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);

@@ -1,10 +1,19 @@
 import { Component, inject } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { Catalog, base, modelName } from '@garage/shared/domain-catalog';
-import { CatalogPanel, CatalogPhoto } from '@garage/web/ui-catalog';
+import {
+  Catalog,
+  base,
+  modelName,
+  vehicleIndex,
+} from '@garage/shared/domain-catalog';
+import {
+  CatalogPanel,
+  CatalogPhoto,
+  VehicleGallery,
+} from '@garage/web/ui-catalog';
 
 @Component({
-  imports: [CatalogPanel, CatalogPhoto],
+  imports: [CatalogPanel, CatalogPhoto, VehicleGallery],
   templateUrl: './detail.html',
 })
 export class DetailPage {
@@ -21,8 +30,13 @@ export class DetailPage {
     this.route.snapshot.data['kind'] +
     '/' +
     this.route.snapshot.paramMap.get('slug');
+  readonly gallery =
+    this.data && !this.vehiclePage ? vehicleIndex(this.data) : [];
   readonly comparisons =
-    this.data?.comparisons.map((comparison) => ({
+    (this.vehiclePage
+      ? this.data?.comparisons
+      : this.data?.comparisons.slice(0, 1)
+    )?.map((comparison) => ({
       comparison,
       vehicle: this.data!.vehicles.find((v) => v.id === comparison.vehicleId)!,
       model: this.data!.realModels.find(

@@ -76,6 +76,7 @@ export function vehicleIndex(data: Catalog) {
       .map((c) => data.realModels.find((m) => m.id === c.realModelId)!);
     return {
       slug: v.slug,
+      isVariant: Boolean(v.variantOfId),
       name: v.name,
       aliases: v.aliases,
       category: v.class,

@@ -54,7 +54,8 @@ if (origin) {
         );
       assert(match, 'Caminho WebP inválido: ' + asset.path);
       const folder = match[1].replaceAll('-', '_');
-      const filename = (match[2] ?? '') + match[3].replaceAll('-', '_') + '.webp';
+      const filename =
+        (match[2] ?? '') + match[3].replaceAll('-', '_') + '.webp';
       const key = 'garagem-leonida/' + folder + '/' + filename;
       assert(!keys.has(key), 'Chave duplicada: ' + key);
       keys.add(key);
@@ -69,7 +70,15 @@ if (origin) {
   );
   for (const obj of objects) urls[obj.id] = obj.url;
   if (client) {
-    const pending = objects.values();
+    const selection = process.argv[3];
+    assert(
+      !selection || selection === '--comparacoes',
+      'Seleção de mídia inválida',
+    );
+    const selected = selection
+      ? objects.filter((obj) => obj.key.includes('/comparacoes/'))
+      : objects;
+    const pending = selected.values();
     async function publishNext() {
       for (const { key, body, hash, url } of pending) {
         try {
@@ -109,16 +118,14 @@ if (origin) {
       }
     }
     await Promise.all(Array.from({ length: 6 }, publishNext));
+    console.log(selected.length + ' imagens publicadas e verificadas no CDN.');
   }
 } else {
   assert(mode === 'prepare', 'Configure MEDIA_CDN_URL para publicar.');
 }
 if (mode === 'prepare')
   await writeFile(manifest, JSON.stringify(urls, null, 2) + '\n');
-console.log(
-  Object.keys(urls).length +
-    ' imagens ' +
-    (mode === 'publish'
-      ? 'publicadas e verificadas no CDN.'
-      : 'com URL de CDN para este build.'),
-);
+if (mode === 'prepare')
+  console.log(
+    Object.keys(urls).length + ' imagens com URL de CDN para este build.',
+  );

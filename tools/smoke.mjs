@@ -32,6 +32,14 @@ console.log(
 );
 
 const index = JSON.parse(await page('/api/index'));
+for (const vehicle of index.vehicles) {
+  assert(vehicle.models.length > 0, 'Comparação ausente: ' + vehicle.slug);
+}
+assert(brand.includes('class="vehicle-grid"'), 'Galeria SSR da marca ausente');
+assert(
+  vehicle.includes('/comparacoes/ford_ranchero_1970.webp'),
+  'Imagem de comparação fora da pasta da marca',
+);
 const directory = await page(base + '/marcas');
 for (const brand of index.brands) {
   assert(

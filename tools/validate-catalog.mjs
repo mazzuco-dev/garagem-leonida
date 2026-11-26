@@ -89,6 +89,15 @@ for (const { collection, record } of byId.values()) {
   if (collection === 'comparisons') {
     if (record.status === 'published')
       assert(record.observations.length, 'Comparação sem observações');
+    const vehicle = byId.get(record.vehicleId).record;
+    const brand = byId.get(vehicle.brandId).record;
+    for (const id of record.assetIds) {
+      const path = byId.get(id).record.path;
+      assert(
+        path.startsWith('/media/marcas/' + brand.slug + '/comparacoes/'),
+        'Imagem de comparação fora da pasta da marca: ' + path,
+      );
+    }
     for (const obs of record.observations) {
       checkLinks(record, obs);
       if (record.status === 'published')

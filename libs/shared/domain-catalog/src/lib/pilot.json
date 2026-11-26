@@ -13326,7 +13326,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-albany-50-hermes"
+      ],
       "sourceIds": [
         "ficha-hermes",
         "referencia-albany-50-hermes"
@@ -13392,7 +13394,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-albany-77-manana"
+      ],
       "sourceIds": [
         "ficha-manana",
         "referencia-albany-77-manana"
@@ -13436,7 +13440,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-albany-cavalcade-xl"
+      ],
       "sourceIds": [
         "ficha-cavalcade3",
         "referencia-albany-cavalcade-xl"
@@ -13458,7 +13464,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-albany-primo"
+      ],
       "sourceIds": [
         "ficha-primo",
         "referencia-albany-primo"
@@ -13480,7 +13488,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-albany-v-str"
+      ],
       "sourceIds": [
         "ficha-vstr",
         "referencia-albany-v-str"
@@ -13502,7 +13512,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-annis-90-elegy"
+      ],
       "sourceIds": [
         "ficha-elegy",
         "referencia-annis-90-elegy"
@@ -13524,7 +13536,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-annis-95-hellion"
+      ],
       "sourceIds": [
         "ficha-hellion",
         "referencia-annis-95-hellion"
@@ -13546,7 +13560,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-ascot-paragon"
+      ],
       "sourceIds": [
         "ficha-paragon",
         "referencia-ascot-paragon"
@@ -13568,7 +13584,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-dubsta"
+      ],
       "sourceIds": [
         "ficha-dubsta",
         "referencia-benefactor-dubsta"
@@ -13590,7 +13608,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-schafter-s"
+      ],
       "sourceIds": [
         "ficha-schafters",
         "referencia-benefactor-schafter-s"
@@ -13612,7 +13632,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-schafter-v12"
+      ],
       "sourceIds": [
         "ficha-schafter3",
         "referencia-benefactor-schafter-v12"
@@ -13634,7 +13656,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-schutzen"
+      ],
       "sourceIds": [
         "ficha-schutzen",
         "referencia-benefactor-schutzen"
@@ -13656,7 +13680,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-spritz"
+      ],
       "sourceIds": [
         "ficha-spritz",
         "referencia-benefactor-spritz"
@@ -13678,7 +13704,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-xls"
+      ],
       "sourceIds": [
         "ficha-xls",
         "referencia-benefactor-xls"
@@ -13699,7 +13727,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bf-73-injection"
+      ],
       "sourceIds": [
         "ficha-bfinjection4"
       ],
@@ -13740,7 +13770,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bf-greta"
+      ],
       "sourceIds": [
         "ficha-greta",
         "referencia-bf-greta"
@@ -13806,7 +13838,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bottcher-015a"
+      ],
       "sourceIds": [
         "ficha-jet2",
         "referencia-bottcher-015a"
@@ -13828,7 +13862,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bottcher-020"
+      ],
       "sourceIds": [
         "ficha-jet",
         "referencia-bottcher-020"
@@ -13872,7 +13908,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bottcher-duster"
+      ],
       "sourceIds": [
         "ficha-duster",
         "referencia-bottcher-duster"
@@ -13938,7 +13976,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-69-gauntlet-custom"
+      ],
       "sourceIds": [
         "ficha-gauntlet5",
         "referencia-bravado-69-gauntlet-custom"
@@ -13982,7 +14022,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-79-youga-xl"
+      ],
       "sourceIds": [
         "ficha-yougaxl",
         "referencia-bravado-79-youga-xl"
@@ -14068,7 +14110,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-banshee"
+      ],
       "sourceIds": [
         "ficha-banshee",
         "referencia-bravado-banshee"
@@ -14090,7 +14134,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-bison"
+      ],
       "sourceIds": [
         "ficha-bison",
         "referencia-bravado-bison"
@@ -14112,7 +14158,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-bison-1800"
+      ],
       "sourceIds": [
         "ficha-bison1800",
         "referencia-bravado-bison-1800"
@@ -14156,7 +14204,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-bogan"
+      ],
       "sourceIds": [
         "ficha-bogan",
         "referencia-bravado-bogan"
@@ -14178,7 +14228,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-dorado"
+      ],
       "sourceIds": [
         "ficha-dorado",
         "referencia-bravado-dorado"
@@ -14222,7 +14274,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-gresley-xt"
+      ],
       "sourceIds": [
         "ficha-gresleyxt",
         "referencia-bravado-gresley-xt"
@@ -14244,7 +14298,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-sojourn"
+      ],
       "sourceIds": [
         "ficha-minivan",
         "referencia-bravado-sojourn"
@@ -14265,7 +14321,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-swamp-blaster"
+      ],
       "sourceIds": [
         "ficha-swamp"
       ],
@@ -14330,7 +14388,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-brute-rental-bus"
+      ],
       "sourceIds": [
         "ficha-rentalbus",
         "referencia-brute-rental-bus"
@@ -14394,7 +14454,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-jubilee"
+      ],
       "sourceIds": [
         "ficha-jubilee",
         "referencia-buckingham-jubilee"
@@ -14416,7 +14478,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-maverick"
+      ],
       "sourceIds": [
         "ficha-maverick",
         "referencia-buckingham-maverick"
@@ -14460,7 +14524,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-shamal"
+      ],
       "sourceIds": [
         "ficha-shamal",
         "referencia-buckingham-shamal"
@@ -14482,7 +14548,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-supervolito"
+      ],
       "sourceIds": [
         "ficha-supervolito",
         "referencia-buckingham-supervolito"
@@ -14504,7 +14572,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-swift"
+      ],
       "sourceIds": [
         "ficha-swift",
         "referencia-buckingham-swift"
@@ -14526,7 +14596,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-valkyrie"
+      ],
       "sourceIds": [
         "ficha-valkyrie",
         "referencia-buckingham-valkyrie"
@@ -14548,7 +14620,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-volatus"
+      ],
       "sourceIds": [
         "ficha-volatus",
         "referencia-buckingham-volatus"
@@ -14570,7 +14644,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-windsor-drop"
+      ],
       "sourceIds": [
         "ficha-windsor2",
         "referencia-buckingham-windsor-drop"
@@ -14768,7 +14844,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-canis-mesa"
+      ],
       "sourceIds": [
         "ficha-mesa",
         "referencia-canis-mesa"
@@ -14856,7 +14934,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-classique-68-stallion"
+      ],
       "sourceIds": [
         "ficha-stallion",
         "referencia-classique-68-stallion"
@@ -14878,7 +14958,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-coil-raiden"
+      ],
       "sourceIds": [
         "ficha-raiden",
         "referencia-coil-raiden"
@@ -14920,7 +15002,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-decker-crake"
+      ],
       "sourceIds": [
         "ficha-crake",
         "referencia-decker-crake"
@@ -14986,7 +15070,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-64-mamba-gt"
+      ],
       "sourceIds": [
         "ficha-mambagt",
         "referencia-declasse-64-mamba-gt"
@@ -15008,7 +15094,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-67-yosemite"
+      ],
       "sourceIds": [
         "ficha-yosemite",
         "referencia-declasse-67-yosemite"
@@ -15052,7 +15140,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-72-picador"
+      ],
       "sourceIds": [
         "ficha-picador",
         "referencia-declasse-72-picador"
@@ -15162,7 +15252,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-81-walton"
+      ],
       "sourceIds": [
         "ficha-walton",
         "referencia-declasse-81-walton"
@@ -15206,7 +15298,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-86-rancher"
+      ],
       "sourceIds": [
         "ficha-rancher",
         "referencia-declasse-86-rancher"
@@ -15250,7 +15344,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-98-burrito"
+      ],
       "sourceIds": [
         "ficha-burrito",
         "referencia-declasse-98-burrito"
@@ -15338,7 +15434,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-granger"
+      ],
       "sourceIds": [
         "ficha-granger",
         "referencia-declasse-granger"
@@ -15360,7 +15458,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-granger-3600lx"
+      ],
       "sourceIds": [
         "ficha-granger3600lx",
         "referencia-declasse-granger-3600lx"
@@ -15490,7 +15590,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dingus-garda"
+      ],
       "sourceIds": [
         "ficha-coastguard",
         "referencia-dingus-garda"
@@ -15556,7 +15658,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dinka-85-blista"
+      ],
       "sourceIds": [
         "ficha-blista2",
         "referencia-dinka-85-blista"
@@ -15578,7 +15682,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dinka-chavos-xs"
+      ],
       "sourceIds": [
         "ficha-chavosxs",
         "referencia-dinka-chavos-xs"
@@ -15600,7 +15706,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dinka-double-t"
+      ],
       "sourceIds": [
         "ficha-double",
         "referencia-dinka-double-t"
@@ -15622,7 +15730,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dinka-sugoi"
+      ],
       "sourceIds": [
         "ficha-sugoi",
         "referencia-dinka-sugoi"
@@ -15644,7 +15754,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dinka-verus"
+      ],
       "sourceIds": [
         "ficha-verus",
         "referencia-dinka-verus"
@@ -15666,7 +15778,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dundreary-65-chino"
+      ],
       "sourceIds": [
         "ficha-chino",
         "referencia-dundreary-65-chino"
@@ -15688,7 +15802,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dundreary-93-arcturus"
+      ],
       "sourceIds": [
         "ficha-arcturus",
         "referencia-dundreary-93-arcturus"
@@ -15710,7 +15826,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dundreary-landstalker-xl"
+      ],
       "sourceIds": [
         "ficha-landstalker2",
         "referencia-dundreary-landstalker-xl"
@@ -15820,7 +15938,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-gallivanter-baller"
+      ],
       "sourceIds": [
         "ficha-baller2",
         "referencia-gallivanter-baller"
@@ -15842,7 +15962,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-gallivanter-baller-st-d"
+      ],
       "sourceIds": [
         "ficha-baller8",
         "referencia-gallivanter-baller-st-d"
@@ -15864,7 +15986,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-granforma-zorrusso"
+      ],
       "sourceIds": [
         "ficha-zorrusso",
         "referencia-granforma-zorrusso"
@@ -15886,7 +16010,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-grotti-95-cheetah"
+      ],
       "sourceIds": [
         "ficha-cheetah2",
         "referencia-grotti-95-cheetah"
@@ -15908,7 +16034,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-grotti-carbonizzare"
+      ],
       "sourceIds": [
         "ficha-carbonizzare",
         "referencia-grotti-carbonizzare"
@@ -15930,7 +16058,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-grotti-itali-rsx"
+      ],
       "sourceIds": [
         "ficha-italirsx",
         "referencia-grotti-itali-rsx"
@@ -15951,7 +16081,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-hauners-industries-apc"
+      ],
       "sourceIds": [
         "ficha-apc"
       ],
@@ -15971,7 +16103,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-hauners-industries-brigade"
+      ],
       "sourceIds": [
         "ficha-brigade"
       ],
@@ -15992,7 +16126,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-hauners-industries-cargobob"
+      ],
       "sourceIds": [
         "ficha-cargobob",
         "referencia-hauners-industries-cargobob"
@@ -16014,7 +16150,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-hauners-industries-p-996-lazer"
+      ],
       "sourceIds": [
         "ficha-lazer",
         "referencia-hauners-industries-p-996-lazer"
@@ -16036,7 +16174,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-hauners-industries-rhino-tank"
+      ],
       "sourceIds": [
         "ficha-rhino",
         "referencia-hauners-industries-rhino-tank"
@@ -16057,7 +16197,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-hauners-industries-ridgway"
+      ],
       "sourceIds": [
         "ficha-ridgway"
       ],
@@ -16099,7 +16241,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-hulls-pontoon"
+      ],
       "sourceIds": [
         "ficha-pontoon"
       ],
@@ -16292,7 +16436,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-interstate-80-yankee"
+      ],
       "sourceIds": [
         "ficha-towtruck",
         "referencia-interstate-80-yankee"
@@ -16380,7 +16526,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-invetero-64-coquette"
+      ],
       "sourceIds": [
         "ficha-coquette2",
         "referencia-invetero-64-coquette"
@@ -16402,7 +16550,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-invetero-coquette"
+      ],
       "sourceIds": [
         "ficha-coquette",
         "referencia-invetero-coquette"
@@ -16424,7 +16574,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-invetero-coquette-d10"
+      ],
       "sourceIds": [
         "ficha-coquette4",
         "referencia-invetero-coquette-d10"
@@ -16490,7 +16642,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-jobuilt-81-phantom-custom"
+      ],
       "sourceIds": [
         "ficha-phantom3",
         "referencia-jobuilt-81-phantom-custom"
@@ -16512,7 +16666,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-jobuilt-mb2-10"
+      ],
       "sourceIds": [
         "ficha-mb210",
         "referencia-jobuilt-mb2-10"
@@ -16556,7 +16712,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-84-rebel"
+      ],
       "sourceIds": [
         "ficha-rebel",
         "referencia-karin-84-rebel"
@@ -16578,7 +16736,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-85-futo"
+      ],
       "sourceIds": [
         "ficha-futo",
         "referencia-karin-85-futo"
@@ -16622,7 +16782,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-allander"
+      ],
       "sourceIds": [
         "ficha-allander",
         "referencia-karin-allander"
@@ -16644,7 +16806,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-asterope-gz"
+      ],
       "sourceIds": [
         "ficha-asterope2",
         "referencia-karin-asterope-gz"
@@ -16666,7 +16830,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-contender"
+      ],
       "sourceIds": [
         "ficha-contender",
         "referencia-karin-contender"
@@ -16688,7 +16854,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-intruder"
+      ],
       "sourceIds": [
         "ficha-intruder",
         "referencia-karin-intruder"
@@ -16710,7 +16878,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-vivanite"
+      ],
       "sourceIds": [
         "ficha-vivanite",
         "referencia-karin-vivanite"
@@ -16731,7 +16901,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-lapwing-300-h"
+      ],
       "sourceIds": [
         "ficha-duster2"
       ],
@@ -16752,7 +16924,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-lapwing-mallard"
+      ],
       "sourceIds": [
         "ficha-mallard",
         "referencia-lapwing-mallard"
@@ -16796,7 +16970,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-lapwing-nimbus"
+      ],
       "sourceIds": [
         "ficha-nimbus",
         "referencia-lapwing-nimbus"
@@ -16902,7 +17078,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-97-penumbra-ff"
+      ],
       "sourceIds": [
         "ficha-penumbraff",
         "referencia-maibatsu-corporation-97-penumbra-ff"
@@ -17032,7 +17210,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-penumbra"
+      ],
       "sourceIds": [
         "ficha-penumbra",
         "referencia-maibatsu-corporation-penumbra"
@@ -17054,7 +17234,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-sanchez"
+      ],
       "sourceIds": [
         "ficha-sanchez",
         "referencia-maibatsu-corporation-sanchez"
@@ -17076,7 +17258,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-mammoth-92-patriot"
+      ],
       "sourceIds": [
         "ficha-patriot3",
         "referencia-mammoth-92-patriot"
@@ -17098,7 +17282,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-mammoth-dodo"
+      ],
       "sourceIds": [
         "ficha-dodo",
         "referencia-mammoth-dodo"
@@ -17252,7 +17438,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-nagasaki-carbon-rs"
+      ],
       "sourceIds": [
         "ficha-carbonrs",
         "referencia-nagasaki-carbon-rs"
@@ -17274,7 +17462,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-nagasaki-nimbe"
+      ],
       "sourceIds": [
         "ficha-nimbe",
         "referencia-nagasaki-nimbe"
@@ -17494,7 +17684,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-96-infernus"
+      ],
       "sourceIds": [
         "ficha-infernus2",
         "referencia-pegassi-96-infernus"
@@ -17516,7 +17708,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-tempesta"
+      ],
       "sourceIds": [
         "ficha-tempesta",
         "referencia-pegassi-tempesta"
@@ -17538,7 +17732,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-toros"
+      ],
       "sourceIds": [
         "ficha-toros",
         "referencia-pegassi-toros"
@@ -17560,7 +17756,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-vitello"
+      ],
       "sourceIds": [
         "ficha-vitello",
         "referencia-pegassi-vitello"
@@ -17582,7 +17780,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-88-comet"
+      ],
       "sourceIds": [
         "ficha-cometretro",
         "referencia-pfister-88-comet"
@@ -17604,7 +17804,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-astron"
+      ],
       "sourceIds": [
         "ficha-astron",
         "referencia-pfister-astron"
@@ -17626,7 +17828,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-comet-s2"
+      ],
       "sourceIds": [
         "ficha-comet7",
         "referencia-pfister-comet-s2"
@@ -17648,7 +17852,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-growler"
+      ],
       "sourceIds": [
         "ficha-growler",
         "referencia-pfister-growler"
@@ -17670,7 +17876,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-neon"
+      ],
       "sourceIds": [
         "ficha-neon",
         "referencia-pfister-neon"
@@ -17692,7 +17900,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-piccia-furia"
+      ],
       "sourceIds": [
         "ficha-furia",
         "referencia-piccia-furia"
@@ -17714,7 +17924,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-principe-alvino-v1"
+      ],
       "sourceIds": [
         "ficha-alvinov1",
         "referencia-principe-alvino-v1"
@@ -17780,7 +17992,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-progen-emerus"
+      ],
       "sourceIds": [
         "ficha-emerus",
         "referencia-progen-emerus"
@@ -17908,7 +18122,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-schyster-72-deviant"
+      ],
       "sourceIds": [
         "ficha-deviant",
         "referencia-schyster-72-deviant"
@@ -17952,7 +18168,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-schyster-pmp-700"
+      ],
       "sourceIds": [
         "ficha-pmp700",
         "referencia-schyster-pmp-700"
@@ -18127,7 +18345,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-stanley-furrow-tc-2350"
+      ],
       "sourceIds": [
         "ficha-furrowtc2350"
       ],
@@ -18148,7 +18368,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-taci-ragno"
+      ],
       "sourceIds": [
         "ficha-ragno",
         "referencia-taci-ragno"
@@ -18170,7 +18392,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-truffade-thrax"
+      ],
       "sourceIds": [
         "ficha-thrax",
         "referencia-truffade-thrax"
@@ -18212,7 +18436,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-ubermacht-85-sentinel"
+      ],
       "sourceIds": [
         "ficha-sentinelclassic2",
         "referencia-ubermacht-85-sentinel"
@@ -18364,7 +18590,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-55-stanier"
+      ],
       "sourceIds": [
         "ficha-stanier55",
         "referencia-vapid-55-stanier"
@@ -18386,7 +18614,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-56-slamvan"
+      ],
       "sourceIds": [
         "ficha-slamvan",
         "referencia-vapid-56-slamvan"
@@ -18408,7 +18638,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-65-dominator"
+      ],
       "sourceIds": [
         "ficha-dominatorclassic",
         "referencia-vapid-65-dominator"
@@ -18430,7 +18662,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-67-dominator-buggy"
+      ],
       "sourceIds": [
         "ficha-dominatorbuggy",
         "referencia-vapid-67-dominator-buggy"
@@ -18452,7 +18686,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-70-reclaimer"
+      ],
       "sourceIds": [
         "ficha-reclaimerclassic",
         "referencia-vapid-70-reclaimer"
@@ -18518,7 +18754,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-aleutian"
+      ],
       "sourceIds": [
         "ficha-aleutian",
         "referencia-vapid-aleutian"
@@ -18540,7 +18778,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-caracara-4x4"
+      ],
       "sourceIds": [
         "ficha-caracara4x4",
         "referencia-vapid-caracara-4x4"
@@ -18562,7 +18802,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-dominator"
+      ],
       "sourceIds": [
         "ficha-dominator",
         "referencia-vapid-dominator"
@@ -18584,7 +18826,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-dominator-asp"
+      ],
       "sourceIds": [
         "ficha-dominator7",
         "referencia-vapid-dominator-asp"
@@ -18628,7 +18872,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-guardian-tx2"
+      ],
       "sourceIds": [
         "ficha-guardiantx2",
         "referencia-vapid-guardian-tx2"
@@ -18650,7 +18896,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-lowline"
+      ],
       "sourceIds": [
         "ficha-lowline",
         "referencia-vapid-lowline"
@@ -18694,7 +18942,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-montagne"
+      ],
       "sourceIds": [
         "ficha-montagne",
         "referencia-vapid-montagne"
@@ -18716,7 +18966,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-montagne-pickup"
+      ],
       "sourceIds": [
         "ficha-montagnepu",
         "referencia-vapid-montagne-pickup"
@@ -18760,7 +19012,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-reclaimer"
+      ],
       "sourceIds": [
         "ficha-reclaimer",
         "referencia-vapid-reclaimer"
@@ -18782,7 +19036,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-riata"
+      ],
       "sourceIds": [
         "ficha-riata",
         "referencia-vapid-riata"
@@ -18804,7 +19060,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-rumpo"
+      ],
       "sourceIds": [
         "ficha-rumpo",
         "referencia-vapid-rumpo"
@@ -18848,7 +19106,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-sandking-xt"
+      ],
       "sourceIds": [
         "ficha-sandkingxt",
         "referencia-vapid-sandking-xt"
@@ -18870,7 +19130,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-shifter"
+      ],
       "sourceIds": [
         "ficha-shifter",
         "referencia-vapid-shifter"
@@ -18892,7 +19154,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-shuttle"
+      ],
       "sourceIds": [
         "ficha-shuttle",
         "referencia-vapid-shuttle"
@@ -18914,7 +19178,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-speedo"
+      ],
       "sourceIds": [
         "ficha-speedo",
         "referencia-vapid-speedo"
@@ -18936,7 +19202,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-stanier-g2"
+      ],
       "sourceIds": [
         "ficha-stanierg2",
         "referencia-vapid-stanier-g2"
@@ -19020,7 +19288,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-western-motorcycle-company-72-cliffhanger"
+      ],
       "sourceIds": [
         "ficha-cliffhanger",
         "referencia-western-motorcycle-company-72-cliffhanger"
@@ -19128,7 +19398,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-whiffler-bus"
+      ],
       "sourceIds": [
         "ficha-bus2",
         "referencia-whiffler-bus"
@@ -19194,7 +19466,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-willard-90-lasso"
+      ],
       "sourceIds": [
         "ficha-lasso",
         "referencia-willard-90-lasso"
@@ -19418,7 +19692,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-albany-cavalcade-xl"
+      ],
       "sourceIds": [
         "ficha-cavalcade3",
         "referencia-albany-cavalcade-xl"
@@ -19447,7 +19723,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-albany-77-manana"
+      ],
       "sourceIds": [
         "ficha-manana",
         "referencia-albany-77-manana"
@@ -19506,7 +19784,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-albany-50-hermes"
+      ],
       "sourceIds": [
         "ficha-hermes",
         "referencia-albany-50-hermes"
@@ -19565,7 +19845,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-albany-cavalcade-xl"
+      ],
       "sourceIds": [
         "ficha-cavalcade3",
         "referencia-albany-cavalcade-xl"
@@ -19624,7 +19906,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-albany-77-manana"
+      ],
       "sourceIds": [
         "ficha-manana",
         "referencia-albany-77-manana"
@@ -19683,7 +19967,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-annis-90-elegy"
+      ],
       "sourceIds": [
         "ficha-elegy",
         "referencia-annis-90-elegy"
@@ -19713,7 +19999,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-annis-90-elegy"
+      ],
       "sourceIds": [
         "ficha-elegy",
         "referencia-annis-90-elegy"
@@ -19743,7 +20031,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-annis-90-elegy"
+      ],
       "sourceIds": [
         "ficha-elegy",
         "referencia-annis-90-elegy"
@@ -19773,7 +20063,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-annis-90-elegy"
+      ],
       "sourceIds": [
         "ficha-elegy",
         "referencia-annis-90-elegy"
@@ -19803,7 +20095,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-annis-90-elegy"
+      ],
       "sourceIds": [
         "ficha-elegy",
         "referencia-annis-90-elegy"
@@ -19833,7 +20127,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-ascot-paragon"
+      ],
       "sourceIds": [
         "ficha-paragon",
         "referencia-ascot-paragon"
@@ -19863,7 +20159,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-schutzen"
+      ],
       "sourceIds": [
         "ficha-schutzen",
         "referencia-benefactor-schutzen"
@@ -19893,7 +20191,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-dubsta"
+      ],
       "sourceIds": [
         "ficha-dubsta",
         "referencia-benefactor-dubsta"
@@ -19923,7 +20223,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-dubsta"
+      ],
       "sourceIds": [
         "ficha-dubsta",
         "referencia-benefactor-dubsta"
@@ -19953,7 +20255,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-dubsta"
+      ],
       "sourceIds": [
         "ficha-dubsta",
         "referencia-benefactor-dubsta"
@@ -19983,7 +20287,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-schafter-s"
+      ],
       "sourceIds": [
         "ficha-schafters",
         "referencia-benefactor-schafter-s"
@@ -20013,7 +20319,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-schafter-s"
+      ],
       "sourceIds": [
         "ficha-schafters",
         "referencia-benefactor-schafter-s"
@@ -20043,7 +20351,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-benefactor-dubsta"
+      ],
       "sourceIds": [
         "ficha-dubsta",
         "referencia-benefactor-dubsta"
@@ -20155,7 +20465,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bf-73-injection"
+      ],
       "sourceIds": [
         "ficha-bfinjection4"
       ],
@@ -20184,7 +20496,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bottcher-duster"
+      ],
       "sourceIds": [
         "ficha-duster",
         "referencia-bottcher-duster"
@@ -20214,7 +20528,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-79-youga-xl"
+      ],
       "sourceIds": [
         "ficha-yougaxl",
         "referencia-bravado-79-youga-xl"
@@ -20244,7 +20560,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-dorado"
+      ],
       "sourceIds": [
         "ficha-dorado",
         "referencia-bravado-dorado"
@@ -20274,7 +20592,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-bison-1800"
+      ],
       "sourceIds": [
         "ficha-bison1800",
         "referencia-bravado-bison-1800"
@@ -20303,7 +20623,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-69-gauntlet-custom"
+      ],
       "sourceIds": [
         "ficha-gauntlet5",
         "referencia-bravado-69-gauntlet-custom"
@@ -20333,7 +20655,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-79-youga-xl"
+      ],
       "sourceIds": [
         "ficha-yougaxl",
         "referencia-bravado-79-youga-xl"
@@ -20423,7 +20747,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-banshee"
+      ],
       "sourceIds": [
         "ficha-banshee",
         "referencia-bravado-banshee"
@@ -20452,7 +20778,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-69-gauntlet-custom"
+      ],
       "sourceIds": [
         "ficha-gauntlet5",
         "referencia-bravado-69-gauntlet-custom"
@@ -20482,7 +20810,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-79-youga-xl"
+      ],
       "sourceIds": [
         "ficha-yougaxl",
         "referencia-bravado-79-youga-xl"
@@ -20512,7 +20842,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-79-youga-xl"
+      ],
       "sourceIds": [
         "ficha-yougaxl",
         "referencia-bravado-79-youga-xl"
@@ -20661,7 +20993,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-69-gauntlet-custom"
+      ],
       "sourceIds": [
         "ficha-gauntlet5",
         "referencia-bravado-69-gauntlet-custom"
@@ -20721,7 +21055,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-bravado-79-youga-xl"
+      ],
       "sourceIds": [
         "ficha-yougaxl",
         "referencia-bravado-79-youga-xl"
@@ -20781,7 +21117,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-volatus"
+      ],
       "sourceIds": [
         "ficha-volatus",
         "referencia-buckingham-volatus"
@@ -20811,7 +21149,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-supervolito"
+      ],
       "sourceIds": [
         "ficha-supervolito",
         "referencia-buckingham-supervolito"
@@ -20841,7 +21181,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-maverick"
+      ],
       "sourceIds": [
         "ficha-maverick",
         "referencia-buckingham-maverick"
@@ -20871,7 +21213,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-windsor-drop"
+      ],
       "sourceIds": [
         "ficha-windsor2",
         "referencia-buckingham-windsor-drop"
@@ -20900,7 +21244,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-shamal"
+      ],
       "sourceIds": [
         "ficha-shamal",
         "referencia-buckingham-shamal"
@@ -20930,7 +21276,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-jubilee"
+      ],
       "sourceIds": [
         "ficha-jubilee",
         "referencia-buckingham-jubilee"
@@ -20960,7 +21308,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-volatus"
+      ],
       "sourceIds": [
         "ficha-volatus",
         "referencia-buckingham-volatus"
@@ -20990,7 +21340,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-windsor-drop"
+      ],
       "sourceIds": [
         "ficha-windsor2",
         "referencia-buckingham-windsor-drop"
@@ -21020,7 +21372,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-windsor-drop"
+      ],
       "sourceIds": [
         "ficha-windsor2",
         "referencia-buckingham-windsor-drop"
@@ -21078,7 +21432,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-shamal"
+      ],
       "sourceIds": [
         "ficha-shamal",
         "referencia-buckingham-shamal"
@@ -21108,7 +21464,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-buckingham-jubilee"
+      ],
       "sourceIds": [
         "ficha-jubilee",
         "referencia-buckingham-jubilee"
@@ -21347,7 +21705,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-classique-68-stallion"
+      ],
       "sourceIds": [
         "ficha-stallion",
         "referencia-classique-68-stallion"
@@ -21376,7 +21736,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-classique-68-stallion"
+      ],
       "sourceIds": [
         "ficha-stallion",
         "referencia-classique-68-stallion"
@@ -21405,7 +21767,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-classique-68-stallion"
+      ],
       "sourceIds": [
         "ficha-stallion",
         "referencia-classique-68-stallion"
@@ -21465,7 +21829,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-72-picador"
+      ],
       "sourceIds": [
         "ficha-picador",
         "referencia-declasse-72-picador"
@@ -21555,7 +21921,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-81-walton"
+      ],
       "sourceIds": [
         "ficha-walton",
         "referencia-declasse-81-walton"
@@ -21615,7 +21983,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-98-burrito"
+      ],
       "sourceIds": [
         "ficha-burrito",
         "referencia-declasse-98-burrito"
@@ -21645,7 +22015,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-72-picador"
+      ],
       "sourceIds": [
         "ficha-picador",
         "referencia-declasse-72-picador"
@@ -21705,7 +22077,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-64-mamba-gt"
+      ],
       "sourceIds": [
         "ficha-mambagt",
         "referencia-declasse-64-mamba-gt"
@@ -21765,7 +22139,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-86-rancher"
+      ],
       "sourceIds": [
         "ficha-rancher",
         "referencia-declasse-86-rancher"
@@ -21795,7 +22171,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-81-walton"
+      ],
       "sourceIds": [
         "ficha-walton",
         "referencia-declasse-81-walton"
@@ -21855,7 +22233,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-81-walton"
+      ],
       "sourceIds": [
         "ficha-walton",
         "referencia-declasse-81-walton"
@@ -21915,7 +22295,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-67-yosemite"
+      ],
       "sourceIds": [
         "ficha-yosemite",
         "referencia-declasse-67-yosemite"
@@ -21945,7 +22327,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-86-rancher"
+      ],
       "sourceIds": [
         "ficha-rancher",
         "referencia-declasse-86-rancher"
@@ -22005,7 +22389,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-86-rancher"
+      ],
       "sourceIds": [
         "ficha-rancher",
         "referencia-declasse-86-rancher"
@@ -22035,7 +22421,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-72-picador"
+      ],
       "sourceIds": [
         "ficha-picador",
         "referencia-declasse-72-picador"
@@ -22065,7 +22453,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-81-walton"
+      ],
       "sourceIds": [
         "ficha-walton",
         "referencia-declasse-81-walton"
@@ -22095,7 +22485,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-72-picador"
+      ],
       "sourceIds": [
         "ficha-picador",
         "referencia-declasse-72-picador"
@@ -22125,7 +22517,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-declasse-98-burrito"
+      ],
       "sourceIds": [
         "ficha-burrito",
         "referencia-declasse-98-burrito"
@@ -22275,7 +22669,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dinka-85-blista"
+      ],
       "sourceIds": [
         "ficha-blista2",
         "referencia-dinka-85-blista"
@@ -22304,7 +22700,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dinka-double-t"
+      ],
       "sourceIds": [
         "ficha-double",
         "referencia-dinka-double-t"
@@ -22334,7 +22732,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dinka-chavos-xs"
+      ],
       "sourceIds": [
         "ficha-chavosxs",
         "referencia-dinka-chavos-xs"
@@ -22364,7 +22764,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dinka-verus"
+      ],
       "sourceIds": [
         "ficha-verus",
         "referencia-dinka-verus"
@@ -22424,7 +22826,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dinka-85-blista"
+      ],
       "sourceIds": [
         "ficha-blista2",
         "referencia-dinka-85-blista"
@@ -22454,7 +22858,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dundreary-65-chino"
+      ],
       "sourceIds": [
         "ficha-chino",
         "referencia-dundreary-65-chino"
@@ -22484,7 +22890,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dundreary-65-chino"
+      ],
       "sourceIds": [
         "ficha-chino",
         "referencia-dundreary-65-chino"
@@ -22514,7 +22922,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-dundreary-65-chino"
+      ],
       "sourceIds": [
         "ficha-chino",
         "referencia-dundreary-65-chino"
@@ -22574,7 +22984,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-gallivanter-baller-st-d"
+      ],
       "sourceIds": [
         "ficha-baller8",
         "referencia-gallivanter-baller-st-d"
@@ -22604,7 +23016,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-gallivanter-baller"
+      ],
       "sourceIds": [
         "ficha-baller2",
         "referencia-gallivanter-baller"
@@ -22634,7 +23048,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-granforma-zorrusso"
+      ],
       "sourceIds": [
         "ficha-zorrusso",
         "referencia-granforma-zorrusso"
@@ -22664,7 +23080,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-grotti-95-cheetah"
+      ],
       "sourceIds": [
         "ficha-cheetah2",
         "referencia-grotti-95-cheetah"
@@ -22694,7 +23112,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-grotti-itali-rsx"
+      ],
       "sourceIds": [
         "ficha-italirsx",
         "referencia-grotti-itali-rsx"
@@ -22724,7 +23144,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-grotti-95-cheetah"
+      ],
       "sourceIds": [
         "ficha-cheetah2",
         "referencia-grotti-95-cheetah"
@@ -22754,7 +23176,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-grotti-itali-rsx"
+      ],
       "sourceIds": [
         "ficha-italirsx",
         "referencia-grotti-itali-rsx"
@@ -22904,7 +23328,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-invetero-coquette-d10"
+      ],
       "sourceIds": [
         "ficha-coquette4",
         "referencia-invetero-coquette-d10"
@@ -22934,7 +23360,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-invetero-64-coquette"
+      ],
       "sourceIds": [
         "ficha-coquette2",
         "referencia-invetero-64-coquette"
@@ -22964,7 +23392,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-invetero-64-coquette"
+      ],
       "sourceIds": [
         "ficha-coquette2",
         "referencia-invetero-64-coquette"
@@ -22994,7 +23424,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-invetero-64-coquette"
+      ],
       "sourceIds": [
         "ficha-coquette2",
         "referencia-invetero-64-coquette"
@@ -23024,7 +23456,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-invetero-coquette-d10"
+      ],
       "sourceIds": [
         "ficha-coquette4",
         "referencia-invetero-coquette-d10"
@@ -23054,7 +23488,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-jobuilt-81-phantom-custom"
+      ],
       "sourceIds": [
         "ficha-phantom3",
         "referencia-jobuilt-81-phantom-custom"
@@ -23084,7 +23520,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-84-rebel"
+      ],
       "sourceIds": [
         "ficha-rebel",
         "referencia-karin-84-rebel"
@@ -23114,7 +23552,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-84-rebel"
+      ],
       "sourceIds": [
         "ficha-rebel",
         "referencia-karin-84-rebel"
@@ -23144,7 +23584,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-84-rebel"
+      ],
       "sourceIds": [
         "ficha-rebel",
         "referencia-karin-84-rebel"
@@ -23174,7 +23616,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-85-futo"
+      ],
       "sourceIds": [
         "ficha-futo",
         "referencia-karin-85-futo"
@@ -23204,7 +23648,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-karin-84-rebel"
+      ],
       "sourceIds": [
         "ficha-rebel",
         "referencia-karin-84-rebel"
@@ -23234,7 +23680,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-lapwing-mallard"
+      ],
       "sourceIds": [
         "ficha-mallard",
         "referencia-lapwing-mallard"
@@ -23264,7 +23712,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-lapwing-mallard"
+      ],
       "sourceIds": [
         "ficha-mallard",
         "referencia-lapwing-mallard"
@@ -23294,7 +23744,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-lapwing-mallard"
+      ],
       "sourceIds": [
         "ficha-mallard",
         "referencia-lapwing-mallard"
@@ -23354,7 +23806,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-lapwing-mallard"
+      ],
       "sourceIds": [
         "ficha-mallard",
         "referencia-lapwing-mallard"
@@ -23382,7 +23836,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-lapwing-300-h"
+      ],
       "sourceIds": [
         "ficha-duster2"
       ],
@@ -23589,7 +24045,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-sanchez"
+      ],
       "sourceIds": [
         "ficha-sanchez",
         "referencia-maibatsu-corporation-sanchez"
@@ -23619,7 +24077,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-sanchez"
+      ],
       "sourceIds": [
         "ficha-sanchez",
         "referencia-maibatsu-corporation-sanchez"
@@ -23648,7 +24108,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-97-penumbra-ff"
+      ],
       "sourceIds": [
         "ficha-penumbraff",
         "referencia-maibatsu-corporation-97-penumbra-ff"
@@ -23854,7 +24316,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-sanchez"
+      ],
       "sourceIds": [
         "ficha-sanchez",
         "referencia-maibatsu-corporation-sanchez"
@@ -23912,7 +24376,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-sanchez"
+      ],
       "sourceIds": [
         "ficha-sanchez",
         "referencia-maibatsu-corporation-sanchez"
@@ -24000,7 +24466,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-sanchez"
+      ],
       "sourceIds": [
         "ficha-sanchez",
         "referencia-maibatsu-corporation-sanchez"
@@ -24117,7 +24585,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-penumbra"
+      ],
       "sourceIds": [
         "ficha-penumbra",
         "referencia-maibatsu-corporation-penumbra"
@@ -24177,7 +24647,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-sanchez"
+      ],
       "sourceIds": [
         "ficha-sanchez",
         "referencia-maibatsu-corporation-sanchez"
@@ -24267,7 +24739,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-sanchez"
+      ],
       "sourceIds": [
         "ficha-sanchez",
         "referencia-maibatsu-corporation-sanchez"
@@ -24381,7 +24855,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-maibatsu-corporation-sanchez"
+      ],
       "sourceIds": [
         "ficha-sanchez",
         "referencia-maibatsu-corporation-sanchez"
@@ -24679,7 +25155,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-nagasaki-carbon-rs"
+      ],
       "sourceIds": [
         "ficha-carbonrs",
         "referencia-nagasaki-carbon-rs"
@@ -24769,7 +25247,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-nagasaki-carbon-rs"
+      ],
       "sourceIds": [
         "ficha-carbonrs",
         "referencia-nagasaki-carbon-rs"
@@ -24919,7 +25399,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-toros"
+      ],
       "sourceIds": [
         "ficha-toros",
         "referencia-pegassi-toros"
@@ -24949,7 +25431,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-vitello"
+      ],
       "sourceIds": [
         "ficha-vitello",
         "referencia-pegassi-vitello"
@@ -24979,7 +25463,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-96-infernus"
+      ],
       "sourceIds": [
         "ficha-infernus2",
         "referencia-pegassi-96-infernus"
@@ -25009,7 +25495,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-tempesta"
+      ],
       "sourceIds": [
         "ficha-tempesta",
         "referencia-pegassi-tempesta"
@@ -25039,7 +25527,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-vitello"
+      ],
       "sourceIds": [
         "ficha-vitello",
         "referencia-pegassi-vitello"
@@ -25069,7 +25559,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-toros"
+      ],
       "sourceIds": [
         "ficha-toros",
         "referencia-pegassi-toros"
@@ -25099,7 +25591,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-tempesta"
+      ],
       "sourceIds": [
         "ficha-tempesta",
         "referencia-pegassi-tempesta"
@@ -25129,7 +25623,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-tempesta"
+      ],
       "sourceIds": [
         "ficha-tempesta",
         "referencia-pegassi-tempesta"
@@ -25159,7 +25655,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-vitello"
+      ],
       "sourceIds": [
         "ficha-vitello",
         "referencia-pegassi-vitello"
@@ -25189,7 +25687,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pegassi-tempesta"
+      ],
       "sourceIds": [
         "ficha-tempesta",
         "referencia-pegassi-tempesta"
@@ -25219,7 +25719,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-growler"
+      ],
       "sourceIds": [
         "ficha-growler",
         "referencia-pfister-growler"
@@ -25248,7 +25750,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-88-comet"
+      ],
       "sourceIds": [
         "ficha-cometretro",
         "referencia-pfister-88-comet"
@@ -25277,7 +25781,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-88-comet"
+      ],
       "sourceIds": [
         "ficha-cometretro",
         "referencia-pfister-88-comet"
@@ -25307,7 +25813,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-comet-s2"
+      ],
       "sourceIds": [
         "ficha-comet7",
         "referencia-pfister-comet-s2"
@@ -25337,7 +25845,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-growler"
+      ],
       "sourceIds": [
         "ficha-growler",
         "referencia-pfister-growler"
@@ -25367,7 +25877,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-astron"
+      ],
       "sourceIds": [
         "ficha-astron",
         "referencia-pfister-astron"
@@ -25397,7 +25909,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-pfister-growler"
+      ],
       "sourceIds": [
         "ficha-growler",
         "referencia-pfister-growler"
@@ -25427,7 +25941,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-piccia-furia"
+      ],
       "sourceIds": [
         "ficha-furia",
         "referencia-piccia-furia"
@@ -25457,7 +25973,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-piccia-furia"
+      ],
       "sourceIds": [
         "ficha-furia",
         "referencia-piccia-furia"
@@ -25487,7 +26005,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-principe-alvino-v1"
+      ],
       "sourceIds": [
         "ficha-alvinov1",
         "referencia-principe-alvino-v1"
@@ -25576,7 +26096,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-progen-emerus"
+      ],
       "sourceIds": [
         "ficha-emerus",
         "referencia-progen-emerus"
@@ -25606,7 +26128,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-progen-emerus"
+      ],
       "sourceIds": [
         "ficha-emerus",
         "referencia-progen-emerus"
@@ -25636,7 +26160,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-progen-emerus"
+      ],
       "sourceIds": [
         "ficha-emerus",
         "referencia-progen-emerus"
@@ -25666,7 +26192,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-progen-emerus"
+      ],
       "sourceIds": [
         "ficha-emerus",
         "referencia-progen-emerus"
@@ -25755,7 +26283,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-schyster-72-deviant"
+      ],
       "sourceIds": [
         "ficha-deviant",
         "referencia-schyster-72-deviant"
@@ -26050,7 +26580,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-truffade-thrax"
+      ],
       "sourceIds": [
         "ficha-thrax",
         "referencia-truffade-thrax"
@@ -26314,7 +26846,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-65-dominator"
+      ],
       "sourceIds": [
         "ficha-dominatorclassic",
         "referencia-vapid-65-dominator"
@@ -26468,7 +27002,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-sandking-xt"
+      ],
       "sourceIds": [
         "ficha-sandkingxt",
         "referencia-vapid-sandking-xt"
@@ -26498,7 +27034,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-dominator-asp"
+      ],
       "sourceIds": [
         "ficha-dominator7",
         "referencia-vapid-dominator-asp"
@@ -26587,7 +27125,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-70-reclaimer"
+      ],
       "sourceIds": [
         "ficha-reclaimerclassic",
         "referencia-vapid-70-reclaimer"
@@ -26617,7 +27157,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-dominator"
+      ],
       "sourceIds": [
         "ficha-dominator",
         "referencia-vapid-dominator"
@@ -26646,7 +27188,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-56-slamvan"
+      ],
       "sourceIds": [
         "ficha-slamvan",
         "referencia-vapid-56-slamvan"
@@ -26676,7 +27220,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-caracara-4x4"
+      ],
       "sourceIds": [
         "ficha-caracara4x4",
         "referencia-vapid-caracara-4x4"
@@ -26706,7 +27252,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-dominator-asp"
+      ],
       "sourceIds": [
         "ficha-dominator7",
         "referencia-vapid-dominator-asp"
@@ -26736,7 +27284,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-dominator-asp"
+      ],
       "sourceIds": [
         "ficha-dominator7",
         "referencia-vapid-dominator-asp"
@@ -26766,7 +27316,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-caracara-4x4"
+      ],
       "sourceIds": [
         "ficha-caracara4x4",
         "referencia-vapid-caracara-4x4"
@@ -26796,7 +27348,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-stanier-g2"
+      ],
       "sourceIds": [
         "ficha-stanierg2",
         "referencia-vapid-stanier-g2"
@@ -26854,7 +27408,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-56-slamvan"
+      ],
       "sourceIds": [
         "ficha-slamvan",
         "referencia-vapid-56-slamvan"
@@ -26884,7 +27440,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-shifter"
+      ],
       "sourceIds": [
         "ficha-shifter",
         "referencia-vapid-shifter"
@@ -26914,7 +27472,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-caracara-4x4"
+      ],
       "sourceIds": [
         "ficha-caracara4x4",
         "referencia-vapid-caracara-4x4"
@@ -27011,7 +27571,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-caracara-4x4"
+      ],
       "sourceIds": [
         "ficha-caracara4x4",
         "referencia-vapid-caracara-4x4"
@@ -27071,7 +27633,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-vapid-67-dominator-buggy"
+      ],
       "sourceIds": [
         "ficha-dominatorbuggy",
         "referencia-vapid-67-dominator-buggy"
@@ -27279,7 +27843,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-western-motorcycle-company-72-cliffhanger"
+      ],
       "sourceIds": [
         "ficha-cliffhanger",
         "referencia-western-motorcycle-company-72-cliffhanger"
@@ -27429,7 +27995,9 @@
           ]
         }
       ],
-      "assetIds": [],
+      "assetIds": [
+        "ref-foto-western-motorcycle-company-72-cliffhanger"
+      ],
       "sourceIds": [
         "ficha-cliffhanger",
         "referencia-western-motorcycle-company-72-cliffhanger"
@@ -37428,6 +37996,1102 @@
       "type": "Referência editorial",
       "url": "https://gtascoop.com/wiki/vehicles/trotter/",
       "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-albany-77-manana",
+      "type": "Fotografia",
+      "title": "1975 Lincoln Continental Mark IV, Dutch licence registration 21-YB-60 p1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:1975_Lincoln_Continental_Mark_IV,_Dutch_licence_registration_21-YB-60_p1.JPG",
+      "locator": "AlfvanBeem · CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-albany-cavalcade-xl",
+      "type": "Fotografia",
+      "title": "Cadillac Escalade (GMTT1XX) IMG 0799.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cadillac_Escalade_(GMTT1XX)_IMG_0799.jpg",
+      "locator": "Alexander-93 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-albany-primo",
+      "type": "Fotografia",
+      "title": "Silver 2006 Cadillac DTS.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Silver_2006_Cadillac_DTS.jpg",
+      "locator": "ToyChest · CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-albany-v-str",
+      "type": "Fotografia",
+      "title": "Cadillac CTS-V - Mondial de l'Automobile de Paris 2012 - 005.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cadillac_CTS-V_-_Mondial_de_l%27Automobile_de_Paris_2012_-_005.jpg",
+      "locator": "Thesupermat · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-annis-90-elegy",
+      "type": "Fotografia",
+      "title": "Nissan Skyline GT-R R32 (33539).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_GT-R_R32_(33539).jpg",
+      "locator": "Calreyn88 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-ascot-paragon",
+      "type": "Fotografia",
+      "title": "Bentley Continental GT First Edition (49919050697) (cropped) (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_First_Edition_(49919050697)_(cropped)_(cropped).jpg",
+      "locator": "Alexandre Prevot from Nancy, France · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-benefactor-dubsta",
+      "type": "Fotografia",
+      "title": "Mercedes-Benz W463 G 350 BlueTEC 01 (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W463_G_350_BlueTEC_01_(cropped).jpg",
+      "locator": "Julian Herzog ( Website ) · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-benefactor-schafter-s",
+      "type": "Fotografia",
+      "title": "Mercedes-Benz C 200 Avantgarde (W 205) – Frontansicht, 26. April 2014, Düsseldorf.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_200_Avantgarde_(W_205)_%E2%80%93_Frontansicht,_26._April_2014,_D%C3%BCsseldorf.jpg",
+      "locator": "M 93 · CC BY-SA 3.0 de · https://creativecommons.org/licenses/by-sa/3.0/de/deed.en · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-benefactor-schafter-v12",
+      "type": "Fotografia",
+      "title": "Mercedes-benz EV12 Brabus W212 (10194903345).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mercedes-benz_EV12_Brabus_W212_(10194903345).jpg",
+      "locator": "nakhon100 · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-benefactor-spritz",
+      "type": "Fotografia",
+      "title": "2019 Mercedes-Benz Sprinter 314 CDi 2.1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_Sprinter_314_CDi_2.1.jpg",
+      "locator": "Vauxford · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bf-73-injection",
+      "type": "Fotografia",
+      "title": "Hamburg Prototyp Meyers Manx Pre-Tag Dune Buggy 03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hamburg_Prototyp_Meyers_Manx_Pre-Tag_Dune_Buggy_03.jpg",
+      "locator": "[[User:Ad Meskens| Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens . Example: © Ad Meskens / Wikimedia Commons If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated. This image is not in the public domain. A statement such as \"From Wikimedia Commons\" or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file's license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license. ]] · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bf-greta",
+      "type": "Fotografia",
+      "title": "Volkswagen Jetta VI GLI IMG 8936.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Jetta_VI_GLI_IMG_8936.jpg",
+      "locator": "Alexander-93 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bottcher-015a",
+      "type": "Fotografia",
+      "title": "Delta Air Lines B767-332 N130DL.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_B767-332_N130DL.jpg",
+      "locator": "Delta_Air_Lines_B767-300_N130DL.jpg : Richard Snyder from San Jose, CA, United States of America derivative work: Altair78 ( talk ) · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bottcher-020",
+      "type": "Fotografia",
+      "title": "Thai Airways International Boeing 747-4D7 HS-TGP MUC 2015 03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Thai_Airways_International_Boeing_747-4D7_HS-TGP_MUC_2015_03.jpg",
+      "locator": "Julian Herzog ( Website ) · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bottcher-duster",
+      "type": "Fotografia",
+      "title": "Boeing-Stearman Model 75 (PT-13D).JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing-Stearman_Model_75_(PT-13D).JPG",
+      "locator": "Gzzz · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bravado-69-gauntlet-custom",
+      "type": "Fotografia",
+      "title": "1970 Dodge Challenger RT 440 Magnum (13440447413).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1970_Dodge_Challenger_RT_440_Magnum_(13440447413).jpg",
+      "locator": "Sicnag · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bravado-79-youga-xl",
+      "type": "Fotografia",
+      "title": "1990 Dodge Ram 350 Maxi, front right.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1990_Dodge_Ram_350_Maxi,_front_right.jpg",
+      "locator": "Mr.choppers · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bravado-banshee",
+      "type": "Fotografia",
+      "title": "\" 14 Fiat-Chrysler SRT Viper GTS (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%22_14_Fiat-Chrysler_SRT_Viper_GTS_(cropped).jpg",
+      "locator": "Patrick Corcoran · CC BY 2.0 it · https://creativecommons.org/licenses/by/2.0/it/deed.en · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bravado-bison",
+      "type": "Fotografia",
+      "title": "2017 Ram 1500 Express Crew Cab, front left, 09-02-2022.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2017_Ram_1500_Express_Crew_Cab,_front_left,_09-02-2022.jpg",
+      "locator": "MercurySable99 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bravado-bison-1800",
+      "type": "Fotografia",
+      "title": "2017 Ram 1500 Express Crew Cab, front left, 09-02-2022.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2017_Ram_1500_Express_Crew_Cab,_front_left,_09-02-2022.jpg",
+      "locator": "MercurySable99 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bravado-bogan",
+      "type": "Fotografia",
+      "title": "2004-2006 Dodge Stratus -- 03-09-2011.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2004-2006_Dodge_Stratus_--_03-09-2011.jpg",
+      "locator": "IFCAR · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bravado-dorado",
+      "type": "Fotografia",
+      "title": "2021 Dodge Durango GT (facelift), front 6.21.22.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2021_Dodge_Durango_GT_(facelift),_front_6.21.22.jpg",
+      "locator": "Kevauto · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bravado-gresley-xt",
+      "type": "Fotografia",
+      "title": "2021 Dodge Durango GT (facelift), front 6.21.22.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2021_Dodge_Durango_GT_(facelift),_front_6.21.22.jpg",
+      "locator": "Kevauto · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bravado-sojourn",
+      "type": "Fotografia",
+      "title": "2011 Dodge Grand Caravan Mainstreet -- 02-17-2011.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2011_Dodge_Grand_Caravan_Mainstreet_--_02-17-2011.jpg",
+      "locator": "IFCAR · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-bravado-swamp-blaster",
+      "type": "Fotografia",
+      "title": "Swamp buggy in Naples Florida Swamp Buggy Parade.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Swamp_buggy_in_Naples_Florida_Swamp_Buggy_Parade.jpg",
+      "locator": "naplesrealestate · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-brute-rental-bus",
+      "type": "Fotografia",
+      "title": "2021 Chevrolet Express 2500 WT Cargo in Summit White, Front Left, 05-22-2022.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Express_2500_WT_Cargo_in_Summit_White,_Front_Left,_05-22-2022.jpg",
+      "locator": "Elise240SX · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-buckingham-jubilee",
+      "type": "Fotografia",
+      "title": "2019 Rolls-Royce Cullinan V12 Automatic 6.75 Front.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Cullinan_V12_Automatic_6.75_Front.jpg",
+      "locator": "Vauxford · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-buckingham-maverick",
+      "type": "Fotografia",
+      "title": "LAPD Bell 206 Jetranger.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:LAPD_Bell_206_Jetranger.jpg",
+      "locator": "Mfield - Matthew Field, http://www.photography.mattfield.com · CC BY 2.5 · https://creativecommons.org/licenses/by/2.5 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-buckingham-shamal",
+      "type": "Fotografia",
+      "title": "Bombardier Learjet 45 Gama Aviation (GMA) G-ZXZX - MSN 45-005 (5590120278).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bombardier_Learjet_45_Gama_Aviation_(GMA)_G-ZXZX_-_MSN_45-005_(5590120278).jpg",
+      "locator": "Laurent ERRERA from L'Union, France · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-buckingham-supervolito",
+      "type": "Fotografia",
+      "title": "Stanford EC145.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stanford_EC145.jpg",
+      "locator": "Greg Kramer · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-buckingham-swift",
+      "type": "Fotografia",
+      "title": "RAF A109.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:RAF_A109.jpg",
+      "locator": "Tim Felce · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-buckingham-valkyrie",
+      "type": "Fotografia",
+      "title": "UH-1Y Venom.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:UH-1Y_Venom.jpg",
+      "locator": "Cpl. Hailey D. Clay · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-buckingham-volatus",
+      "type": "Fotografia",
+      "title": "Airbus Helicopters H160 (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_Helicopters_H160_(cropped).jpg",
+      "locator": "Berg2 · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-buckingham-windsor-drop",
+      "type": "Fotografia",
+      "title": "2019 Rolls-Royce Dawn V12 Automatic 6.6.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Dawn_V12_Automatic_6.6.jpg",
+      "locator": "Vauxford · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-canis-mesa",
+      "type": "Fotografia",
+      "title": "2018 Jeep Wrangler Sahara Unlimited Multijet 2.1 Front.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg",
+      "locator": "Vauxford · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-classique-68-stallion",
+      "type": "Fotografia",
+      "title": "1971 Cutlass Supreme convertible.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:1971_Cutlass_Supreme_convertible.JPG",
+      "locator": "SterlingWilke at English Wikipedia · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-coil-raiden",
+      "type": "Fotografia",
+      "title": "Tesla Model S (Facelift ab 04-2016) (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_(Facelift_ab_04-2016)_(cropped).jpg",
+      "locator": "Peteratkins · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-decker-crake",
+      "type": "Fotografia",
+      "title": "EC-135 - RIAT 2011 (6199185182).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:EC-135_-_RIAT_2011_(6199185182).jpg",
+      "locator": "Tim Felce (Airwolfhound) · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-declasse-64-mamba-gt",
+      "type": "Fotografia",
+      "title": "Shelby AC 427 Cobra vl blue.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Shelby_AC_427_Cobra_vl_blue.jpg",
+      "locator": "Stahlkocher · CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/ · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-declasse-67-yosemite",
+      "type": "Fotografia",
+      "title": "1970 Chevrolet C10 Pickup (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1970_Chevrolet_C10_Pickup_(cropped).jpg",
+      "locator": "Sicnag · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-declasse-72-picador",
+      "type": "Fotografia",
+      "title": "1969 Chevrolet El Camino SS, front 5.19.19.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_El_Camino_SS,_front_5.19.19.jpg",
+      "locator": "Kevauto · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-declasse-81-walton",
+      "type": "Fotografia",
+      "title": "98-04 Chevrolet S-10.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:98-04_Chevrolet_S-10.jpg",
+      "locator": "IFCAR · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-declasse-86-rancher",
+      "type": "Fotografia",
+      "title": "1979 Chevrolet K5 Blazer Cheyenne.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1979_Chevrolet_K5_Blazer_Cheyenne.jpg",
+      "locator": "79k5driver · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-declasse-98-burrito",
+      "type": "Fotografia",
+      "title": "2021 Chevrolet Express 2500 WT Cargo in Summit White, Front Left, 05-22-2022.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Express_2500_WT_Cargo_in_Summit_White,_Front_Left,_05-22-2022.jpg",
+      "locator": "Elise240SX · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-declasse-granger",
+      "type": "Fotografia",
+      "title": "2015 Chevrolet Suburban 1500 LTZ, front 4.18.19.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2015_Chevrolet_Suburban_1500_LTZ,_front_4.18.19.jpg",
+      "locator": "Kevauto · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-declasse-granger-3600lx",
+      "type": "Fotografia",
+      "title": "2015 Chevrolet Suburban 1500 LTZ, front 4.18.19.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2015_Chevrolet_Suburban_1500_LTZ,_front_4.18.19.jpg",
+      "locator": "Kevauto · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-dingus-garda",
+      "type": "Fotografia",
+      "title": "USCG RB-S 25595.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:USCG_RB-S_25595.JPG",
+      "locator": "Captain-tucker · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-dinka-85-blista",
+      "type": "Fotografia",
+      "title": "Honda CR-X 1987.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_CR-X_1987.jpg",
+      "locator": "韋駄天狗 · CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/ · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-dinka-chavos-xs",
+      "type": "Fotografia",
+      "title": "2023 Honda Accord LX, front left, 07-13-2023.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_LX,_front_left,_07-13-2023.jpg",
+      "locator": "MercurySable99 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-dinka-double-t",
+      "type": "Fotografia",
+      "title": "2024 Honda CBR1000RR-R Fireblade SP.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2024_Honda_CBR1000RR-R_Fireblade_SP.jpg",
+      "locator": "Chanokchon · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-dinka-sugoi",
+      "type": "Fotografia",
+      "title": "2024 Honda Civic Type R, front right, 06-15-2024.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2024_Honda_Civic_Type_R,_front_right,_06-15-2024.jpg",
+      "locator": "MercurySable99 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-dundreary-93-arcturus",
+      "type": "Fotografia",
+      "title": "1998 Lincoln Mark VIII LSC in red, front left.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1998_Lincoln_Mark_VIII_LSC_in_red,_front_left.jpg",
+      "locator": "Mr.choppers · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-dundreary-landstalker-xl",
+      "type": "Fotografia",
+      "title": "2019 Lincoln Navigator 'Reserve', front 8.29.20.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2019_Lincoln_Navigator_%27Reserve%27,_front_8.29.20.jpg",
+      "locator": "Kevauto · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-gallivanter-baller",
+      "type": "Fotografia",
+      "title": "2015 Land Rover Range Rover Sport HSE 3.0 Front.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Range_Rover_Sport_HSE_3.0_Front.jpg",
+      "locator": "Vauxford · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-gallivanter-baller-st-d",
+      "type": "Fotografia",
+      "title": "2022 Land Rover Range Rover SE P440e AWD Automatic 3.0 Front.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg",
+      "locator": "Vauxford · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-granforma-zorrusso",
+      "type": "Fotografia",
+      "title": "2017-03-07 Geneva Motor Show 0818 (cropped).JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:2017-03-07_Geneva_Motor_Show_0818_(cropped).JPG",
+      "locator": "Norbert Aepli, Switzerland ( User:Noebu ) · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-grotti-95-cheetah",
+      "type": "Fotografia",
+      "title": "Ferrari Testarossa IMG 3043.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_IMG_3043.jpg",
+      "locator": "Alexander Migl · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-grotti-carbonizzare",
+      "type": "Fotografia",
+      "title": "2013 Ferrari California 4.3L Hagerty parking lot 6.1.19.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2013_Ferrari_California_4.3L_Hagerty_parking_lot_6.1.19.jpg",
+      "locator": "Kevauto · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-grotti-itali-rsx",
+      "type": "Fotografia",
+      "title": "Red 2019 Ferrari SF90 Stradale (48264238897) (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Red_2019_Ferrari_SF90_Stradale_(48264238897)_(cropped).jpg",
+      "locator": "Alexandre Prevot from Nancy, France · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-hauners-industries-apc",
+      "type": "Fotografia",
+      "title": "Stryker ICV front q.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stryker_ICV_front_q.jpg",
+      "locator": "U.S. Army · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-hauners-industries-brigade",
+      "type": "Fotografia",
+      "title": "M-ATV LiveFireDemo Photo3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:M-ATV_LiveFireDemo_Photo3.jpg",
+      "locator": "https://oshkoshdefense.com/photo-gallery/?category=Vehicles · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-hauners-industries-cargobob",
+      "type": "Fotografia",
+      "title": "CH-53K-King-Stallion-induction-NAS-Patuxent-River- cropped.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:CH-53K-King-Stallion-induction-NAS-Patuxent-River-_cropped.jpg",
+      "locator": "Lance Cpl. Elias E. Pimentel III cropped by FOX 52 · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-hauners-industries-p-996-lazer",
+      "type": "Fotografia",
+      "title": "F-16 June 2008.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:F-16_June_2008.jpg",
+      "locator": "Master Sgt. Andy Dunaway · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-hauners-industries-rhino-tank",
+      "type": "Fotografia",
+      "title": "M1A2 SEP v3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:M1A2_SEP_v3.jpg",
+      "locator": "Spc. Kali Ecton · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-hauners-industries-ridgway",
+      "type": "Fotografia",
+      "title": "2015 MCAS Beaufort Air Show 041215-M-CG676-161.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2015_MCAS_Beaufort_Air_Show_041215-M-CG676-161.jpg",
+      "locator": "U.S. Marine Corps photo by Lance Cpl. Olivia G. Ortiz/Released · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-hulls-pontoon",
+      "type": "Fotografia",
+      "title": "Pontoon boat.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pontoon_boat.jpg",
+      "locator": "The original uploader was Ke4roh at English Wikipedia . · CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/ · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-interstate-80-yankee",
+      "type": "Fotografia",
+      "title": "1989 International S1754 dump truck.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1989_International_S1754_dump_truck.jpg",
+      "locator": "Mr.choppers · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-invetero-64-coquette",
+      "type": "Fotografia",
+      "title": "1963 Chevrolet Corvette Sting Ray Sport Coupe, front left, 08-25-2024.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1963_Chevrolet_Corvette_Sting_Ray_Sport_Coupe,_front_left,_08-25-2024.jpg",
+      "locator": "MercurySable99 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-invetero-coquette",
+      "type": "Fotografia",
+      "title": "2015 Chevrolet Corvette Z06 in Velocity Yellow, Front Right, 08-06-2022.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2015_Chevrolet_Corvette_Z06_in_Velocity_Yellow,_Front_Right,_08-06-2022.jpg",
+      "locator": "Elise240SX · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-invetero-coquette-d10",
+      "type": "Fotografia",
+      "title": "Chevrolet Corvette C8 IAA 2021 1X7A0156.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C8_IAA_2021_1X7A0156.jpg",
+      "locator": "Alexander Migl · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-jobuilt-81-phantom-custom",
+      "type": "Fotografia",
+      "title": "2003 Peterbilt 379.jpeg",
+      "url": "https://commons.wikimedia.org/wiki/File:2003_Peterbilt_379.jpeg",
+      "locator": "55BelAirGasser · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-jobuilt-mb2-10",
+      "type": "Fotografia",
+      "title": "Freightliner Business Class M2 box rigid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Freightliner_Business_Class_M2_box_rigid.jpg",
+      "locator": "Mr.choppers · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-karin-84-rebel",
+      "type": "Fotografia",
+      "title": "2016 Toyota HiLux Invincible D-4D 4WD 2.4 Front.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg",
+      "locator": "Vauxford · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-karin-85-futo",
+      "type": "Fotografia",
+      "title": "1983 Toyota Corolla Levin.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1983_Toyota_Corolla_Levin.jpg",
+      "locator": "TTTNIS · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-karin-allander",
+      "type": "Fotografia",
+      "title": "2024 Toyota RAV4 Prime XSE Premium in Silver Sky with Midnight Black roof, front left.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof,_front_left.jpg",
+      "locator": "Mr.choppers · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-karin-asterope-gz",
+      "type": "Fotografia",
+      "title": "2018 Toyota Camry (ASV70R) Ascent sedan (2018-08-27) 01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-08-27)_01.jpg",
+      "locator": "EurovisionNim · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-karin-contender",
+      "type": "Fotografia",
+      "title": "2022 Toyota Tundra Limited CrewMax Short Bed 4x4 with TRD Off-Road Package, front left, 11-01-2022.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2022_Toyota_Tundra_Limited_CrewMax_Short_Bed_4x4_with_TRD_Off-Road_Package,_front_left,_11-01-2022.jpg",
+      "locator": "MercurySable99 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-karin-intruder",
+      "type": "Fotografia",
+      "title": "2019 Toyota Avalon XSE in Ruby Flare Pearl, Front Right, 09-05-2022.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2019_Toyota_Avalon_XSE_in_Ruby_Flare_Pearl,_Front_Right,_09-05-2022.jpg",
+      "locator": "Elise240SX · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-karin-vivanite",
+      "type": "Fotografia",
+      "title": "2021 Toyota Sienna XLE Hybrid, front 12.21.21.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Sienna_XLE_Hybrid,_front_12.21.21.jpg",
+      "locator": "Kevauto · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-lapwing-300-h",
+      "type": "Fotografia",
+      "title": "Air Tractor AT-502B (VH-HGV) taxiing at Wagga Wagga Airport.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Air_Tractor_AT-502B_(VH-HGV)_taxiing_at_Wagga_Wagga_Airport.jpg",
+      "locator": "Bidgee · CC BY-SA 3.0 au · https://creativecommons.org/licenses/by-sa/3.0/au/deed.en · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-lapwing-mallard",
+      "type": "Fotografia",
+      "title": "N763DT Extra EA-300L.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:N763DT_Extra_EA-300L.jpg",
+      "locator": "Tomás Del Coro · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-lapwing-nimbus",
+      "type": "Fotografia",
+      "title": "N975QS 2002 Cessna 750 C-N 750-0175 Citation X (7039507775).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:N975QS_2002_Cessna_750_C-N_750-0175_Citation_X_(7039507775).jpg",
+      "locator": "Tomás Del Coro from Las Vegas, Nevada, USA · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-maibatsu-corporation-97-penumbra-ff",
+      "type": "Fotografia",
+      "title": "Mitsubishi Eclipse -- 09-08-2009.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Eclipse_--_09-08-2009.jpg",
+      "locator": "IFCAR · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-maibatsu-corporation-penumbra",
+      "type": "Fotografia",
+      "title": "Mitsubishi Eclipse -- 09-08-2009.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Eclipse_--_09-08-2009.jpg",
+      "locator": "IFCAR · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-pfister-neon",
+      "type": "Fotografia",
+      "title": "2020 Porsche Taycan 4S 79kWh Front.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S_79kWh_Front.jpg",
+      "locator": "Vauxford · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-piccia-furia",
+      "type": "Fotografia",
+      "title": "2022 Pininfarina Battista in Oro Liquido and Nero Torino, front right.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2022_Pininfarina_Battista_in_Oro_Liquido_and_Nero_Torino,_front_right.jpg",
+      "locator": "Mr.choppers · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-principe-alvino-v1",
+      "type": "Fotografia",
+      "title": "Ducati Panigale V2S 2025.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ducati_Panigale_V2S_2025.jpg",
+      "locator": "AVMOTO · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-progen-emerus",
+      "type": "Fotografia",
+      "title": "McLaren Senna IMG 3279.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:McLaren_Senna_IMG_3279.jpg",
+      "locator": "Alexander Migl · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-55-stanier",
+      "type": "Fotografia",
+      "title": "1955 Ford Crown Victoria 2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1955_Ford_Crown_Victoria_2.jpg",
+      "locator": "User Morven on en.wikipedia · CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/ · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-56-slamvan",
+      "type": "Fotografia",
+      "title": "1956 Ford F-100 in Bright Red (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1956_Ford_F-100_in_Bright_Red_(cropped).jpg",
+      "locator": "crudmucosa · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-65-dominator",
+      "type": "Fotografia",
+      "title": "1965 Ford Mustang 2D Hardtop Front.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1965_Ford_Mustang_2D_Hardtop_Front.jpg",
+      "locator": "Kroelleboelle · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-67-dominator-buggy",
+      "type": "Fotografia",
+      "title": "1965 Ford Mustang 2D Hardtop Front.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1965_Ford_Mustang_2D_Hardtop_Front.jpg",
+      "locator": "Kroelleboelle · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-70-reclaimer",
+      "type": "Fotografia",
+      "title": "1974 Ford F100 Pickup (15957127573).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1974_Ford_F100_Pickup_(15957127573).jpg",
+      "locator": "Sicnag · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-aleutian",
+      "type": "Fotografia",
+      "title": "2022 Ford Expedition Platinum unmarked unit, front 4.14.23.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2022_Ford_Expedition_Platinum_unmarked_unit,_front_4.14.23.jpg",
+      "locator": "Kevauto · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-caracara-4x4",
+      "type": "Fotografia",
+      "title": "Edit -1-19 (54248040892) (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Edit_-1-19_(54248040892)_(cropped).jpg",
+      "locator": "Dane from Metamora, Mi · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-dominator",
+      "type": "Fotografia",
+      "title": "Shelby Mustang GT500 Goodwood 001.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Shelby_Mustang_GT500_Goodwood_001.jpg",
+      "locator": "Ford Motor Company · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-dominator-asp",
+      "type": "Fotografia",
+      "title": "2004 Cobra.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2004_Cobra.jpg",
+      "locator": "Marylandstater · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-guardian-tx2",
+      "type": "Fotografia",
+      "title": "Liberty Public Schools Ford F250, MY2025.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Liberty_Public_Schools_Ford_F250,_MY2025.jpg",
+      "locator": "Rjs2004isawesome · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-lowline",
+      "type": "Fotografia",
+      "title": "2010 Ford Taurus Limited 2 -- 10-31-2009.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2010_Ford_Taurus_Limited_2_--_10-31-2009.jpg",
+      "locator": "IFCAR · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-montagne",
+      "type": "Fotografia",
+      "title": "Ford Explorer (sixth generation) IMG 6063.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ford_Explorer_(sixth_generation)_IMG_6063.jpg",
+      "locator": "Alexander Migl · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-montagne-pickup",
+      "type": "Fotografia",
+      "title": "Ford Explorer Sport Trac 4.0 2004 (16480177350).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ford_Explorer_Sport_Trac_4.0_2004_(16480177350).jpg",
+      "locator": "order_242 from Chile · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-reclaimer",
+      "type": "Fotografia",
+      "title": "Ford Ranger (T6, P703) Wildtrak IMG 7320.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ford_Ranger_(T6,_P703)_Wildtrak_IMG_7320.jpg",
+      "locator": "Alexander-93 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-riata",
+      "type": "Fotografia",
+      "title": "Ford Bronco (6th generation) Outer Banks 1X7A0384.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ford_Bronco_(6th_generation)_Outer_Banks_1X7A0384.jpg",
+      "locator": "Alexander Migl · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-rumpo",
+      "type": "Fotografia",
+      "title": "Ford E-Series wagon.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ford_E-Series_wagon.jpg",
+      "locator": "IFCAR · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-sandking-xt",
+      "type": "Fotografia",
+      "title": "Liberty Public Schools Ford F250, MY2025.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Liberty_Public_Schools_Ford_F250,_MY2025.jpg",
+      "locator": "Rjs2004isawesome · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-shifter",
+      "type": "Fotografia",
+      "title": "2016 Ford Transit 350 2.2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2016_Ford_Transit_350_2.2.jpg",
+      "locator": "Vauxford · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-shuttle",
+      "type": "Fotografia",
+      "title": "2016 Ford Transit 350 2.2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2016_Ford_Transit_350_2.2.jpg",
+      "locator": "Vauxford · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-speedo",
+      "type": "Fotografia",
+      "title": "2021 Chevrolet Express 2500 WT Cargo in Summit White, Front Left, 05-22-2022.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Express_2500_WT_Cargo_in_Summit_White,_Front_Left,_05-22-2022.jpg",
+      "locator": "Elise240SX · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-vapid-stanier-g2",
+      "type": "Fotografia",
+      "title": "Ford Crown Victoria LX.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ford_Crown_Victoria_LX.jpg",
+      "locator": "IFCAR · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-western-motorcycle-company-72-cliffhanger",
+      "type": "Fotografia",
+      "title": "XR-750 motorcycle racing at Scioto Downs Turn 4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:XR-750_motorcycle_racing_at_Scioto_Downs_Turn_4.jpg",
+      "locator": "Kev from Pittsburgh, Pa · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-whiffler-bus",
+      "type": "Fotografia",
+      "title": "DDOT XDE40 2532 inside Coolidge Terminal garage.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:DDOT_XDE40_2532_inside_Coolidge_Terminal_garage.jpg",
+      "locator": "42-BRT · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-willard-90-lasso",
+      "type": "Fotografia",
+      "title": "1988 Buick Reatta, front left.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1988_Buick_Reatta,_front_left.jpg",
+      "locator": "Mr.choppers · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-albany-50-hermes",
+      "type": "Fotografia",
+      "title": "1950 Mercury Eight Custom Planet Voodoo.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1950_Mercury_Eight_Custom_Planet_Voodoo.jpg",
+      "locator": "Calreyn88 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-annis-95-hellion",
+      "type": "Fotografia",
+      "title": "Nissan Patrol Y60 Safari 1996.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nissan_Patrol_Y60_Safari_1996.jpg",
+      "locator": "Ethan Llamas · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-benefactor-schutzen",
+      "type": "Fotografia",
+      "title": "Mercedes-Benz Vision Maybach 6 Cabriolet Concept.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Vision_Maybach_6_Cabriolet_Concept.jpg",
+      "locator": "Rutger van der Maar · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-benefactor-xls",
+      "type": "Fotografia",
+      "title": "MERCEDES-BENZ GL-CLASS (X164) China.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GL-CLASS_(X164)_China.jpg",
+      "locator": "Dinkun Chen · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-dinka-verus",
+      "type": "Fotografia",
+      "title": "Honda FourTrax Rancher.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_FourTrax_Rancher.jpg",
+      "locator": "DoD photo by TSGT Joan D Anderson-Brown, USAF · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-dundreary-65-chino",
+      "type": "Fotografia",
+      "title": "1965 Lincoln Continental Sedan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1965_Lincoln_Continental_Sedan.jpg",
+      "locator": "Norbert Schnitzler · CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/ · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-stanley-furrow-tc-2350",
+      "type": "Fotografia",
+      "title": "Massey Ferguson 3050 Traktor.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Massey_Ferguson_3050_Traktor.jpg",
+      "locator": "JoachimKohler-HB · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-taci-ragno",
+      "type": "Fotografia",
+      "title": "Piaggio Vespa Primavera 125.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Piaggio_Vespa_Primavera_125.jpg",
+      "locator": "Corvettec6r · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-truffade-thrax",
+      "type": "Fotografia",
+      "title": "Bugatti Divo, GIMS 2019, Le Grand-Saconnex (GIMS0029).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Divo,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0029).jpg",
+      "locator": "Matti Blume · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-ubermacht-85-sentinel",
+      "type": "Fotografia",
+      "title": "BMW E30-2C IMG 9627.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:BMW_E30-2C_IMG_9627.jpg",
+      "locator": "Alexander-93 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-maibatsu-corporation-sanchez",
+      "type": "Fotografia",
+      "title": "Yamaha YZ 450 F - EICMA 2024.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_YZ_450_F_-_EICMA_2024.jpg",
+      "locator": "Saggittarius A · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-mammoth-92-patriot",
+      "type": "Fotografia",
+      "title": "94-00 AM General Hummer soft top.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:94-00_AM_General_Hummer_soft_top.jpg",
+      "locator": "MercurySable99 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-mammoth-dodo",
+      "type": "Fotografia",
+      "title": "Cessna.206h.stationair2.arp.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cessna.206h.stationair2.arp.jpg",
+      "locator": "Arpingstone · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-nagasaki-carbon-rs",
+      "type": "Fotografia",
+      "title": "Ducati 1199.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ducati_1199.jpg",
+      "locator": "Klaus Nahr · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-nagasaki-nimbe",
+      "type": "Fotografia",
+      "title": "Zuma125.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Zuma125.png",
+      "locator": "Domesticated om at English Wikipedia · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-pegassi-96-infernus",
+      "type": "Fotografia",
+      "title": "1995 Lamborghini Diablo SE 30.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1995_Lamborghini_Diablo_SE_30.jpg",
+      "locator": "MrWalkr · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-pegassi-tempesta",
+      "type": "Fotografia",
+      "title": "2017 Lamborghini Huracan LP610.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2017_Lamborghini_Huracan_LP610.jpg",
+      "locator": "MrWalkr · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-pegassi-toros",
+      "type": "Fotografia",
+      "title": "Lamborghini Urus SE DSC 8524.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8524.jpg",
+      "locator": "Alexander Migl · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-pegassi-vitello",
+      "type": "Fotografia",
+      "title": "Lamborghini Aventador S (44554).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_(44554).jpg",
+      "locator": "Calreyn88 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-pfister-88-comet",
+      "type": "Fotografia",
+      "title": "1976 Porsche 930 Turbo, Emerald Green met, front left.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1976_Porsche_930_Turbo,_Emerald_Green_met,_front_left.jpg",
+      "locator": "Mr.choppers · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-pfister-astron",
+      "type": "Fotografia",
+      "title": "Porsche Macan 4 IMG 2153.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IMG_2153.jpg",
+      "locator": "Alexander-93 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-pfister-comet-s2",
+      "type": "Fotografia",
+      "title": "2025 Porsche 992 Carrera convertible DSC 7026.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_DSC_7026.jpg",
+      "locator": "Alexander Migl · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-pfister-growler",
+      "type": "Fotografia",
+      "title": "2018 Porsche 718 Cayman S S-A 2.5 Front.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg",
+      "locator": "Vauxford · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-schyster-72-deviant",
+      "type": "Fotografia",
+      "title": "1971 AMC Javelin SST red Kenosha street.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:1971_AMC_Javelin_SST_red_Kenosha_street.JPG",
+      "locator": "CZmarlin — Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here . Thank you! · Public domain · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "fonte-ref-foto-schyster-pmp-700",
+      "type": "Fotografia",
+      "title": "2016 Chrysler 300 Limited AWD front 4.22.19.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2016_Chrysler_300_Limited_AWD_front_4.22.19.jpg",
+      "locator": "Kevauto · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · Conversão para WebP",
+      "checkedAt": "2026-11-26"
     }
   ],
   "assets": [
@@ -43109,6 +44773,1239 @@
       "credit": "Garagem de Leonida",
       "usageBasis": "Ícone editorial",
       "sourceId": "emblema-generico"
+    },
+    {
+      "id": "ref-foto-albany-77-manana",
+      "path": "/media/marcas/albany/comparacoes/lincoln_continental_mark_iv_77_manana.webp",
+      "alt": "Fotografia de referência: 1975 Lincoln Continental Mark IV, Dutch licence registration 21-YB-60 p1",
+      "kind": "Fotografia",
+      "credit": "AlfvanBeem",
+      "usageBasis": "CC0",
+      "sourceId": "fonte-ref-foto-albany-77-manana"
+    },
+    {
+      "id": "ref-foto-albany-cavalcade-xl",
+      "path": "/media/marcas/albany/comparacoes/cadillac_escalade_cavalcade_xl.webp",
+      "alt": "Fotografia de referência: Cadillac Escalade (GMTT1XX) IMG 0799",
+      "kind": "Fotografia",
+      "credit": "Alexander-93",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-albany-cavalcade-xl"
+    },
+    {
+      "id": "ref-foto-albany-primo",
+      "path": "/media/marcas/albany/comparacoes/cadillac_dts_primo.webp",
+      "alt": "Fotografia de referência: Silver 2006 Cadillac DTS",
+      "kind": "Fotografia",
+      "credit": "ToyChest",
+      "usageBasis": "CC0",
+      "sourceId": "fonte-ref-foto-albany-primo"
+    },
+    {
+      "id": "ref-foto-albany-v-str",
+      "path": "/media/marcas/albany/comparacoes/cadillac_cts_v_v_str.webp",
+      "alt": "Fotografia de referência: Cadillac CTS-V - Mondial de l'Automobile de Paris 2012 - 005",
+      "kind": "Fotografia",
+      "credit": "Thesupermat",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-albany-v-str"
+    },
+    {
+      "id": "ref-foto-annis-90-elegy",
+      "path": "/media/marcas/annis/comparacoes/nissan_skyline_gt_r_r32_90_elegy.webp",
+      "alt": "Fotografia de referência: Nissan Skyline GT-R R32 (33539)",
+      "kind": "Fotografia",
+      "credit": "Calreyn88",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-annis-90-elegy"
+    },
+    {
+      "id": "ref-foto-ascot-paragon",
+      "path": "/media/marcas/ascot/comparacoes/bentley_continental_gt_paragon.webp",
+      "alt": "Fotografia de referência: Bentley Continental GT First Edition (49919050697) (cropped) (cropped)",
+      "kind": "Fotografia",
+      "credit": "Alexandre Prevot from Nancy, France",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-ascot-paragon"
+    },
+    {
+      "id": "ref-foto-benefactor-dubsta",
+      "path": "/media/marcas/benefactor/comparacoes/mercedes_benz_classe_g_dubsta.webp",
+      "alt": "Fotografia de referência: Mercedes-Benz W463 G 350 BlueTEC 01 (cropped)",
+      "kind": "Fotografia",
+      "credit": "Julian Herzog ( Website )",
+      "usageBasis": "CC BY 4.0",
+      "sourceId": "fonte-ref-foto-benefactor-dubsta"
+    },
+    {
+      "id": "ref-foto-benefactor-schafter-s",
+      "path": "/media/marcas/benefactor/comparacoes/mercedes_benz_classe_c_w205_schafter_s.webp",
+      "alt": "Fotografia de referência: Mercedes-Benz C 200 Avantgarde (W 205) – Frontansicht, 26. April 2014, Düsseldorf",
+      "kind": "Fotografia",
+      "credit": "M 93",
+      "usageBasis": "CC BY-SA 3.0 de",
+      "sourceId": "fonte-ref-foto-benefactor-schafter-s"
+    },
+    {
+      "id": "ref-foto-benefactor-schafter-v12",
+      "path": "/media/marcas/benefactor/comparacoes/brabus_e_v12_schafter_v12.webp",
+      "alt": "Fotografia de referência: Mercedes-benz EV12 Brabus W212 (10194903345)",
+      "kind": "Fotografia",
+      "credit": "nakhon100",
+      "usageBasis": "CC BY 2.0",
+      "sourceId": "fonte-ref-foto-benefactor-schafter-v12"
+    },
+    {
+      "id": "ref-foto-benefactor-spritz",
+      "path": "/media/marcas/benefactor/comparacoes/mercedes_benz_sprinter_spritz.webp",
+      "alt": "Fotografia de referência: 2019 Mercedes-Benz Sprinter 314 CDi 2.1",
+      "kind": "Fotografia",
+      "credit": "Vauxford",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-benefactor-spritz"
+    },
+    {
+      "id": "ref-foto-bf-73-injection",
+      "path": "/media/marcas/bf/comparacoes/meyers_manx_73_injection.webp",
+      "alt": "Fotografia de referência: Hamburg Prototyp Meyers Manx Pre-Tag Dune Buggy 03",
+      "kind": "Fotografia",
+      "credit": "[[User:Ad Meskens| Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens . Example: © Ad Meskens / Wikimedia Commons If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated. This image is not in the public domain. A statement such as \"From Wikimedia Commons\" or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file's license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license. ]]",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-bf-73-injection"
+    },
+    {
+      "id": "ref-foto-bf-greta",
+      "path": "/media/marcas/bf/comparacoes/volkswagen_jetta_greta.webp",
+      "alt": "Fotografia de referência: Volkswagen Jetta VI GLI IMG 8936",
+      "kind": "Fotografia",
+      "credit": "Alexander-93",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-bf-greta"
+    },
+    {
+      "id": "ref-foto-bottcher-015a",
+      "path": "/media/marcas/bottcher/comparacoes/boeing_767_015a.webp",
+      "alt": "Fotografia de referência: Delta Air Lines B767-332 N130DL",
+      "kind": "Fotografia",
+      "credit": "Delta_Air_Lines_B767-300_N130DL.jpg : Richard Snyder from San Jose, CA, United States of America derivative work: Altair78 ( talk )",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-bottcher-015a"
+    },
+    {
+      "id": "ref-foto-bottcher-020",
+      "path": "/media/marcas/bottcher/comparacoes/boeing_747_020.webp",
+      "alt": "Fotografia de referência: Thai Airways International Boeing 747-4D7 HS-TGP MUC 2015 03",
+      "kind": "Fotografia",
+      "credit": "Julian Herzog ( Website )",
+      "usageBasis": "CC BY 4.0",
+      "sourceId": "fonte-ref-foto-bottcher-020"
+    },
+    {
+      "id": "ref-foto-bottcher-duster",
+      "path": "/media/marcas/bottcher/comparacoes/boeing_stearman_model_75_duster.webp",
+      "alt": "Fotografia de referência: Boeing-Stearman Model 75 (PT-13D)",
+      "kind": "Fotografia",
+      "credit": "Gzzz",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-bottcher-duster"
+    },
+    {
+      "id": "ref-foto-bravado-69-gauntlet-custom",
+      "path": "/media/marcas/bravado/comparacoes/dodge_challenger_69_gauntlet_custom.webp",
+      "alt": "Fotografia de referência: 1970 Dodge Challenger RT 440 Magnum (13440447413)",
+      "kind": "Fotografia",
+      "credit": "Sicnag",
+      "usageBasis": "CC BY 2.0",
+      "sourceId": "fonte-ref-foto-bravado-69-gauntlet-custom"
+    },
+    {
+      "id": "ref-foto-bravado-79-youga-xl",
+      "path": "/media/marcas/bravado/comparacoes/dodge_ram_van_79_youga_xl.webp",
+      "alt": "Fotografia de referência: 1990 Dodge Ram 350 Maxi, front right",
+      "kind": "Fotografia",
+      "credit": "Mr.choppers",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-bravado-79-youga-xl"
+    },
+    {
+      "id": "ref-foto-bravado-banshee",
+      "path": "/media/marcas/bravado/comparacoes/dodge_viper_banshee.webp",
+      "alt": "Fotografia de referência: \" 14 Fiat-Chrysler SRT Viper GTS (cropped)",
+      "kind": "Fotografia",
+      "credit": "Patrick Corcoran",
+      "usageBasis": "CC BY 2.0 it",
+      "sourceId": "fonte-ref-foto-bravado-banshee"
+    },
+    {
+      "id": "ref-foto-bravado-bison",
+      "path": "/media/marcas/bravado/comparacoes/dodge_ram_bison.webp",
+      "alt": "Fotografia de referência: 2017 Ram 1500 Express Crew Cab, front left, 09-02-2022",
+      "kind": "Fotografia",
+      "credit": "MercurySable99",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-bravado-bison"
+    },
+    {
+      "id": "ref-foto-bravado-bison-1800",
+      "path": "/media/marcas/bravado/comparacoes/ram_1500_bison_1800.webp",
+      "alt": "Fotografia de referência: 2017 Ram 1500 Express Crew Cab, front left, 09-02-2022",
+      "kind": "Fotografia",
+      "credit": "MercurySable99",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-bravado-bison-1800"
+    },
+    {
+      "id": "ref-foto-bravado-bogan",
+      "path": "/media/marcas/bravado/comparacoes/dodge_stratus_bogan.webp",
+      "alt": "Fotografia de referência: 2004-2006 Dodge Stratus -- 03-09-2011",
+      "kind": "Fotografia",
+      "credit": "IFCAR",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-bravado-bogan"
+    },
+    {
+      "id": "ref-foto-bravado-dorado",
+      "path": "/media/marcas/bravado/comparacoes/dodge_durango_dorado.webp",
+      "alt": "Fotografia de referência: 2021 Dodge Durango GT (facelift), front 6.21.22",
+      "kind": "Fotografia",
+      "credit": "Kevauto",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-bravado-dorado"
+    },
+    {
+      "id": "ref-foto-bravado-gresley-xt",
+      "path": "/media/marcas/bravado/comparacoes/dodge_durango_gresley_xt.webp",
+      "alt": "Fotografia de referência: 2021 Dodge Durango GT (facelift), front 6.21.22",
+      "kind": "Fotografia",
+      "credit": "Kevauto",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-bravado-gresley-xt"
+    },
+    {
+      "id": "ref-foto-bravado-sojourn",
+      "path": "/media/marcas/bravado/comparacoes/dodge_grand_caravan_sojourn.webp",
+      "alt": "Fotografia de referência: 2011 Dodge Grand Caravan Mainstreet -- 02-17-2011",
+      "kind": "Fotografia",
+      "credit": "IFCAR",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-bravado-sojourn"
+    },
+    {
+      "id": "ref-foto-bravado-swamp-blaster",
+      "path": "/media/marcas/bravado/comparacoes/swamp_buggy_buggy_de_pantano_swamp_blaster.webp",
+      "alt": "Fotografia de referência: Swamp buggy in Naples Florida Swamp Buggy Parade",
+      "kind": "Fotografia",
+      "credit": "naplesrealestate",
+      "usageBasis": "CC BY 2.0",
+      "sourceId": "fonte-ref-foto-bravado-swamp-blaster"
+    },
+    {
+      "id": "ref-foto-brute-rental-bus",
+      "path": "/media/marcas/brute/comparacoes/chevrolet_express_rental_bus.webp",
+      "alt": "Fotografia de referência: 2021 Chevrolet Express 2500 WT Cargo in Summit White, Front Left, 05-22-2022",
+      "kind": "Fotografia",
+      "credit": "Elise240SX",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-brute-rental-bus"
+    },
+    {
+      "id": "ref-foto-buckingham-jubilee",
+      "path": "/media/marcas/buckingham/comparacoes/rolls_royce_cullinan_jubilee.webp",
+      "alt": "Fotografia de referência: 2019 Rolls-Royce Cullinan V12 Automatic 6.75 Front",
+      "kind": "Fotografia",
+      "credit": "Vauxford",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-buckingham-jubilee"
+    },
+    {
+      "id": "ref-foto-buckingham-maverick",
+      "path": "/media/marcas/buckingham/comparacoes/bell_206_maverick.webp",
+      "alt": "Fotografia de referência: LAPD Bell 206 Jetranger",
+      "kind": "Fotografia",
+      "credit": "Mfield - Matthew Field, http://www.photography.mattfield.com",
+      "usageBasis": "CC BY 2.5",
+      "sourceId": "fonte-ref-foto-buckingham-maverick"
+    },
+    {
+      "id": "ref-foto-buckingham-shamal",
+      "path": "/media/marcas/buckingham/comparacoes/learjet_45_shamal.webp",
+      "alt": "Fotografia de referência: Bombardier Learjet 45 Gama Aviation (GMA) G-ZXZX - MSN 45-005 (5590120278)",
+      "kind": "Fotografia",
+      "credit": "Laurent ERRERA from L'Union, France",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-buckingham-shamal"
+    },
+    {
+      "id": "ref-foto-buckingham-supervolito",
+      "path": "/media/marcas/buckingham/comparacoes/eurocopter_ec145_supervolito.webp",
+      "alt": "Fotografia de referência: Stanford EC145",
+      "kind": "Fotografia",
+      "credit": "Greg Kramer",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-buckingham-supervolito"
+    },
+    {
+      "id": "ref-foto-buckingham-swift",
+      "path": "/media/marcas/buckingham/comparacoes/agustawestland_aw109_swift.webp",
+      "alt": "Fotografia de referência: RAF A109",
+      "kind": "Fotografia",
+      "credit": "Tim Felce",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-buckingham-swift"
+    },
+    {
+      "id": "ref-foto-buckingham-valkyrie",
+      "path": "/media/marcas/buckingham/comparacoes/bell_uh_1y_venom_valkyrie.webp",
+      "alt": "Fotografia de referência: UH-1Y Venom",
+      "kind": "Fotografia",
+      "credit": "Cpl. Hailey D. Clay",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-buckingham-valkyrie"
+    },
+    {
+      "id": "ref-foto-buckingham-volatus",
+      "path": "/media/marcas/buckingham/comparacoes/airbus_helicopters_h160_volatus.webp",
+      "alt": "Fotografia de referência: Airbus Helicopters H160 (cropped)",
+      "kind": "Fotografia",
+      "credit": "Berg2",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-buckingham-volatus"
+    },
+    {
+      "id": "ref-foto-buckingham-windsor-drop",
+      "path": "/media/marcas/buckingham/comparacoes/rolls_royce_dawn_windsor_drop.webp",
+      "alt": "Fotografia de referência: 2019 Rolls-Royce Dawn V12 Automatic 6.6",
+      "kind": "Fotografia",
+      "credit": "Vauxford",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-buckingham-windsor-drop"
+    },
+    {
+      "id": "ref-foto-canis-mesa",
+      "path": "/media/marcas/canis/comparacoes/jeep_wrangler_mesa.webp",
+      "alt": "Fotografia de referência: 2018 Jeep Wrangler Sahara Unlimited Multijet 2.1 Front",
+      "kind": "Fotografia",
+      "credit": "Vauxford",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-canis-mesa"
+    },
+    {
+      "id": "ref-foto-classique-68-stallion",
+      "path": "/media/marcas/classique/comparacoes/oldsmobile_cutlass_68_stallion.webp",
+      "alt": "Fotografia de referência: 1971 Cutlass Supreme convertible",
+      "kind": "Fotografia",
+      "credit": "SterlingWilke at English Wikipedia",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-classique-68-stallion"
+    },
+    {
+      "id": "ref-foto-coil-raiden",
+      "path": "/media/marcas/coil/comparacoes/tesla_model_s_raiden.webp",
+      "alt": "Fotografia de referência: Tesla Model S (Facelift ab 04-2016) (cropped)",
+      "kind": "Fotografia",
+      "credit": "Peteratkins",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-coil-raiden"
+    },
+    {
+      "id": "ref-foto-decker-crake",
+      "path": "/media/marcas/decker/comparacoes/eurocopter_ec135_crake.webp",
+      "alt": "Fotografia de referência: EC-135 - RIAT 2011 (6199185182)",
+      "kind": "Fotografia",
+      "credit": "Tim Felce (Airwolfhound)",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-decker-crake"
+    },
+    {
+      "id": "ref-foto-declasse-64-mamba-gt",
+      "path": "/media/marcas/declasse/comparacoes/shelby_cobra_64_mamba_gt.webp",
+      "alt": "Fotografia de referência: Shelby AC 427 Cobra vl blue",
+      "kind": "Fotografia",
+      "credit": "Stahlkocher",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-declasse-64-mamba-gt"
+    },
+    {
+      "id": "ref-foto-declasse-67-yosemite",
+      "path": "/media/marcas/declasse/comparacoes/chevrolet_c10_67_yosemite.webp",
+      "alt": "Fotografia de referência: 1970 Chevrolet C10 Pickup (cropped)",
+      "kind": "Fotografia",
+      "credit": "Sicnag",
+      "usageBasis": "CC BY 2.0",
+      "sourceId": "fonte-ref-foto-declasse-67-yosemite"
+    },
+    {
+      "id": "ref-foto-declasse-72-picador",
+      "path": "/media/marcas/declasse/comparacoes/chevrolet_el_camino_72_picador.webp",
+      "alt": "Fotografia de referência: 1969 Chevrolet El Camino SS, front 5.19.19",
+      "kind": "Fotografia",
+      "credit": "Kevauto",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-declasse-72-picador"
+    },
+    {
+      "id": "ref-foto-declasse-81-walton",
+      "path": "/media/marcas/declasse/comparacoes/chevrolet_s_10_81_walton.webp",
+      "alt": "Fotografia de referência: 98-04 Chevrolet S-10",
+      "kind": "Fotografia",
+      "credit": "IFCAR",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-declasse-81-walton"
+    },
+    {
+      "id": "ref-foto-declasse-86-rancher",
+      "path": "/media/marcas/declasse/comparacoes/chevrolet_k5_blazer_86_rancher.webp",
+      "alt": "Fotografia de referência: 1979 Chevrolet K5 Blazer Cheyenne",
+      "kind": "Fotografia",
+      "credit": "79k5driver",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-declasse-86-rancher"
+    },
+    {
+      "id": "ref-foto-declasse-98-burrito",
+      "path": "/media/marcas/declasse/comparacoes/chevrolet_express_98_burrito.webp",
+      "alt": "Fotografia de referência: 2021 Chevrolet Express 2500 WT Cargo in Summit White, Front Left, 05-22-2022",
+      "kind": "Fotografia",
+      "credit": "Elise240SX",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-declasse-98-burrito"
+    },
+    {
+      "id": "ref-foto-declasse-granger",
+      "path": "/media/marcas/declasse/comparacoes/chevrolet_suburban_granger.webp",
+      "alt": "Fotografia de referência: 2015 Chevrolet Suburban 1500 LTZ, front 4.18.19",
+      "kind": "Fotografia",
+      "credit": "Kevauto",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-declasse-granger"
+    },
+    {
+      "id": "ref-foto-declasse-granger-3600lx",
+      "path": "/media/marcas/declasse/comparacoes/chevrolet_suburban_granger_3600lx.webp",
+      "alt": "Fotografia de referência: 2015 Chevrolet Suburban 1500 LTZ, front 4.18.19",
+      "kind": "Fotografia",
+      "credit": "Kevauto",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-declasse-granger-3600lx"
+    },
+    {
+      "id": "ref-foto-dingus-garda",
+      "path": "/media/marcas/dingus/comparacoes/us_coast_guard_response_boatsmall_garda.webp",
+      "alt": "Fotografia de referência: USCG RB-S 25595",
+      "kind": "Fotografia",
+      "credit": "Captain-tucker",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-dingus-garda"
+    },
+    {
+      "id": "ref-foto-dinka-85-blista",
+      "path": "/media/marcas/dinka/comparacoes/honda_cr_x_85_blista.webp",
+      "alt": "Fotografia de referência: Honda CR-X 1987",
+      "kind": "Fotografia",
+      "credit": "韋駄天狗",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-dinka-85-blista"
+    },
+    {
+      "id": "ref-foto-dinka-chavos-xs",
+      "path": "/media/marcas/dinka/comparacoes/honda_accord_chavos_xs.webp",
+      "alt": "Fotografia de referência: 2023 Honda Accord LX, front left, 07-13-2023",
+      "kind": "Fotografia",
+      "credit": "MercurySable99",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-dinka-chavos-xs"
+    },
+    {
+      "id": "ref-foto-dinka-double-t",
+      "path": "/media/marcas/dinka/comparacoes/honda_cbr_double_t.webp",
+      "alt": "Fotografia de referência: 2024 Honda CBR1000RR-R Fireblade SP",
+      "kind": "Fotografia",
+      "credit": "Chanokchon",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-dinka-double-t"
+    },
+    {
+      "id": "ref-foto-dinka-sugoi",
+      "path": "/media/marcas/dinka/comparacoes/honda_civic_type_r_sugoi.webp",
+      "alt": "Fotografia de referência: 2024 Honda Civic Type R, front right, 06-15-2024",
+      "kind": "Fotografia",
+      "credit": "MercurySable99",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-dinka-sugoi"
+    },
+    {
+      "id": "ref-foto-dundreary-93-arcturus",
+      "path": "/media/marcas/dundreary/comparacoes/lincoln_mark_viii_93_arcturus.webp",
+      "alt": "Fotografia de referência: 1998 Lincoln Mark VIII LSC in red, front left",
+      "kind": "Fotografia",
+      "credit": "Mr.choppers",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-dundreary-93-arcturus"
+    },
+    {
+      "id": "ref-foto-dundreary-landstalker-xl",
+      "path": "/media/marcas/dundreary/comparacoes/lincoln_navigator_landstalker_xl.webp",
+      "alt": "Fotografia de referência: 2019 Lincoln Navigator 'Reserve', front 8.29.20",
+      "kind": "Fotografia",
+      "credit": "Kevauto",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-dundreary-landstalker-xl"
+    },
+    {
+      "id": "ref-foto-gallivanter-baller",
+      "path": "/media/marcas/gallivanter/comparacoes/land_rover_range_rover_sport_baller.webp",
+      "alt": "Fotografia de referência: 2015 Land Rover Range Rover Sport HSE 3.0 Front",
+      "kind": "Fotografia",
+      "credit": "Vauxford",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-gallivanter-baller"
+    },
+    {
+      "id": "ref-foto-gallivanter-baller-st-d",
+      "path": "/media/marcas/gallivanter/comparacoes/land_rover_range_rover_baller_st_d.webp",
+      "alt": "Fotografia de referência: 2022 Land Rover Range Rover SE P440e AWD Automatic 3.0 Front",
+      "kind": "Fotografia",
+      "credit": "Vauxford",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-gallivanter-baller-st-d"
+    },
+    {
+      "id": "ref-foto-granforma-zorrusso",
+      "path": "/media/marcas/granforma/comparacoes/italdesign_zerouno_zorrusso.webp",
+      "alt": "Fotografia de referência: 2017-03-07 Geneva Motor Show 0818 (cropped)",
+      "kind": "Fotografia",
+      "credit": "Norbert Aepli, Switzerland ( User:Noebu )",
+      "usageBasis": "CC BY 4.0",
+      "sourceId": "fonte-ref-foto-granforma-zorrusso"
+    },
+    {
+      "id": "ref-foto-grotti-95-cheetah",
+      "path": "/media/marcas/grotti/comparacoes/ferrari_testarossa_95_cheetah.webp",
+      "alt": "Fotografia de referência: Ferrari Testarossa IMG 3043",
+      "kind": "Fotografia",
+      "credit": "Alexander Migl",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-grotti-95-cheetah"
+    },
+    {
+      "id": "ref-foto-grotti-carbonizzare",
+      "path": "/media/marcas/grotti/comparacoes/ferrari_california_carbonizzare.webp",
+      "alt": "Fotografia de referência: 2013 Ferrari California 4.3L Hagerty parking lot 6.1.19",
+      "kind": "Fotografia",
+      "credit": "Kevauto",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-grotti-carbonizzare"
+    },
+    {
+      "id": "ref-foto-grotti-itali-rsx",
+      "path": "/media/marcas/grotti/comparacoes/ferrari_sf90_stradale_itali_rsx.webp",
+      "alt": "Fotografia de referência: Red 2019 Ferrari SF90 Stradale (48264238897) (cropped)",
+      "kind": "Fotografia",
+      "credit": "Alexandre Prevot from Nancy, France",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-grotti-itali-rsx"
+    },
+    {
+      "id": "ref-foto-hauners-industries-apc",
+      "path": "/media/marcas/hauners-industries/comparacoes/general_dynamics_stryker_apc.webp",
+      "alt": "Fotografia de referência: Stryker ICV front q",
+      "kind": "Fotografia",
+      "credit": "U.S. Army",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-hauners-industries-apc"
+    },
+    {
+      "id": "ref-foto-hauners-industries-brigade",
+      "path": "/media/marcas/hauners-industries/comparacoes/oshkosh_m_atv_brigade.webp",
+      "alt": "Fotografia de referência: M-ATV LiveFireDemo Photo3",
+      "kind": "Fotografia",
+      "credit": "https://oshkoshdefense.com/photo-gallery/?category=Vehicles",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-hauners-industries-brigade"
+    },
+    {
+      "id": "ref-foto-hauners-industries-cargobob",
+      "path": "/media/marcas/hauners-industries/comparacoes/sikorsky_ch_53k_king_stallion_cargobob.webp",
+      "alt": "Fotografia de referência: CH-53K-King-Stallion-induction-NAS-Patuxent-River- cropped",
+      "kind": "Fotografia",
+      "credit": "Lance Cpl. Elias E. Pimentel III cropped by FOX 52",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-hauners-industries-cargobob"
+    },
+    {
+      "id": "ref-foto-hauners-industries-p-996-lazer",
+      "path": "/media/marcas/hauners-industries/comparacoes/general_dynamics_f_16_fighting_falcon_p_996_lazer.webp",
+      "alt": "Fotografia de referência: F-16 June 2008",
+      "kind": "Fotografia",
+      "credit": "Master Sgt. Andy Dunaway",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-hauners-industries-p-996-lazer"
+    },
+    {
+      "id": "ref-foto-hauners-industries-rhino-tank",
+      "path": "/media/marcas/hauners-industries/comparacoes/general_dynamics_m1_abrams_rhino_tank.webp",
+      "alt": "Fotografia de referência: M1A2 SEP v3",
+      "kind": "Fotografia",
+      "credit": "Spc. Kali Ecton",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-hauners-industries-rhino-tank"
+    },
+    {
+      "id": "ref-foto-hauners-industries-ridgway",
+      "path": "/media/marcas/hauners-industries/comparacoes/am_general_hmmwv_ridgway.webp",
+      "alt": "Fotografia de referência: 2015 MCAS Beaufort Air Show 041215-M-CG676-161",
+      "kind": "Fotografia",
+      "credit": "U.S. Marine Corps photo by Lance Cpl. Olivia G. Ortiz/Released",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-hauners-industries-ridgway"
+    },
+    {
+      "id": "ref-foto-hulls-pontoon",
+      "path": "/media/marcas/hulls/comparacoes/pontao_balsa_de_conves_pontoon.webp",
+      "alt": "Fotografia de referência: Pontoon boat",
+      "kind": "Fotografia",
+      "credit": "The original uploader was Ke4roh at English Wikipedia .",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-hulls-pontoon"
+    },
+    {
+      "id": "ref-foto-interstate-80-yankee",
+      "path": "/media/marcas/interstate/comparacoes/international_harvester_s_series_80_yankee.webp",
+      "alt": "Fotografia de referência: 1989 International S1754 dump truck",
+      "kind": "Fotografia",
+      "credit": "Mr.choppers",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-interstate-80-yankee"
+    },
+    {
+      "id": "ref-foto-invetero-64-coquette",
+      "path": "/media/marcas/invetero/comparacoes/chevrolet_corvette_c2_64_coquette.webp",
+      "alt": "Fotografia de referência: 1963 Chevrolet Corvette Sting Ray Sport Coupe, front left, 08-25-2024",
+      "kind": "Fotografia",
+      "credit": "MercurySable99",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-invetero-64-coquette"
+    },
+    {
+      "id": "ref-foto-invetero-coquette",
+      "path": "/media/marcas/invetero/comparacoes/chevrolet_corvette_c7_coquette.webp",
+      "alt": "Fotografia de referência: 2015 Chevrolet Corvette Z06 in Velocity Yellow, Front Right, 08-06-2022",
+      "kind": "Fotografia",
+      "credit": "Elise240SX",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-invetero-coquette"
+    },
+    {
+      "id": "ref-foto-invetero-coquette-d10",
+      "path": "/media/marcas/invetero/comparacoes/chevrolet_corvette_c8_coquette_d10.webp",
+      "alt": "Fotografia de referência: Chevrolet Corvette C8 IAA 2021 1X7A0156",
+      "kind": "Fotografia",
+      "credit": "Alexander Migl",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-invetero-coquette-d10"
+    },
+    {
+      "id": "ref-foto-jobuilt-81-phantom-custom",
+      "path": "/media/marcas/jobuilt/comparacoes/peterbilt_379_81_phantom_custom.webp",
+      "alt": "Fotografia de referência: 2003 Peterbilt 379",
+      "kind": "Fotografia",
+      "credit": "55BelAirGasser",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-jobuilt-81-phantom-custom"
+    },
+    {
+      "id": "ref-foto-jobuilt-mb2-10",
+      "path": "/media/marcas/jobuilt/comparacoes/freightliner_business_class_m2_mb2_10.webp",
+      "alt": "Fotografia de referência: Freightliner Business Class M2 box rigid",
+      "kind": "Fotografia",
+      "credit": "Mr.choppers",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-jobuilt-mb2-10"
+    },
+    {
+      "id": "ref-foto-karin-84-rebel",
+      "path": "/media/marcas/karin/comparacoes/toyota_hilux_84_rebel.webp",
+      "alt": "Fotografia de referência: 2016 Toyota HiLux Invincible D-4D 4WD 2.4 Front",
+      "kind": "Fotografia",
+      "credit": "Vauxford",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-karin-84-rebel"
+    },
+    {
+      "id": "ref-foto-karin-85-futo",
+      "path": "/media/marcas/karin/comparacoes/toyota_corolla_levin_ae86_85_futo.webp",
+      "alt": "Fotografia de referência: 1983 Toyota Corolla Levin",
+      "kind": "Fotografia",
+      "credit": "TTTNIS",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-karin-85-futo"
+    },
+    {
+      "id": "ref-foto-karin-allander",
+      "path": "/media/marcas/karin/comparacoes/toyota_rav4_allander.webp",
+      "alt": "Fotografia de referência: 2024 Toyota RAV4 Prime XSE Premium in Silver Sky with Midnight Black roof, front left",
+      "kind": "Fotografia",
+      "credit": "Mr.choppers",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-karin-allander"
+    },
+    {
+      "id": "ref-foto-karin-asterope-gz",
+      "path": "/media/marcas/karin/comparacoes/toyota_camry_asterope_gz.webp",
+      "alt": "Fotografia de referência: 2018 Toyota Camry (ASV70R) Ascent sedan (2018-08-27) 01",
+      "kind": "Fotografia",
+      "credit": "EurovisionNim",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-karin-asterope-gz"
+    },
+    {
+      "id": "ref-foto-karin-contender",
+      "path": "/media/marcas/karin/comparacoes/toyota_tundra_contender.webp",
+      "alt": "Fotografia de referência: 2022 Toyota Tundra Limited CrewMax Short Bed 4x4 with TRD Off-Road Package, front left, 11-01-2022",
+      "kind": "Fotografia",
+      "credit": "MercurySable99",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-karin-contender"
+    },
+    {
+      "id": "ref-foto-karin-intruder",
+      "path": "/media/marcas/karin/comparacoes/toyota_avalon_intruder.webp",
+      "alt": "Fotografia de referência: 2019 Toyota Avalon XSE in Ruby Flare Pearl, Front Right, 09-05-2022",
+      "kind": "Fotografia",
+      "credit": "Elise240SX",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-karin-intruder"
+    },
+    {
+      "id": "ref-foto-karin-vivanite",
+      "path": "/media/marcas/karin/comparacoes/toyota_sienna_vivanite.webp",
+      "alt": "Fotografia de referência: 2021 Toyota Sienna XLE Hybrid, front 12.21.21",
+      "kind": "Fotografia",
+      "credit": "Kevauto",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-karin-vivanite"
+    },
+    {
+      "id": "ref-foto-lapwing-300-h",
+      "path": "/media/marcas/lapwing/comparacoes/air_tractor_at_502_300_h.webp",
+      "alt": "Fotografia de referência: Air Tractor AT-502B (VH-HGV) taxiing at Wagga Wagga Airport",
+      "kind": "Fotografia",
+      "credit": "Bidgee",
+      "usageBasis": "CC BY-SA 3.0 au",
+      "sourceId": "fonte-ref-foto-lapwing-300-h"
+    },
+    {
+      "id": "ref-foto-lapwing-mallard",
+      "path": "/media/marcas/lapwing/comparacoes/extra_ea_300_mallard.webp",
+      "alt": "Fotografia de referência: N763DT Extra EA-300L",
+      "kind": "Fotografia",
+      "credit": "Tomás Del Coro",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-lapwing-mallard"
+    },
+    {
+      "id": "ref-foto-lapwing-nimbus",
+      "path": "/media/marcas/lapwing/comparacoes/cessna_citation_x_nimbus.webp",
+      "alt": "Fotografia de referência: N975QS 2002 Cessna 750 C-N 750-0175 Citation X (7039507775)",
+      "kind": "Fotografia",
+      "credit": "Tomás Del Coro from Las Vegas, Nevada, USA",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-lapwing-nimbus"
+    },
+    {
+      "id": "ref-foto-maibatsu-corporation-97-penumbra-ff",
+      "path": "/media/marcas/maibatsu-corporation/comparacoes/mitsubishi_eclipse_97_penumbra_ff.webp",
+      "alt": "Fotografia de referência: Mitsubishi Eclipse -- 09-08-2009",
+      "kind": "Fotografia",
+      "credit": "IFCAR",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-maibatsu-corporation-97-penumbra-ff"
+    },
+    {
+      "id": "ref-foto-maibatsu-corporation-penumbra",
+      "path": "/media/marcas/maibatsu-corporation/comparacoes/mitsubishi_eclipse_penumbra.webp",
+      "alt": "Fotografia de referência: Mitsubishi Eclipse -- 09-08-2009",
+      "kind": "Fotografia",
+      "credit": "IFCAR",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-maibatsu-corporation-penumbra"
+    },
+    {
+      "id": "ref-foto-pfister-neon",
+      "path": "/media/marcas/pfister/comparacoes/porsche_taycan_neon.webp",
+      "alt": "Fotografia de referência: 2020 Porsche Taycan 4S 79kWh Front",
+      "kind": "Fotografia",
+      "credit": "Vauxford",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-pfister-neon"
+    },
+    {
+      "id": "ref-foto-piccia-furia",
+      "path": "/media/marcas/piccia/comparacoes/pininfarina_battista_furia.webp",
+      "alt": "Fotografia de referência: 2022 Pininfarina Battista in Oro Liquido and Nero Torino, front right",
+      "kind": "Fotografia",
+      "credit": "Mr.choppers",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-piccia-furia"
+    },
+    {
+      "id": "ref-foto-principe-alvino-v1",
+      "path": "/media/marcas/principe/comparacoes/ducati_panigale_v2_alvino_v1.webp",
+      "alt": "Fotografia de referência: Ducati Panigale V2S 2025",
+      "kind": "Fotografia",
+      "credit": "AVMOTO",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-principe-alvino-v1"
+    },
+    {
+      "id": "ref-foto-progen-emerus",
+      "path": "/media/marcas/progen/comparacoes/mclaren_senna_emerus.webp",
+      "alt": "Fotografia de referência: McLaren Senna IMG 3279",
+      "kind": "Fotografia",
+      "credit": "Alexander Migl",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-progen-emerus"
+    },
+    {
+      "id": "ref-foto-vapid-55-stanier",
+      "path": "/media/marcas/vapid/comparacoes/ford_fairlane_crown_victoria_55_stanier.webp",
+      "alt": "Fotografia de referência: 1955 Ford Crown Victoria 2",
+      "kind": "Fotografia",
+      "credit": "User Morven on en.wikipedia",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-vapid-55-stanier"
+    },
+    {
+      "id": "ref-foto-vapid-56-slamvan",
+      "path": "/media/marcas/vapid/comparacoes/ford_f_100_56_slamvan.webp",
+      "alt": "Fotografia de referência: 1956 Ford F-100 in Bright Red (cropped)",
+      "kind": "Fotografia",
+      "credit": "crudmucosa",
+      "usageBasis": "CC BY 2.0",
+      "sourceId": "fonte-ref-foto-vapid-56-slamvan"
+    },
+    {
+      "id": "ref-foto-vapid-65-dominator",
+      "path": "/media/marcas/vapid/comparacoes/ford_mustang_65_dominator.webp",
+      "alt": "Fotografia de referência: 1965 Ford Mustang 2D Hardtop Front",
+      "kind": "Fotografia",
+      "credit": "Kroelleboelle",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-vapid-65-dominator"
+    },
+    {
+      "id": "ref-foto-vapid-67-dominator-buggy",
+      "path": "/media/marcas/vapid/comparacoes/ford_mustang_67_dominator_buggy.webp",
+      "alt": "Fotografia de referência: 1965 Ford Mustang 2D Hardtop Front",
+      "kind": "Fotografia",
+      "credit": "Kroelleboelle",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-vapid-67-dominator-buggy"
+    },
+    {
+      "id": "ref-foto-vapid-70-reclaimer",
+      "path": "/media/marcas/vapid/comparacoes/ford_f_series_70_reclaimer.webp",
+      "alt": "Fotografia de referência: 1974 Ford F100 Pickup (15957127573)",
+      "kind": "Fotografia",
+      "credit": "Sicnag",
+      "usageBasis": "CC BY 2.0",
+      "sourceId": "fonte-ref-foto-vapid-70-reclaimer"
+    },
+    {
+      "id": "ref-foto-vapid-aleutian",
+      "path": "/media/marcas/vapid/comparacoes/ford_expedition_aleutian.webp",
+      "alt": "Fotografia de referência: 2022 Ford Expedition Platinum unmarked unit, front 4.14.23",
+      "kind": "Fotografia",
+      "credit": "Kevauto",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-vapid-aleutian"
+    },
+    {
+      "id": "ref-foto-vapid-caracara-4x4",
+      "path": "/media/marcas/vapid/comparacoes/ford_f_150_raptor_caracara_4x4.webp",
+      "alt": "Fotografia de referência: Edit -1-19 (54248040892) (cropped)",
+      "kind": "Fotografia",
+      "credit": "Dane from Metamora, Mi",
+      "usageBasis": "CC BY 2.0",
+      "sourceId": "fonte-ref-foto-vapid-caracara-4x4"
+    },
+    {
+      "id": "ref-foto-vapid-dominator",
+      "path": "/media/marcas/vapid/comparacoes/ford_mustang_dominator.webp",
+      "alt": "Fotografia de referência: Shelby Mustang GT500 Goodwood 001",
+      "kind": "Fotografia",
+      "credit": "Ford Motor Company",
+      "usageBasis": "CC BY 3.0",
+      "sourceId": "fonte-ref-foto-vapid-dominator"
+    },
+    {
+      "id": "ref-foto-vapid-dominator-asp",
+      "path": "/media/marcas/vapid/comparacoes/ford_mustang_svt_cobra_dominator_asp.webp",
+      "alt": "Fotografia de referência: 2004 Cobra",
+      "kind": "Fotografia",
+      "credit": "Marylandstater",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-vapid-dominator-asp"
+    },
+    {
+      "id": "ref-foto-vapid-guardian-tx2",
+      "path": "/media/marcas/vapid/comparacoes/ford_f_series_super_duty_guardian_tx2.webp",
+      "alt": "Fotografia de referência: Liberty Public Schools Ford F250, MY2025",
+      "kind": "Fotografia",
+      "credit": "Rjs2004isawesome",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-vapid-guardian-tx2"
+    },
+    {
+      "id": "ref-foto-vapid-lowline",
+      "path": "/media/marcas/vapid/comparacoes/ford_taurus_lowline.webp",
+      "alt": "Fotografia de referência: 2010 Ford Taurus Limited 2 -- 10-31-2009",
+      "kind": "Fotografia",
+      "credit": "IFCAR",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-vapid-lowline"
+    },
+    {
+      "id": "ref-foto-vapid-montagne",
+      "path": "/media/marcas/vapid/comparacoes/ford_explorer_montagne.webp",
+      "alt": "Fotografia de referência: Ford Explorer (sixth generation) IMG 6063",
+      "kind": "Fotografia",
+      "credit": "Alexander Migl",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-vapid-montagne"
+    },
+    {
+      "id": "ref-foto-vapid-montagne-pickup",
+      "path": "/media/marcas/vapid/comparacoes/ford_explorer_sport_trac_montagne_pickup.webp",
+      "alt": "Fotografia de referência: Ford Explorer Sport Trac 4.0 2004 (16480177350)",
+      "kind": "Fotografia",
+      "credit": "order_242 from Chile",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-vapid-montagne-pickup"
+    },
+    {
+      "id": "ref-foto-vapid-reclaimer",
+      "path": "/media/marcas/vapid/comparacoes/ford_ranger_reclaimer.webp",
+      "alt": "Fotografia de referência: Ford Ranger (T6, P703) Wildtrak IMG 7320",
+      "kind": "Fotografia",
+      "credit": "Alexander-93",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-vapid-reclaimer"
+    },
+    {
+      "id": "ref-foto-vapid-riata",
+      "path": "/media/marcas/vapid/comparacoes/ford_bronco_riata.webp",
+      "alt": "Fotografia de referência: Ford Bronco (6th generation) Outer Banks 1X7A0384",
+      "kind": "Fotografia",
+      "credit": "Alexander Migl",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-vapid-riata"
+    },
+    {
+      "id": "ref-foto-vapid-rumpo",
+      "path": "/media/marcas/vapid/comparacoes/ford_e_series_rumpo.webp",
+      "alt": "Fotografia de referência: Ford E-Series wagon",
+      "kind": "Fotografia",
+      "credit": "IFCAR",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-vapid-rumpo"
+    },
+    {
+      "id": "ref-foto-vapid-sandking-xt",
+      "path": "/media/marcas/vapid/comparacoes/ford_super_duty_sandking_xt.webp",
+      "alt": "Fotografia de referência: Liberty Public Schools Ford F250, MY2025",
+      "kind": "Fotografia",
+      "credit": "Rjs2004isawesome",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-vapid-sandking-xt"
+    },
+    {
+      "id": "ref-foto-vapid-shifter",
+      "path": "/media/marcas/vapid/comparacoes/ford_transit_shifter.webp",
+      "alt": "Fotografia de referência: 2016 Ford Transit 350 2.2",
+      "kind": "Fotografia",
+      "credit": "Vauxford",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-vapid-shifter"
+    },
+    {
+      "id": "ref-foto-vapid-shuttle",
+      "path": "/media/marcas/vapid/comparacoes/ford_transit_shuttle.webp",
+      "alt": "Fotografia de referência: 2016 Ford Transit 350 2.2",
+      "kind": "Fotografia",
+      "credit": "Vauxford",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-vapid-shuttle"
+    },
+    {
+      "id": "ref-foto-vapid-speedo",
+      "path": "/media/marcas/vapid/comparacoes/chevrolet_express_speedo.webp",
+      "alt": "Fotografia de referência: 2021 Chevrolet Express 2500 WT Cargo in Summit White, Front Left, 05-22-2022",
+      "kind": "Fotografia",
+      "credit": "Elise240SX",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-vapid-speedo"
+    },
+    {
+      "id": "ref-foto-vapid-stanier-g2",
+      "path": "/media/marcas/vapid/comparacoes/ford_crown_victoria_stanier_g2.webp",
+      "alt": "Fotografia de referência: Ford Crown Victoria LX",
+      "kind": "Fotografia",
+      "credit": "IFCAR",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-vapid-stanier-g2"
+    },
+    {
+      "id": "ref-foto-western-motorcycle-company-72-cliffhanger",
+      "path": "/media/marcas/western-motorcycle-company/comparacoes/harley_davidson_xr_750_72_cliffhanger.webp",
+      "alt": "Fotografia de referência: XR-750 motorcycle racing at Scioto Downs Turn 4",
+      "kind": "Fotografia",
+      "credit": "Kev from Pittsburgh, Pa",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-western-motorcycle-company-72-cliffhanger"
+    },
+    {
+      "id": "ref-foto-whiffler-bus",
+      "path": "/media/marcas/whiffler/comparacoes/new_flyer_xcelsior_bus.webp",
+      "alt": "Fotografia de referência: DDOT XDE40 2532 inside Coolidge Terminal garage",
+      "kind": "Fotografia",
+      "credit": "42-BRT",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-whiffler-bus"
+    },
+    {
+      "id": "ref-foto-willard-90-lasso",
+      "path": "/media/marcas/willard/comparacoes/buick_reatta_90_lasso.webp",
+      "alt": "Fotografia de referência: 1988 Buick Reatta, front left",
+      "kind": "Fotografia",
+      "credit": "Mr.choppers",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-willard-90-lasso"
+    },
+    {
+      "id": "ref-foto-albany-50-hermes",
+      "path": "/media/marcas/albany/comparacoes/mercury_eight_50_hermes.webp",
+      "alt": "Fotografia de referência: 1950 Mercury Eight Custom Planet Voodoo",
+      "kind": "Fotografia",
+      "credit": "Calreyn88",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-albany-50-hermes"
+    },
+    {
+      "id": "ref-foto-annis-95-hellion",
+      "path": "/media/marcas/annis/comparacoes/nissan_patrol_y60_95_hellion.webp",
+      "alt": "Fotografia de referência: Nissan Patrol Y60 Safari 1996",
+      "kind": "Fotografia",
+      "credit": "Ethan Llamas",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-annis-95-hellion"
+    },
+    {
+      "id": "ref-foto-benefactor-schutzen",
+      "path": "/media/marcas/benefactor/comparacoes/mercedes_maybach_vision_6_cabriolet_schutzen.webp",
+      "alt": "Fotografia de referência: Mercedes-Benz Vision Maybach 6 Cabriolet Concept",
+      "kind": "Fotografia",
+      "credit": "Rutger van der Maar",
+      "usageBasis": "CC BY 2.0",
+      "sourceId": "fonte-ref-foto-benefactor-schutzen"
+    },
+    {
+      "id": "ref-foto-benefactor-xls",
+      "path": "/media/marcas/benefactor/comparacoes/mercedes_benz_classe_gl_xls.webp",
+      "alt": "Fotografia de referência: MERCEDES-BENZ GL-CLASS (X164) China",
+      "kind": "Fotografia",
+      "credit": "Dinkun Chen",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-benefactor-xls"
+    },
+    {
+      "id": "ref-foto-dinka-verus",
+      "path": "/media/marcas/dinka/comparacoes/honda_fourtrax_verus.webp",
+      "alt": "Fotografia de referência: Honda FourTrax Rancher",
+      "kind": "Fotografia",
+      "credit": "DoD photo by TSGT Joan D Anderson-Brown, USAF",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-dinka-verus"
+    },
+    {
+      "id": "ref-foto-dundreary-65-chino",
+      "path": "/media/marcas/dundreary/comparacoes/lincoln_continental_65_chino.webp",
+      "alt": "Fotografia de referência: 1965 Lincoln Continental Sedan",
+      "kind": "Fotografia",
+      "credit": "Norbert Schnitzler",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-dundreary-65-chino"
+    },
+    {
+      "id": "ref-foto-stanley-furrow-tc-2350",
+      "path": "/media/marcas/stanley/comparacoes/massey_ferguson_trator_agricola_furrow_tc_2350.webp",
+      "alt": "Fotografia de referência: Massey Ferguson 3050 Traktor",
+      "kind": "Fotografia",
+      "credit": "JoachimKohler-HB",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-stanley-furrow-tc-2350"
+    },
+    {
+      "id": "ref-foto-taci-ragno",
+      "path": "/media/marcas/taci/comparacoes/piaggio_vespa_primavera_ragno.webp",
+      "alt": "Fotografia de referência: Piaggio Vespa Primavera 125",
+      "kind": "Fotografia",
+      "credit": "Corvettec6r",
+      "usageBasis": "CC BY 4.0",
+      "sourceId": "fonte-ref-foto-taci-ragno"
+    },
+    {
+      "id": "ref-foto-truffade-thrax",
+      "path": "/media/marcas/truffade/comparacoes/bugatti_divo_thrax.webp",
+      "alt": "Fotografia de referência: Bugatti Divo, GIMS 2019, Le Grand-Saconnex (GIMS0029)",
+      "kind": "Fotografia",
+      "credit": "Matti Blume",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-truffade-thrax"
+    },
+    {
+      "id": "ref-foto-ubermacht-85-sentinel",
+      "path": "/media/marcas/ubermacht/comparacoes/bmw_serie_3_e30_85_sentinel.webp",
+      "alt": "Fotografia de referência: BMW E30-2C IMG 9627",
+      "kind": "Fotografia",
+      "credit": "Alexander-93",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-ubermacht-85-sentinel"
+    },
+    {
+      "id": "ref-foto-maibatsu-corporation-sanchez",
+      "path": "/media/marcas/maibatsu-corporation/comparacoes/yamaha_yz450f_sanchez.webp",
+      "alt": "Fotografia de referência: Yamaha YZ 450 F - EICMA 2024",
+      "kind": "Fotografia",
+      "credit": "Saggittarius A",
+      "usageBasis": "CC BY 4.0",
+      "sourceId": "fonte-ref-foto-maibatsu-corporation-sanchez"
+    },
+    {
+      "id": "ref-foto-mammoth-92-patriot",
+      "path": "/media/marcas/mammoth/comparacoes/hummer_h1_92_patriot.webp",
+      "alt": "Fotografia de referência: 94-00 AM General Hummer soft top",
+      "kind": "Fotografia",
+      "credit": "MercurySable99",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-mammoth-92-patriot"
+    },
+    {
+      "id": "ref-foto-mammoth-dodo",
+      "path": "/media/marcas/mammoth/comparacoes/cessna_206_stationair_dodo.webp",
+      "alt": "Fotografia de referência: Cessna.206h.stationair2.arp",
+      "kind": "Fotografia",
+      "credit": "Arpingstone",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-mammoth-dodo"
+    },
+    {
+      "id": "ref-foto-nagasaki-carbon-rs",
+      "path": "/media/marcas/nagasaki/comparacoes/ducati_1199_panigale_carbon_rs.webp",
+      "alt": "Fotografia de referência: Ducati 1199",
+      "kind": "Fotografia",
+      "credit": "Klaus Nahr",
+      "usageBasis": "CC BY-SA 2.0",
+      "sourceId": "fonte-ref-foto-nagasaki-carbon-rs"
+    },
+    {
+      "id": "ref-foto-nagasaki-nimbe",
+      "path": "/media/marcas/nagasaki/comparacoes/yamaha_zuma_125_nimbe.webp",
+      "alt": "Fotografia de referência: Zuma125",
+      "kind": "Fotografia",
+      "credit": "Domesticated om at English Wikipedia",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-nagasaki-nimbe"
+    },
+    {
+      "id": "ref-foto-pegassi-96-infernus",
+      "path": "/media/marcas/pegassi/comparacoes/lamborghini_diablo_96_infernus.webp",
+      "alt": "Fotografia de referência: 1995 Lamborghini Diablo SE 30",
+      "kind": "Fotografia",
+      "credit": "MrWalkr",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-pegassi-96-infernus"
+    },
+    {
+      "id": "ref-foto-pegassi-tempesta",
+      "path": "/media/marcas/pegassi/comparacoes/lamborghini_huracan_tempesta.webp",
+      "alt": "Fotografia de referência: 2017 Lamborghini Huracan LP610",
+      "kind": "Fotografia",
+      "credit": "MrWalkr",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-pegassi-tempesta"
+    },
+    {
+      "id": "ref-foto-pegassi-toros",
+      "path": "/media/marcas/pegassi/comparacoes/lamborghini_urus_toros.webp",
+      "alt": "Fotografia de referência: Lamborghini Urus SE DSC 8524",
+      "kind": "Fotografia",
+      "credit": "Alexander Migl",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-pegassi-toros"
+    },
+    {
+      "id": "ref-foto-pegassi-vitello",
+      "path": "/media/marcas/pegassi/comparacoes/lamborghini_aventador_vitello.webp",
+      "alt": "Fotografia de referência: Lamborghini Aventador S (44554)",
+      "kind": "Fotografia",
+      "credit": "Calreyn88",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-pegassi-vitello"
+    },
+    {
+      "id": "ref-foto-pfister-88-comet",
+      "path": "/media/marcas/pfister/comparacoes/porsche_911_turbo_930_88_comet.webp",
+      "alt": "Fotografia de referência: 1976 Porsche 930 Turbo, Emerald Green met, front left",
+      "kind": "Fotografia",
+      "credit": "Mr.choppers",
+      "usageBasis": "CC BY-SA 3.0",
+      "sourceId": "fonte-ref-foto-pfister-88-comet"
+    },
+    {
+      "id": "ref-foto-pfister-astron",
+      "path": "/media/marcas/pfister/comparacoes/porsche_macan_astron.webp",
+      "alt": "Fotografia de referência: Porsche Macan 4 IMG 2153",
+      "kind": "Fotografia",
+      "credit": "Alexander-93",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-pfister-astron"
+    },
+    {
+      "id": "ref-foto-pfister-comet-s2",
+      "path": "/media/marcas/pfister/comparacoes/porsche_911_comet_s2.webp",
+      "alt": "Fotografia de referência: 2025 Porsche 992 Carrera convertible DSC 7026",
+      "kind": "Fotografia",
+      "credit": "Alexander Migl",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-pfister-comet-s2"
+    },
+    {
+      "id": "ref-foto-pfister-growler",
+      "path": "/media/marcas/pfister/comparacoes/porsche_718_cayman_growler.webp",
+      "alt": "Fotografia de referência: 2018 Porsche 718 Cayman S S-A 2.5 Front",
+      "kind": "Fotografia",
+      "credit": "Vauxford",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-pfister-growler"
+    },
+    {
+      "id": "ref-foto-schyster-72-deviant",
+      "path": "/media/marcas/schyster/comparacoes/amc_javelin_72_deviant.webp",
+      "alt": "Fotografia de referência: 1971 AMC Javelin SST red Kenosha street",
+      "kind": "Fotografia",
+      "credit": "CZmarlin — Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here . Thank you!",
+      "usageBasis": "Public domain",
+      "sourceId": "fonte-ref-foto-schyster-72-deviant"
+    },
+    {
+      "id": "ref-foto-schyster-pmp-700",
+      "path": "/media/marcas/schyster/comparacoes/chrysler_300_pmp_700.webp",
+      "alt": "Fotografia de referência: 2016 Chrysler 300 Limited AWD front 4.22.19",
+      "kind": "Fotografia",
+      "credit": "Kevauto",
+      "usageBasis": "CC BY-SA 4.0",
+      "sourceId": "fonte-ref-foto-schyster-pmp-700"
     }
   ]
 }

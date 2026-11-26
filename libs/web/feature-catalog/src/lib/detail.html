@@ -102,11 +102,22 @@
                 </figcaption>
               </figure>
               <figure>
-                <garage-photo [asset]="asset(c.assetIds[0])" /><span
-                  class="badge"
-                  >{{ labels[c.confidence] }}</span
-                >
-                <figcaption>{{ modelName(m) }}</figcaption>
+                @if (asset(c.assetIds[0]); as photo) {
+                  <a
+                    [href]="photo.path"
+                    [attr.aria-label]="'Ampliar foto de ' + modelName(m)"
+                    ><garage-photo [asset]="photo"
+                  /></a>
+                } @else {
+                  <p class="photo-pending">Foto de referência em pesquisa</p>
+                }
+                <span class="badge">{{ labels[c.confidence] }}</span>
+                <figcaption>
+                  {{ modelName(m) }}
+                  @if (asset(c.assetIds[0]); as photo) {
+                    <small>{{ photo.credit }} · {{ photo.usageBasis }}</small>
+                  }
+                </figcaption>
               </figure>
             </div>
             <dl>
@@ -132,27 +143,25 @@
   @if (!vehiclePage && data.vehicles.length) {
     <section class="below" id="veiculos">
       <h2>Veículos da marca</h2>
-      @for (v of data.vehicles; track v.id) {
-        <a class="action" [href]="base + '/veiculos/' + v.slug"
-          >{{ v.name }} →</a
-        >
-      }
+      <garage-vehicle-gallery [items]="gallery" />
     </section>
   }
   <section class="below">
-    <h2>Fontes e imagens</h2>
-    @for (s of data.sources; track s.id) {
-      <p>
-        @if (s.url) {
-          <a [href]="s.url">{{ s.title }}</a>
-        } @else {
-          {{ s.title }}
-        }
-        @if (s.locator) {
-          · {{ s.locator }}
-        }
-      </p>
-    }
+    <details>
+      <summary>Fontes e imagens</summary>
+      @for (s of data.sources; track s.id) {
+        <p>
+          @if (s.url) {
+            <a [href]="s.url">{{ s.title }}</a>
+          } @else {
+            {{ s.title }}
+          }
+          @if (s.locator) {
+            · {{ s.locator }}
+          }
+        </p>
+      }
+    </details>
     @if (asset(brand.logoAssetId); as logo) {
       <small>{{ logo.kind }} · {{ logo.credit }}</small>
     } @else {

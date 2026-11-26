@@ -70,3 +70,6 @@ docker compose up -d --build --wait
 ```
 
 O publicador envia somente as imagens do catálogo, com tipo WebP e cache de uma hora, e confere o SHA-256 dos bytes entregues pelo domínio público. Os arquivos ficam em `garagem-leonida/<marca>/`, com pastas e arquivos em snake_case, por exemplo `garagem-leonida/vapid/logo.webp` e `garagem-leonida/vapid/ganado.webp`. O bucket deste projeto é `refugio` e o domínio público é `https://bucket.refugiogamer.com`. O parâmetro de consulta `v` identifica a versão pelo hash do conteúdo e muda quando a imagem é atualizada. O build usa a mesma regra no HTML pré-renderizado, nos metadados e na API. Para desenvolvimento sem conta Cloudflare, deixe `MEDIA_CDN_URL` vazio e o servidor local entrega os arquivos.
+
+
+As imagens dos veículos reais ficam em `garagem-leonida/<marca>/comparacoes/`. Para publicar e verificar apenas essas imagens, execute `node --env-file=.env tools/media-cdn.mjs publish --comparacoes`. A ficha apresenta a fonte da fotografia, o crédito e a licença. Quando falta uma foto revisada, a comparação continua disponível em texto. As variantes identificam o modelo-base usado na análise.

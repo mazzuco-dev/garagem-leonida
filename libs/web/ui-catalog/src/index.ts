@@ -23,7 +23,13 @@ export class SearchBox {
   selector: 'garage-photo',
   template: `
     @if (asset(); as a) {
-      <img loading="lazy" decoding="async" [src]="a.path" [alt]="a.alt" (error)="hideImage($event)" />
+      <img
+        loading="lazy"
+        decoding="async"
+        [src]="a.path"
+        [alt]="a.alt"
+        (error)="hideImage($event)"
+      />
     }
   `,
 })
@@ -42,3 +48,5 @@ export class CatalogPhoto {
 export class CatalogPanel {
   readonly heading = input.required<string>();
 }
+
+export { VehicleGallery } from './vehicle-gallery';
