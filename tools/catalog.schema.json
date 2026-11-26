@@ -365,6 +365,10 @@
             "type": "string",
             "minLength": 1
           },
+          "caption": {
+            "type": "string",
+            "minLength": 1
+          },
           "usageBasis": {
             "type": "string",
             "minLength": 1

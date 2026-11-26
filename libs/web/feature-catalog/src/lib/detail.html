@@ -115,6 +115,9 @@
                 <figcaption>
                   {{ modelName(m) }}
                   @if (asset(c.assetIds[0]); as photo) {
+                    @if (photo.caption) {
+                      <small>Na foto: {{ photo.caption }}</small>
+                    }
                     <small>{{ photo.credit }} · {{ photo.usageBasis }}</small>
                   }
                 </figcaption>

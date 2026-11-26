@@ -25,6 +25,7 @@ export interface Asset {
   id: string;
   path: string;
   alt: string;
+  caption?: string;
   credit: string;
   usageBasis: string;
   kind: string;
