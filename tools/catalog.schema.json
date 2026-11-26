@@ -35,6 +35,18 @@
           "heroAssetId": {
             "type": "string",
             "minLength": 1
+          },
+          "sourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "logoAssetId": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": ["id", "slug", "status", "updatedAt", "name", "summary"],
@@ -339,7 +351,7 @@
           },
           "path": {
             "type": "string",
-            "pattern": "^/media/[A-Za-z0-9_-]+\\.[A-Za-z0-9]+$"
+            "pattern": "^/media/marcas/[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9_-]+\\.webp$"
           },
           "alt": {
             "type": "string",

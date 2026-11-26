@@ -56,3 +56,17 @@ O arquivo `libs/shared/domain-catalog/src/lib/pilot.json` é a origem editorial.
 A busca global leva à listagem de veículos. Experimente `/garagem-de-leonida/veiculos?q=Ranchero`. O sitemap está em `/sitemap.xml` e a saúde da API em `/api/health`. A validação do catálogo confere o schema, referências, imagens e estados de publicação antes do deploy. As imagens e observações do piloto vêm do mockup e precisam de revisão editorial para publicação como evidência de jogo.
 
 Com a stack ativa, execute `node tools/smoke.mjs` para conferir o PostgreSQL, o fluxo de comparação, a busca e o 404 via HTTP. O CI também executa essa verificação pelo Compose.
+
+## Fabricantes e mídia no Cloudflare R2
+
+O catálogo de marcas reúne fabricantes documentadas em GTA VI e emblemas identificados na interface do jogo. Cada ficha inclui a fonte da identificação e do arquivo visual. O campo de crédito distingue os ícones do jogo e as versões da série. As marcas com emblema em pesquisa continuam acessíveis pelo nome.
+
+Para publicar as imagens, associe um domínio personalizado ao bucket R2, ative-o e informe sua origem HTTPS em `MEDIA_CDN_URL`. Preencha `R2_BUCKET`, `R2_ACCOUNT_ID`, `AWS_ACCESS_KEY_ID` e `AWS_SECRET_ACCESS_KEY` no ambiente do publicador ou no arquivo local `.env`. As credenciais precisam de acesso de escrita no bucket escolhido. [Domínios personalizados no Cloudflare R2](https://developers.cloudflare.com/r2/buckets/public-buckets/).
+
+```sh
+npm ci
+node --env-file-if-exists=.env tools/media-cdn.mjs publish
+docker compose up -d --build --wait
+```
+
+O publicador envia somente as imagens do catálogo, com tipo WebP e cache imutável de um ano, e verifica a entrega de cada objeto no domínio público. Os arquivos ficam em `garagem-leonida/marcas/<slug>/`, com o hash do conteúdo no nome de cada WebP. O domínio público deste projeto é `https://bucket.refugiogamer.com`. Uma imagem alterada recebe outra URL e as anteriores continuam disponíveis para versões já publicadas. O build usa a mesma regra no HTML pré-renderizado, nos metadados e na API. Para desenvolvimento sem conta Cloudflare, deixe `MEDIA_CDN_URL` vazio e o servidor local entrega os arquivos.

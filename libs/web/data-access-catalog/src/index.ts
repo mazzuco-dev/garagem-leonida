@@ -6,12 +6,9 @@ import {
   makeStateKey,
 } from '@angular/core';
 import { ActivatedRouteSnapshot } from '@angular/router';
-import { Brand, Catalog, IndexItem } from '@garage/shared/domain-catalog';
+import { CatalogIndex, Catalog } from '@garage/shared/domain-catalog';
 
-export interface CatalogIndex {
-  brands: Brand[];
-  vehicles: IndexItem[];
-}
+export type { CatalogIndex } from '@garage/shared/domain-catalog';
 export type PageData = CatalogIndex | Catalog | null;
 export const LOAD_CATALOG = new InjectionToken<
   (path: string) => Promise<PageData>

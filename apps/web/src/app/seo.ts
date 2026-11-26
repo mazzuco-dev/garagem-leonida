@@ -44,7 +44,9 @@ export class CatalogTitles extends TitleStrategy {
     canonical.setAttribute('href', path);
     this.doc.head.appendChild(canonical);
     const asset = data?.assets.find(
-      (a) => a.id === (vehicle?.assetIds[0] ?? brand?.heroAssetId),
+      (a) =>
+        a.id ===
+        (vehicle?.assetIds[0] ?? brand?.heroAssetId ?? brand?.logoAssetId),
     );
     if (asset)
       this.meta.updateTag({ property: 'og:image', content: asset.path });

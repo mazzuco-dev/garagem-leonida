@@ -4,7 +4,8 @@ ENV NX_DAEMON=false NX_NO_CLOUD=true
 COPY package*.json ./
 RUN npm ci --no-audit --no-fund
 COPY . .
-RUN npm exec nx -- run shared-domain-catalog:validate && npm exec nx -- run-many -t build
+ARG MEDIA_CDN_URL
+RUN npm exec nx -- run shared-domain-catalog:validate && node tools/media-cdn.mjs prepare && npm exec nx -- run-many -t build
 
 FROM node:24-bookworm-slim AS api
 ENV NODE_ENV=production

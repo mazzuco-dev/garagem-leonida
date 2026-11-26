@@ -569,3 +569,59 @@ body:has(#comparacao:target) .tabs a[href$='#comparacao'] {
   border-color: #20e2ef;
   font-weight: 700;
 }
+.brand-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr));
+  gap: 1rem;
+}
+.brand-tile {
+  display: grid;
+  grid-template-rows: 70px auto 1fr;
+  gap: 0.5rem;
+  padding: 1.1rem;
+  align-content: start;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.brand-tile strong {
+  grid-row: 2;
+  font-size: 1.2rem;
+}
+.brand-tile span {
+  color: var(--muted);
+}
+.brand-tile img,
+.brand-emblem {
+  object-fit: contain;
+  filter: drop-shadow(0 1px 2px #333);
+}
+.brand-directory {
+  display: inline-block;
+  margin: 0 0 1rem;
+  color: var(--accent);
+}
+.brand-emblem {
+  display: block;
+  margin: 0 0 0.6rem 1.5rem;
+}
+.brand-tile:has(img) {
+  background: linear-gradient(145deg, #383144, var(--surface));
+}
+@media (max-width: 600px) {
+  .brand-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+  .brand-tile {
+    padding: 0.75rem;
+    overflow-wrap: anywhere;
+  }
+  .brand-tile strong {
+    font-size: 1rem;
+  }
+  .brand-emblem {
+    width: 48px;
+    height: 48px;
+  }
+}

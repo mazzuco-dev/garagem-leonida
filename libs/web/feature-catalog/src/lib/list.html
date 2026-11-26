@@ -46,11 +46,21 @@
   }
   @if (kind !== 'veiculos') {
     <h2>Fabricantes</h2>
-    <div class="tiles">
-      @for (b of brands(); track b.id) {
-        <a class="tile" [href]="base + '/marcas/' + b.slug"
-          ><strong>{{ b.name }}</strong
-          ><span>{{ b.summary }} →</span></a
+    @if (kind === 'home') {
+      <a class="brand-directory" [href]="base + '/marcas'"
+        >Ver todas as marcas →</a
+      >
+    }
+    <div class="brand-grid">
+      @for (
+        b of kind === 'home' ? brands().slice(0, 6) : brands();
+        track b.id
+      ) {
+        <a class="brand-tile" [href]="base + '/marcas/' + b.slug">
+          @if (b.logo) {
+            <img [src]="b.logo" loading="lazy" alt="" width="64" height="64" />
+          }
+          <strong>{{ b.name }}</strong><span>{{ b.summary }} →</span></a
         >
       } @empty {
         <p>Nenhuma marca encontrada.</p>

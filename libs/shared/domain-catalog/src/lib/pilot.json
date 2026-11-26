@@ -2,13 +2,910 @@
   "version": 1,
   "brands": [
     {
+      "id": "b-airgator-airboats",
+      "slug": "airgator-airboats",
+      "name": "Airgator Airboats",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Airgator Airboat 09",
+      "sourceIds": ["marca-airgator-airboats", "modelo-airgator-airboats"],
+      "logoAssetId": "logo-airgator-airboats"
+    },
+    {
+      "id": "b-albany",
+      "slug": "albany",
+      "name": "Albany",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Albany Alpha",
+      "sourceIds": ["marca-albany", "modelo-albany"],
+      "logoAssetId": "logo-albany"
+    },
+    {
+      "id": "b-annis",
+      "slug": "annis",
+      "name": "Annis",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Annis Elegy '90",
+      "sourceIds": ["marca-annis", "modelo-annis"],
+      "logoAssetId": "logo-annis"
+    },
+    {
+      "id": "b-ascot",
+      "slug": "ascot",
+      "name": "Ascot",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-ascot"],
+      "logoAssetId": "logo-ascot"
+    },
+    {
+      "id": "b-benefactor",
+      "slug": "benefactor",
+      "name": "Benefactor",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Benefactor Dubsta",
+      "sourceIds": ["marca-benefactor", "modelo-benefactor"],
+      "logoAssetId": "logo-benefactor"
+    },
+    {
+      "id": "b-bf",
+      "slug": "bf",
+      "name": "BF",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: BF Bandito '77",
+      "sourceIds": ["marca-bf", "modelo-bf"],
+      "logoAssetId": "logo-bf"
+    },
+    {
+      "id": "b-blade",
+      "slug": "blade",
+      "name": "Blade",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-blade"],
+      "logoAssetId": "logo-blade"
+    },
+    {
+      "id": "b-bollokan",
+      "slug": "bollokan",
+      "name": "Bollokan",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-bollokan"],
+      "logoAssetId": "logo-bollokan"
+    },
+    {
+      "id": "b-bombora",
+      "slug": "bombora",
+      "name": "Bombora",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-bombora"],
+      "logoAssetId": "logo-bombora"
+    },
+    {
+      "id": "b-bottcher",
+      "slug": "bottcher",
+      "name": "Bottcher",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Fabricante de veículos em Leonida.",
+      "sourceIds": ["marca-bottcher"]
+    },
+    {
+      "id": "b-bravado",
+      "slug": "bravado",
+      "name": "Bravado",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Bravado Banshee",
+      "sourceIds": ["marca-bravado", "modelo-bravado"],
+      "logoAssetId": "logo-bravado"
+    },
+    {
+      "id": "b-brimstone",
+      "slug": "brimstone",
+      "name": "Brimstone",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Fabricante de veículos em Leonida.",
+      "sourceIds": ["marca-brimstone"]
+    },
+    {
+      "id": "b-brute",
+      "slug": "brute",
+      "name": "Brute",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Airport Bus",
+      "sourceIds": ["marca-brute", "modelo-brute"],
+      "logoAssetId": "logo-brute"
+    },
+    {
+      "id": "b-buckingham",
+      "slug": "buckingham",
+      "name": "Buckingham",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Buckingham DH-7 Iron Mule",
+      "sourceIds": ["marca-buckingham", "modelo-buckingham"],
+      "logoAssetId": "logo-buckingham"
+    },
+    {
+      "id": "b-calder",
+      "slug": "calder",
+      "name": "Calder",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Calder CB69",
+      "sourceIds": ["marca-calder", "modelo-calder"],
+      "logoAssetId": "logo-calder"
+    },
+    {
+      "id": "b-canis",
+      "slug": "canis",
+      "name": "Canis",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Canis Crawler '82",
+      "sourceIds": ["marca-canis", "modelo-canis"],
+      "logoAssetId": "logo-canis"
+    },
+    {
+      "id": "b-cartright",
+      "slug": "cartright",
+      "name": "Cartright",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Cartwright Biff",
+      "sourceIds": ["marca-cartright", "modelo-cartright"]
+    },
+    {
+      "id": "b-cheval",
+      "slug": "cheval",
+      "name": "Cheval",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-cheval"],
+      "logoAssetId": "logo-cheval"
+    },
+    {
+      "id": "b-clarion",
+      "slug": "clarion",
+      "name": "Clarion",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-clarion"],
+      "logoAssetId": "logo-clarion"
+    },
+    {
+      "id": "b-classique",
+      "slug": "classique",
+      "name": "Classique",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Classique Stallion '68",
+      "sourceIds": ["marca-classique", "modelo-classique"],
+      "logoAssetId": "logo-classique"
+    },
+    {
+      "id": "b-coil",
+      "slug": "coil",
+      "name": "Coil",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Coil Raiden",
+      "sourceIds": ["marca-coil", "modelo-coil"],
+      "logoAssetId": "logo-coil"
+    },
+    {
+      "id": "b-crest-kayaks",
+      "slug": "crest-kayaks",
+      "name": "Crest Kayaks",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Crest Kayak",
+      "sourceIds": ["marca-crest-kayaks", "modelo-crest-kayaks"],
+      "logoAssetId": "logo-crest-kayaks"
+    },
+    {
+      "id": "b-decker",
+      "slug": "decker",
+      "name": "Decker",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Fabricante de veículos em Leonida.",
+      "sourceIds": ["marca-decker"]
+    },
+    {
+      "id": "b-declasse",
+      "slug": "declasse",
+      "name": "Declasse",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Declasse Akane",
+      "sourceIds": ["marca-declasse", "modelo-declasse"],
+      "logoAssetId": "logo-declasse"
+    },
+    {
+      "id": "b-del-perro",
+      "slug": "del-perro",
+      "name": "Del Perro",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Unnamed Del Perro electric bike",
+      "sourceIds": ["marca-del-perro", "modelo-del-perro"],
+      "logoAssetId": "logo-del-perro"
+    },
+    {
+      "id": "b-dewbauchee",
+      "slug": "dewbauchee",
+      "name": "Dewbauchee",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Fabricante de veículos em Leonida.",
+      "sourceIds": ["marca-dewbauchee"],
+      "logoAssetId": "logo-dewbauchee"
+    },
+    {
+      "id": "b-dingus",
+      "slug": "dingus",
+      "name": "Dingus",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-dingus"],
+      "logoAssetId": "logo-dingus"
+    },
+    {
+      "id": "b-dinka",
+      "slug": "dinka",
+      "name": "Dinka",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Dinka Blista '85",
+      "sourceIds": ["marca-dinka", "modelo-dinka"],
+      "logoAssetId": "logo-dinka"
+    },
+    {
+      "id": "b-dundreary",
+      "slug": "dundreary",
+      "name": "Dundreary",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Dundreary Arcturus '93",
+      "sourceIds": ["marca-dundreary", "modelo-dundreary"],
+      "logoAssetId": "logo-dundreary"
+    },
+    {
+      "id": "b-emperor",
+      "slug": "emperor",
+      "name": "Emperor",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Emperor Vectre",
+      "sourceIds": ["marca-emperor", "modelo-emperor"],
+      "logoAssetId": "logo-emperor"
+    },
+    {
+      "id": "b-endurex",
+      "slug": "endurex",
+      "name": "Endurex",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Endurex Race Bike",
+      "sourceIds": ["marca-endurex", "modelo-endurex"],
+      "logoAssetId": "logo-endurex"
+    },
+    {
+      "id": "b-enus",
+      "slug": "enus",
+      "name": "Enus",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Ascot Paragon",
+      "sourceIds": ["marca-enus", "modelo-enus"],
+      "logoAssetId": "logo-enus"
+    },
+    {
+      "id": "b-fathom",
+      "slug": "fathom",
+      "name": "Fathom",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Fathom FR36",
+      "sourceIds": ["marca-fathom", "modelo-fathom"],
+      "logoAssetId": "logo-fathom"
+    },
+    {
+      "id": "b-gallivanter",
+      "slug": "gallivanter",
+      "name": "Gallivanter",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Gallivanter Baller II",
+      "sourceIds": ["marca-gallivanter", "modelo-gallivanter"],
+      "logoAssetId": "logo-gallivanter"
+    },
+    {
+      "id": "b-granforma",
+      "slug": "granforma",
+      "name": "GranForma",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: GranForma Zorrusso",
+      "sourceIds": ["marca-granforma", "modelo-granforma"],
+      "logoAssetId": "logo-granforma"
+    },
+    {
+      "id": "b-grotti",
+      "slug": "grotti",
+      "name": "Grotti",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: '95 Grotti Cheetah",
+      "sourceIds": ["marca-grotti", "modelo-grotti"],
+      "logoAssetId": "logo-grotti"
+    },
+    {
+      "id": "b-hauners-industries",
+      "slug": "hauners-industries",
+      "name": "Hauners Industries",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Hauners APC",
+      "sourceIds": ["marca-hauners-industries", "modelo-hauners-industries"]
+    },
+    {
+      "id": "b-hulls",
+      "slug": "hulls",
+      "name": "Hulls",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-hulls"],
+      "logoAssetId": "logo-hulls"
+    },
+    {
+      "id": "b-hvy",
+      "slug": "hvy",
+      "name": "HVY",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: HVY Airtug",
+      "sourceIds": ["marca-hvy", "modelo-hvy"],
+      "logoAssetId": "logo-hvy"
+    },
+    {
+      "id": "b-imponte",
+      "slug": "imponte",
+      "name": "Imponte",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Imponte DF8-90",
+      "sourceIds": ["marca-imponte", "modelo-imponte"],
+      "logoAssetId": "logo-imponte"
+    },
+    {
+      "id": "b-interstate",
+      "slug": "interstate",
+      "name": "Interstate",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Interstate Benson '97",
+      "sourceIds": ["marca-interstate", "modelo-interstate"]
+    },
+    {
+      "id": "b-invetero",
+      "slug": "invetero",
+      "name": "Invetero",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Invetero Coquette",
+      "sourceIds": ["marca-invetero", "modelo-invetero"],
+      "logoAssetId": "logo-invetero"
+    },
+    {
+      "id": "b-jack-sheepe",
+      "slug": "jack-sheepe",
+      "name": "Jack Sheepe",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Dinka B3000 Excavator",
+      "sourceIds": ["marca-jack-sheepe", "modelo-jack-sheepe"],
+      "logoAssetId": "logo-jack-sheepe"
+    },
+    {
+      "id": "b-jobuilt",
+      "slug": "jobuilt",
+      "name": "JoBuilt",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Cartwright Hauler",
+      "sourceIds": ["marca-jobuilt", "modelo-jobuilt"],
+      "logoAssetId": "logo-jobuilt"
+    },
+    {
+      "id": "b-karin",
+      "slug": "karin",
+      "name": "Karin",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Emperor Sultan",
+      "sourceIds": ["marca-karin", "modelo-karin"],
+      "logoAssetId": "logo-karin"
+    },
+    {
+      "id": "b-kraken-submersibles",
+      "slug": "kraken-submersibles",
+      "name": "Kraken Submersibles",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-kraken-submersibles"],
+      "logoAssetId": "logo-kraken-submersibles"
+    },
+    {
+      "id": "b-lampadati",
+      "slug": "lampadati",
+      "name": "Lampadati",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Lampadati Novak",
+      "sourceIds": ["marca-lampadati", "modelo-lampadati"],
+      "logoAssetId": "logo-lampadati"
+    },
+    {
+      "id": "b-lapwing",
+      "slug": "lapwing",
+      "name": "Lapwing",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Lapwing Duster 300-H",
+      "sourceIds": ["marca-lapwing", "modelo-lapwing"]
+    },
+    {
+      "id": "b-liberty-city-cycles",
+      "slug": "liberty-city-cycles",
+      "name": "Liberty City Cycles",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: LCC Avarus",
+      "sourceIds": ["marca-liberty-city-cycles", "modelo-liberty-city-cycles"],
+      "logoAssetId": "logo-liberty-city-cycles"
+    },
+    {
+      "id": "b-lure-predator",
+      "slug": "lure-predator",
+      "name": "Lure Predator",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Bombora S23 CCS",
+      "sourceIds": ["marca-lure-predator", "modelo-lure-predator"],
+      "logoAssetId": "logo-lure-predator"
+    },
+    {
+      "id": "b-maibatsu-corporation",
+      "slug": "maibatsu-corporation",
+      "name": "Maibatsu Corporation",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Maibatsu Iota",
+      "sourceIds": [
+        "marca-maibatsu-corporation",
+        "modelo-maibatsu-corporation"
+      ],
+      "logoAssetId": "logo-maibatsu-corporation"
+    },
+    {
+      "id": "b-mammoth",
+      "slug": "mammoth",
+      "name": "Mammoth",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Mammoth Dodo",
+      "sourceIds": ["marca-mammoth", "modelo-mammoth"],
+      "logoAssetId": "logo-mammoth"
+    },
+    {
+      "id": "b-mer-can",
+      "slug": "mer-can",
+      "name": "Mer-Can",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Mer-Can Blast",
+      "sourceIds": ["marca-mer-can", "modelo-mer-can"],
+      "logoAssetId": "logo-mer-can"
+    },
+    {
+      "id": "b-mtl",
+      "slug": "mtl",
+      "name": "MTL",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: MTL Dump",
+      "sourceIds": ["marca-mtl", "modelo-mtl"],
+      "logoAssetId": "logo-mtl"
+    },
+    {
+      "id": "b-nagasaki",
+      "slug": "nagasaki",
+      "name": "Nagasaki",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Bottcher Buzzard Attack Chopper",
+      "sourceIds": ["marca-nagasaki", "modelo-nagasaki"],
+      "logoAssetId": "logo-nagasaki"
+    },
+    {
+      "id": "b-nagasaki-marine",
+      "slug": "nagasaki-marine",
+      "name": "Nagasaki Marine",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-nagasaki-marine"],
+      "logoAssetId": "logo-nagasaki-marine"
+    },
+    {
+      "id": "b-obey",
+      "slug": "obey",
+      "name": "Obey",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Obey 8F Drafter",
+      "sourceIds": ["marca-obey", "modelo-obey"],
+      "logoAssetId": "logo-obey"
+    },
+    {
+      "id": "b-ocelot",
+      "slug": "ocelot",
+      "name": "Ocelot",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Ocelot Jugular",
+      "sourceIds": ["marca-ocelot", "modelo-ocelot"],
+      "logoAssetId": "logo-ocelot"
+    },
+    {
+      "id": "b-osprey",
+      "slug": "osprey",
+      "name": "Osprey",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Osprey Journey '78",
+      "sourceIds": ["marca-osprey", "modelo-osprey"],
+      "logoAssetId": "logo-osprey"
+    },
+    {
+      "id": "b-overflod",
+      "slug": "overflod",
+      "name": "Överflöd",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-overflod"],
+      "logoAssetId": "logo-overflod"
+    },
+    {
+      "id": "b-ped-cycles",
+      "slug": "ped-cycles",
+      "name": "PED Cycles",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: BMX",
+      "sourceIds": ["marca-ped-cycles", "modelo-ped-cycles"],
+      "logoAssetId": "logo-ped-cycles"
+    },
+    {
+      "id": "b-pegassi",
+      "slug": "pegassi",
+      "name": "Pegassi",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Pegassi Bati 801",
+      "sourceIds": ["marca-pegassi", "modelo-pegassi"],
+      "logoAssetId": "logo-pegassi"
+    },
+    {
+      "id": "b-pfister",
+      "slug": "pfister",
+      "name": "Pfister",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Pfister Astron",
+      "sourceIds": ["marca-pfister", "modelo-pfister"],
+      "logoAssetId": "logo-pfister"
+    },
+    {
+      "id": "b-piccia",
+      "slug": "piccia",
+      "name": "Piccia",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-piccia"],
+      "logoAssetId": "logo-piccia"
+    },
+    {
+      "id": "b-principe",
+      "slug": "principe",
+      "name": "Principe",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Principe Alvino V1",
+      "sourceIds": ["marca-principe", "modelo-principe"],
+      "logoAssetId": "logo-principe"
+    },
+    {
+      "id": "b-progen",
+      "slug": "progen",
+      "name": "Progen",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Progen Emerus",
+      "sourceIds": ["marca-progen", "modelo-progen"],
+      "logoAssetId": "logo-progen"
+    },
+    {
+      "id": "b-reynolds",
+      "slug": "reynolds",
+      "name": "Reynolds",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-reynolds"],
+      "logoAssetId": "logo-reynolds"
+    },
+    {
+      "id": "b-rugger",
+      "slug": "rugger",
+      "name": "Rugger",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Rugger Rhode",
+      "sourceIds": ["marca-rugger", "modelo-rugger"],
+      "logoAssetId": "logo-rugger"
+    },
+    {
+      "id": "b-schyster",
+      "slug": "schyster",
+      "name": "Schyster",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Schyster Deviant",
+      "sourceIds": ["marca-schyster", "modelo-schyster"],
+      "logoAssetId": "logo-schyster"
+    },
+    {
+      "id": "b-seashark",
+      "slug": "seashark",
+      "name": "Seashark",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Seashark Sedna",
+      "sourceIds": ["marca-seashark", "modelo-seashark"],
+      "logoAssetId": "logo-seashark"
+    },
+    {
+      "id": "b-shift-e",
+      "slug": "shift-e",
+      "name": "Shift-E",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Fabricante de veículos em Leonida.",
+      "sourceIds": ["marca-shift-e"]
+    },
+    {
+      "id": "b-shitzu",
+      "slug": "shitzu",
+      "name": "Shitzu",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Shitzu Squalo",
+      "sourceIds": ["marca-shitzu", "modelo-shitzu"],
+      "logoAssetId": "logo-shitzu"
+    },
+    {
+      "id": "b-sirius",
+      "slug": "sirius",
+      "name": "Sirius",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Sirius Sungrazer '61",
+      "sourceIds": ["marca-sirius", "modelo-sirius"],
+      "logoAssetId": "logo-sirius"
+    },
+    {
+      "id": "b-speeder",
+      "slug": "speeder",
+      "name": "Speeder",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-speeder"],
+      "logoAssetId": "logo-speeder"
+    },
+    {
+      "id": "b-speedophile",
+      "slug": "speedophile",
+      "name": "Speedophile",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Seashark Hydroblast",
+      "sourceIds": ["marca-speedophile", "modelo-speedophile"],
+      "logoAssetId": "logo-speedophile"
+    },
+    {
+      "id": "b-stanley",
+      "slug": "stanley",
+      "name": "Stanley",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-stanley"],
+      "logoAssetId": "logo-stanley"
+    },
+    {
+      "id": "b-steel-horse",
+      "slug": "steel-horse",
+      "name": "Steel Horse",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Fabricante de veículos em Leonida.",
+      "sourceIds": ["marca-steel-horse"],
+      "logoAssetId": "logo-steel-horse"
+    },
+    {
+      "id": "b-taci",
+      "slug": "taci",
+      "name": "Taci",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Emblema presente na interface de GTA VI.",
+      "sourceIds": ["marca-taci"],
+      "logoAssetId": "logo-taci"
+    },
+    {
+      "id": "b-truffade",
+      "slug": "truffade",
+      "name": "Truffade",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Truffade Thrax",
+      "sourceIds": ["marca-truffade", "modelo-truffade"],
+      "logoAssetId": "logo-truffade"
+    },
+    {
+      "id": "b-tuff",
+      "slug": "tuff",
+      "name": "Tuff",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Fabricante de veículos em Leonida.",
+      "sourceIds": ["marca-tuff"]
+    },
+    {
+      "id": "b-ubermacht",
+      "slug": "ubermacht",
+      "name": "Übermacht",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Übermacht Apoc",
+      "sourceIds": ["marca-ubermacht", "modelo-ubermacht"],
+      "logoAssetId": "logo-ubermacht"
+    },
+    {
       "id": "b-vapid",
       "slug": "vapid",
       "name": "Vapid Motor Company",
       "summary": "A montadora em Leonida",
       "heroAssetId": "hero",
       "status": "published",
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-11-26",
+      "sourceIds": ["marca-vapid"],
+      "logoAssetId": "logo-vapid"
+    },
+    {
+      "id": "b-vulcar",
+      "slug": "vulcar",
+      "name": "Vulcar",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Vulcar Ingot",
+      "sourceIds": ["marca-vulcar", "modelo-vulcar"],
+      "logoAssetId": "logo-vulcar"
+    },
+    {
+      "id": "b-vysser",
+      "slug": "vysser",
+      "name": "Vysser",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Vysser Neo",
+      "sourceIds": ["marca-vysser", "modelo-vysser"],
+      "logoAssetId": "logo-vysser"
+    },
+    {
+      "id": "b-walter",
+      "slug": "walter",
+      "name": "Walter",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Fabricante de veículos em Leonida.",
+      "sourceIds": ["marca-walter"]
+    },
+    {
+      "id": "b-western-company",
+      "slug": "western-company",
+      "name": "Western Company",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Lapwing Mallard",
+      "sourceIds": ["marca-western-company", "modelo-western-company"],
+      "logoAssetId": "logo-western-company"
+    },
+    {
+      "id": "b-western-motorcycle-company",
+      "slug": "western-motorcycle-company",
+      "name": "Western Motorcycle Company",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Western Cliffhanger",
+      "sourceIds": [
+        "marca-western-motorcycle-company",
+        "modelo-western-motorcycle-company"
+      ],
+      "logoAssetId": "logo-western-motorcycle-company"
+    },
+    {
+      "id": "b-whiffler",
+      "slug": "whiffler",
+      "name": "Whiffler",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Buster",
+      "sourceIds": ["marca-whiffler", "modelo-whiffler"]
+    },
+    {
+      "id": "b-willard",
+      "slug": "willard",
+      "name": "Willard",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Willard Faction Custom Donk",
+      "sourceIds": ["marca-willard", "modelo-willard"],
+      "logoAssetId": "logo-willard"
+    },
+    {
+      "id": "b-zirconium",
+      "slug": "zirconium",
+      "name": "Zirconium",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Zirconium Stratum",
+      "sourceIds": ["marca-zirconium", "modelo-zirconium"],
+      "logoAssetId": "logo-zirconium"
+    },
+    {
+      "id": "b-zoot",
+      "slug": "zoot",
+      "name": "ZOOT",
+      "status": "published",
+      "updatedAt": "2026-11-26",
+      "summary": "Modelo documentado: Shift-E Fan-E",
+      "sourceIds": ["marca-zoot", "modelo-zoot"],
+      "logoAssetId": "logo-zoot"
     }
   ],
   "vehicles": [
@@ -78,12 +975,1671 @@
       "title": "Mockup editorial da Garagem de Leonida",
       "locator": "Vapid na Garagem de Leonida.png · painéis A marca em Leonida e Do jogo à vida real",
       "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-airgator-airboats",
+      "type": "Referência de marca",
+      "title": "Airgator Airboats · GTA Wiki",
+      "url": "https://gta.wiki/w/Airgator_Airboats",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-airgator-airboats",
+      "type": "Referência de veículo",
+      "title": "Airgator Airboat 09",
+      "url": "https://gta6intel.com/vehicles/airgator-airboat-09",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-airgator-airboats",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Airgator Airboats",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_airgator.webp?v=d8ff1f10",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-albany",
+      "type": "Referência de marca",
+      "title": "Albany · GTA Wiki",
+      "url": "https://gta.wiki/w/Albany",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-albany",
+      "type": "Referência de veículo",
+      "title": "Albany Alpha",
+      "url": "https://gta6intel.com/vehicles/albany-alpha",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-albany",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Albany",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_albany.webp?v=a7e08d3f",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-annis",
+      "type": "Referência de marca",
+      "title": "Annis · GTA Wiki",
+      "url": "https://gta.wiki/w/Annis",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-annis",
+      "type": "Referência de veículo",
+      "title": "Annis Elegy '90",
+      "url": "https://gta6intel.com/vehicles/annis-elegy-90",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-annis",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Annis",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_annis_alt.webp?v=fcdeff49",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-ascot",
+      "type": "Referência de marca",
+      "title": "Ascot · GTA Wiki",
+      "url": "https://gta.wiki/w/Ascot",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-ascot",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Ascot",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_ascot.webp?v=19b2fe97",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-benefactor",
+      "type": "Referência de marca",
+      "title": "Benefactor · GTA Wiki",
+      "url": "https://gta.wiki/w/Benefactor",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-benefactor",
+      "type": "Referência de veículo",
+      "title": "Benefactor Dubsta",
+      "url": "https://gta6intel.com/vehicles/benefactor-dubsta",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-benefactor",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Benefactor",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_benefactor.webp?v=17839e26",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-bf",
+      "type": "Referência de marca",
+      "title": "BF · GTA Wiki",
+      "url": "https://gta.wiki/w/BF",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-bf",
+      "type": "Referência de veículo",
+      "title": "BF Bandito '77",
+      "url": "https://gta6intel.com/vehicles/bf-bandito-77",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-bf",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · BF",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_bf.webp?v=acb86451",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-blade",
+      "type": "Referência de marca",
+      "title": "Blade · GTA VI · índice de fabricantes",
+      "url": "https://sixstarmods.com/wiki/blips/",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-blade",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Blade",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_blade.webp?v=64b4e8c6",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-bollokan",
+      "type": "Referência de marca",
+      "title": "Bollokan · GTA Wiki",
+      "url": "https://gta.wiki/w/Bollokan",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-bollokan",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Bollokan",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_bollokan.webp?v=3b551185",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-bombora",
+      "type": "Referência de marca",
+      "title": "Bombora · GTA VI · índice de fabricantes",
+      "url": "https://sixstarmods.com/wiki/blips/",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-bombora",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Bombora",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_bombora.webp?v=a32eee8a",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-bottcher",
+      "type": "Referência de marca",
+      "title": "Bottcher · GTA Wiki",
+      "url": "https://gta.wiki/w/Bottcher",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-bravado",
+      "type": "Referência de marca",
+      "title": "Bravado · GTA Wiki",
+      "url": "https://gta.wiki/w/Bravado",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-bravado",
+      "type": "Referência de veículo",
+      "title": "Bravado Banshee",
+      "url": "https://gta6intel.com/vehicles/bravado-banshee",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-bravado",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Bravado",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_bravado.webp?v=8bb9b974",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-brimstone",
+      "type": "Referência de marca",
+      "title": "Brimstone · GTA VI · índice de fabricantes",
+      "url": "https://gta6.university/db/vehicles/?brand=brimstone",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-brute",
+      "type": "Referência de marca",
+      "title": "Brute · GTA Wiki",
+      "url": "https://gta.wiki/w/Brute",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-brute",
+      "type": "Referência de veículo",
+      "title": "Airport Bus",
+      "url": "https://gta6intel.com/vehicles/airport-bus",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-brute",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Brute",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_brute.webp?v=817e16e0",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-buckingham",
+      "type": "Referência de marca",
+      "title": "Buckingham · GTA Wiki",
+      "url": "https://gta.wiki/w/Buckingham",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-buckingham",
+      "type": "Referência de veículo",
+      "title": "Buckingham DH-7 Iron Mule",
+      "url": "https://gta6intel.com/vehicles/buckingham-dh-7-iron-mule",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-buckingham",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Buckingham",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_buckingham.webp?v=a0dde639",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-calder",
+      "type": "Referência de marca",
+      "title": "Calder · GTA Wiki",
+      "url": "https://gta.wiki/w/Calder",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-calder",
+      "type": "Referência de veículo",
+      "title": "Calder CB69",
+      "url": "https://gta6intel.com/vehicles/calder-cb69",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-calder",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Calder",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_calder.webp?v=8a03416a",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-canis",
+      "type": "Referência de marca",
+      "title": "Canis · GTA Wiki",
+      "url": "https://gta.wiki/w/Canis",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-canis",
+      "type": "Referência de veículo",
+      "title": "Canis Crawler '82",
+      "url": "https://gta6intel.com/vehicles/canis-crawler-82",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-canis",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Canis",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_canis.webp?v=0919f5d2",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-cartright",
+      "type": "Referência de marca",
+      "title": "Cartright · GTA Wiki",
+      "url": "https://gta.wiki/w/Cartright",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-cartright",
+      "type": "Referência de veículo",
+      "title": "Cartwright Biff",
+      "url": "https://gta6intel.com/vehicles/cartwright-biff",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-cheval",
+      "type": "Referência de marca",
+      "title": "Cheval · GTA VI · índice de fabricantes",
+      "url": "https://sixstarmods.com/wiki/blips/",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-cheval",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Cheval",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_cheval.webp?v=e8b6c1b8",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-clarion",
+      "type": "Referência de marca",
+      "title": "Clarion · GTA VI · índice de fabricantes",
+      "url": "https://gta6.university/db/vehicles/?brand=clarion",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-clarion",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Clarion",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_clarion.webp?v=a9957c32",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-classique",
+      "type": "Referência de marca",
+      "title": "Classique · GTA Wiki",
+      "url": "https://gta.wiki/w/Classique",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-classique",
+      "type": "Referência de veículo",
+      "title": "Classique Stallion '68",
+      "url": "https://gta6intel.com/vehicles/classique-stallion-68",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-classique",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Classique",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_classique.webp?v=cf796504",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-coil",
+      "type": "Referência de marca",
+      "title": "Coil · GTA Wiki",
+      "url": "https://gta.wiki/w/Coil",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-coil",
+      "type": "Referência de veículo",
+      "title": "Coil Raiden",
+      "url": "https://gta6intel.com/vehicles/coil-raiden",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-coil",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Coil",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_coil.webp?v=35f4b777",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-crest-kayaks",
+      "type": "Referência de marca",
+      "title": "Crest Kayaks · GTA Wiki",
+      "url": "https://gta.wiki/w/Crest_Kayaks",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-crest-kayaks",
+      "type": "Referência de veículo",
+      "title": "Crest Kayak",
+      "url": "https://gta6intel.com/vehicles/crest-kayak",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-crest-kayaks",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Crest Kayaks",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_crest.webp?v=260deee9",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-decker",
+      "type": "Referência de marca",
+      "title": "Decker · GTA Wiki",
+      "url": "https://gta.wiki/w/Vehicle_Manufacturers#HD_Universe",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-declasse",
+      "type": "Referência de marca",
+      "title": "Declasse · GTA Wiki",
+      "url": "https://gta.wiki/w/Declasse",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-declasse",
+      "type": "Referência de veículo",
+      "title": "Declasse Akane",
+      "url": "https://gta6intel.com/vehicles/declasse-akane",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-declasse",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Declasse",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_declasse.webp?v=92a2b752",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-del-perro",
+      "type": "Referência de marca",
+      "title": "Del Perro · GTA Wiki",
+      "url": "https://gta.wiki/w/Del_Perro_(manufacturer)",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-del-perro",
+      "type": "Referência de veículo",
+      "title": "Unnamed Del Perro electric bike",
+      "url": "https://gta6intel.com/vehicles/unnamed-del-perro-electric-bike",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-del-perro",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Del Perro",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_del_perro.webp?v=e6ae9809",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-dewbauchee",
+      "type": "Referência de marca",
+      "title": "Dewbauchee · GTA Wiki",
+      "url": "https://gta.wiki/w/Dewbauchee",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-dewbauchee",
+      "type": "Emblema",
+      "title": "Emblema da fabricante na série GTA · Dewbauchee",
+      "url": "https://gta.wiki/images/thumb/Dewbauchee-GTAO-Logo.png/300px-Dewbauchee-GTAO-Logo.png?6444d",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-dingus",
+      "type": "Referência de marca",
+      "title": "Dingus · GTA VI · índice de fabricantes",
+      "url": "https://gta6.university/db/vehicles/?brand=dingus",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-dingus",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Dingus",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_dingus.webp?v=080c305c",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-dinka",
+      "type": "Referência de marca",
+      "title": "Dinka · GTA Wiki",
+      "url": "https://gta.wiki/w/Dinka",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-dinka",
+      "type": "Referência de veículo",
+      "title": "Dinka Blista '85",
+      "url": "https://gta6intel.com/vehicles/dinka-blista-85",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-dinka",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Dinka",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_dinka.webp?v=286f1f59",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-dundreary",
+      "type": "Referência de marca",
+      "title": "Dundreary · GTA Wiki",
+      "url": "https://gta.wiki/w/Dundreary",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-dundreary",
+      "type": "Referência de veículo",
+      "title": "Dundreary Arcturus '93",
+      "url": "https://gta6intel.com/vehicles/dundreary-arcturus-93",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-dundreary",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Dundreary",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_dundreary.webp?v=f0d09326",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-emperor",
+      "type": "Referência de marca",
+      "title": "Emperor · GTA Wiki",
+      "url": "https://gta.wiki/w/Emperor_(manufacturer)",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-emperor",
+      "type": "Referência de veículo",
+      "title": "Emperor Vectre",
+      "url": "https://gta6intel.com/vehicles/emperor-vectre",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-emperor",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Emperor",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_emperor.webp?v=1c6310d6",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-endurex",
+      "type": "Referência de marca",
+      "title": "Endurex · GTA VI · índice de fabricantes",
+      "url": "https://sixstarmods.com/wiki/blips/",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-endurex",
+      "type": "Referência de veículo",
+      "title": "Endurex Race Bike",
+      "url": "https://gta6intel.com/vehicles/endurex-race-bike",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-endurex",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Endurex",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_endurex.webp?v=de2f41fc",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-enus",
+      "type": "Referência de marca",
+      "title": "Enus · GTA Wiki",
+      "url": "https://gta.wiki/w/Enus",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-enus",
+      "type": "Referência de veículo",
+      "title": "Ascot Paragon",
+      "url": "https://gta6intel.com/vehicles/ascot-paragon",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-enus",
+      "type": "Emblema",
+      "title": "Emblema da fabricante na série GTA · Enus",
+      "url": "https://gta.wiki/images/thumb/Enus-GTAO-Logo.png/300px-Enus-GTAO-Logo.png?47994",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-fathom",
+      "type": "Referência de marca",
+      "title": "Fathom · GTA Wiki",
+      "url": "https://gta.wiki/w/Fathom",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-fathom",
+      "type": "Referência de veículo",
+      "title": "Fathom FR36",
+      "url": "https://gta6intel.com/vehicles/fathom-fr36",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-fathom",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Fathom",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_fathom.webp?v=3337e045",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-gallivanter",
+      "type": "Referência de marca",
+      "title": "Gallivanter · GTA Wiki",
+      "url": "https://gta.wiki/w/Gallivanter",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-gallivanter",
+      "type": "Referência de veículo",
+      "title": "Gallivanter Baller II",
+      "url": "https://gta6intel.com/vehicles/gallivanter-baller-ii",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-gallivanter",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Gallivanter",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_galivanter.webp?v=6e93f955",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-granforma",
+      "type": "Referência de marca",
+      "title": "GranForma · GTA Wiki",
+      "url": "https://gta.wiki/w/GranForma",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-granforma",
+      "type": "Referência de veículo",
+      "title": "GranForma Zorrusso",
+      "url": "https://gta6intel.com/vehicles/pegassi-zorrusso",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-granforma",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · GranForma",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_granforma.webp?v=2317a473",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-grotti",
+      "type": "Referência de marca",
+      "title": "Grotti · GTA Wiki",
+      "url": "https://gta.wiki/w/Grotti",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-grotti",
+      "type": "Referência de veículo",
+      "title": "'95 Grotti Cheetah",
+      "url": "https://gta6intel.com/vehicles/95-grotti-cheetah",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-grotti",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Grotti",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_grotti.webp?v=b30eb8b9",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-hauners-industries",
+      "type": "Referência de marca",
+      "title": "Hauners Industries · GTA Wiki",
+      "url": "https://gta.wiki/w/Hauners_Industries",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-hauners-industries",
+      "type": "Referência de veículo",
+      "title": "Hauners APC",
+      "url": "https://gta6intel.com/vehicles/hauners-apc",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-hulls",
+      "type": "Referência de marca",
+      "title": "Hulls · GTA Wiki",
+      "url": "https://gta.wiki/w/Hulls",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-hulls",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Hulls",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_hulls.webp?v=e8072c36",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-hvy",
+      "type": "Referência de marca",
+      "title": "HVY · GTA Wiki",
+      "url": "https://gta.wiki/w/HVY",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-hvy",
+      "type": "Referência de veículo",
+      "title": "HVY Airtug",
+      "url": "https://gta6intel.com/vehicles/hvy-airtug",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-hvy",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · HVY",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_hvy.webp?v=0cab1984",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-imponte",
+      "type": "Referência de marca",
+      "title": "Imponte · GTA Wiki",
+      "url": "https://gta.wiki/w/Imponte",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-imponte",
+      "type": "Referência de veículo",
+      "title": "Imponte DF8-90",
+      "url": "https://gta6intel.com/vehicles/imponte-df8-90",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-imponte",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Imponte",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_imponte.webp?v=f7decf11",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-interstate",
+      "type": "Referência de marca",
+      "title": "Interstate · GTA Wiki",
+      "url": "https://gta.wiki/w/Interstate",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-interstate",
+      "type": "Referência de veículo",
+      "title": "Interstate Benson '97",
+      "url": "https://gta6intel.com/vehicles/interstate-benson-97",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-invetero",
+      "type": "Referência de marca",
+      "title": "Invetero · GTA Wiki",
+      "url": "https://gta.wiki/w/Invetero",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-invetero",
+      "type": "Referência de veículo",
+      "title": "Invetero Coquette",
+      "url": "https://gta6intel.com/vehicles/invetero-coquette",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-invetero",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Invetero",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_invetero.webp?v=989a7aeb",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-jack-sheepe",
+      "type": "Referência de marca",
+      "title": "Jack Sheepe · GTA Wiki",
+      "url": "https://gta.wiki/w/Jack_Sheepe",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-jack-sheepe",
+      "type": "Referência de veículo",
+      "title": "Dinka B3000 Excavator",
+      "url": "https://gta6intel.com/vehicles/dinka-b3000-excavator",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-jack-sheepe",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Jack Sheepe",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_jack_sheepe.webp?v=a8ce1c7a",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-jobuilt",
+      "type": "Referência de marca",
+      "title": "JoBuilt · GTA Wiki",
+      "url": "https://gta.wiki/w/Jobuilt",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-jobuilt",
+      "type": "Referência de veículo",
+      "title": "Cartwright Hauler",
+      "url": "https://gta6intel.com/vehicles/cartwright-hauler",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-jobuilt",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · JoBuilt",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_jobuilt.webp?v=e254906f",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-karin",
+      "type": "Referência de marca",
+      "title": "Karin · GTA Wiki",
+      "url": "https://gta.wiki/w/Karin",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-karin",
+      "type": "Referência de veículo",
+      "title": "Emperor Sultan",
+      "url": "https://gta6intel.com/vehicles/emperor-sultan",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-karin",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Karin",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_karin.webp?v=e2746c10",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-kraken-submersibles",
+      "type": "Referência de marca",
+      "title": "Kraken Submersibles · GTA VI · índice de fabricantes",
+      "url": "https://sixstarmods.com/wiki/blips/",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-kraken-submersibles",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Kraken Submersibles",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_kraken.webp?v=092bb188",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-lampadati",
+      "type": "Referência de marca",
+      "title": "Lampadati · GTA Wiki",
+      "url": "https://gta.wiki/w/Lampadati",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-lampadati",
+      "type": "Referência de veículo",
+      "title": "Lampadati Novak",
+      "url": "https://gta6intel.com/vehicles/lampadati-novak",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-lampadati",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Lampadati",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_lampadati.webp?v=70e04dbf",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-lapwing",
+      "type": "Referência de marca",
+      "title": "Lapwing · GTA Wiki",
+      "url": "https://gta.wiki/w/Lapwing",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-lapwing",
+      "type": "Referência de veículo",
+      "title": "Lapwing Duster 300-H",
+      "url": "https://gta6intel.com/vehicles/lapwing-duster-300-h",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-liberty-city-cycles",
+      "type": "Referência de marca",
+      "title": "Liberty City Cycles · GTA Wiki",
+      "url": "https://gta.wiki/w/Liberty_City_Cycles",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-liberty-city-cycles",
+      "type": "Referência de veículo",
+      "title": "LCC Avarus",
+      "url": "https://gta6intel.com/vehicles/lcc-avarus",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-liberty-city-cycles",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Liberty City Cycles",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_liberty_city_cycles.webp?v=36e4f6a7",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-lure-predator",
+      "type": "Referência de marca",
+      "title": "Lure Predator · GTA Wiki",
+      "url": "https://gta.wiki/w/Lure_Predator",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-lure-predator",
+      "type": "Referência de veículo",
+      "title": "Bombora S23 CCS",
+      "url": "https://gta6intel.com/vehicles/bombora-s23-ccs",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-lure-predator",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Lure Predator",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_lurepredator.webp?v=bfeb4d3b",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-maibatsu-corporation",
+      "type": "Referência de marca",
+      "title": "Maibatsu Corporation · GTA Wiki",
+      "url": "https://gta.wiki/w/Maibatsu_Corporation",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-maibatsu-corporation",
+      "type": "Referência de veículo",
+      "title": "Maibatsu Iota",
+      "url": "https://gta6intel.com/vehicles/maibatsu-iota",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-maibatsu-corporation",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Maibatsu Corporation",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_maibatsu.webp?v=679d6e72",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-mammoth",
+      "type": "Referência de marca",
+      "title": "Mammoth · GTA Wiki",
+      "url": "https://gta.wiki/w/Mammoth",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-mammoth",
+      "type": "Referência de veículo",
+      "title": "Mammoth Dodo",
+      "url": "https://gta6intel.com/vehicles/mammoth-dodo",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-mammoth",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Mammoth",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_mammoth.webp?v=8bf7fe3c",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-mer-can",
+      "type": "Referência de marca",
+      "title": "Mer-Can · GTA Wiki",
+      "url": "https://gta.wiki/w/Mer-Can",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-mer-can",
+      "type": "Referência de veículo",
+      "title": "Mer-Can Blast",
+      "url": "https://gta6intel.com/vehicles/mer-can-blast",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-mer-can",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Mer-Can",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_mer_can.webp?v=2d78e21a",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-mtl",
+      "type": "Referência de marca",
+      "title": "MTL · GTA Wiki",
+      "url": "https://gta.wiki/w/MTL",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-mtl",
+      "type": "Referência de veículo",
+      "title": "MTL Dump",
+      "url": "https://gta6intel.com/vehicles/mtl-dump",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-mtl",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · MTL",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_mtl.webp?v=9a07ae01",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-nagasaki",
+      "type": "Referência de marca",
+      "title": "Nagasaki · GTA Wiki",
+      "url": "https://gta.wiki/w/Nagasaki",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-nagasaki",
+      "type": "Referência de veículo",
+      "title": "Bottcher Buzzard Attack Chopper",
+      "url": "https://gta6intel.com/vehicles/bottcher-buzzard-attack-chopper",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-nagasaki",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Nagasaki",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_nagasaki.webp?v=feafedd8",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-nagasaki-marine",
+      "type": "Referência de marca",
+      "title": "Nagasaki Marine · GTA VI · índice de fabricantes",
+      "url": "https://sixstarmods.com/wiki/blips/",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-nagasaki-marine",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Nagasaki Marine",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_nagasaki_marine.webp?v=feafedd8",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-obey",
+      "type": "Referência de marca",
+      "title": "Obey · GTA Wiki",
+      "url": "https://gta.wiki/w/Obey",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-obey",
+      "type": "Referência de veículo",
+      "title": "Obey 8F Drafter",
+      "url": "https://gta6intel.com/vehicles/obey-8f-drafter",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-obey",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Obey",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_obey.webp?v=815a5b10",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-ocelot",
+      "type": "Referência de marca",
+      "title": "Ocelot · GTA Wiki",
+      "url": "https://gta.wiki/w/Ocelot",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-ocelot",
+      "type": "Referência de veículo",
+      "title": "Ocelot Jugular",
+      "url": "https://gta6intel.com/vehicles/ocelot-jugular",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-ocelot",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Ocelot",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_ocelot.webp?v=e82f7f00",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-osprey",
+      "type": "Referência de marca",
+      "title": "Osprey · GTA Wiki",
+      "url": "https://gta.wiki/w/Osprey",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-osprey",
+      "type": "Referência de veículo",
+      "title": "Osprey Journey '78",
+      "url": "https://gta6intel.com/vehicles/osprey-journey-78",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-osprey",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Osprey",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_osprey.webp?v=2bedfd20",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-overflod",
+      "type": "Referência de marca",
+      "title": "Överflöd · GTA Wiki",
+      "url": "https://gta.wiki/w/%C3%96verfl%C3%B6d",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-overflod",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Överflöd",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_overflod.webp?v=f091b94e",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-ped-cycles",
+      "type": "Referência de marca",
+      "title": "PED Cycles · GTA Wiki",
+      "url": "https://gta.wiki/w/PED_Cycles",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-ped-cycles",
+      "type": "Referência de veículo",
+      "title": "BMX",
+      "url": "https://gta6intel.com/vehicles/bmx",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-ped-cycles",
+      "type": "Emblema",
+      "title": "Emblema da fabricante na série GTA · PED Cycles",
+      "url": "https://gta.wiki/images/PEDCycles-GTAV-Logo.png",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-pegassi",
+      "type": "Referência de marca",
+      "title": "Pegassi · GTA Wiki",
+      "url": "https://gta.wiki/w/Pegassi",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-pegassi",
+      "type": "Referência de veículo",
+      "title": "Pegassi Bati 801",
+      "url": "https://gta6intel.com/vehicles/pegassi-bati-801",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-pegassi",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Pegassi",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_pegassi.webp?v=8e9843da",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-pfister",
+      "type": "Referência de marca",
+      "title": "Pfister · GTA Wiki",
+      "url": "https://gta.wiki/w/Pfister",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-pfister",
+      "type": "Referência de veículo",
+      "title": "Pfister Astron",
+      "url": "https://gta6intel.com/vehicles/pfister-astron",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-pfister",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Pfister",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_pfister.webp?v=b5eff300",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-piccia",
+      "type": "Referência de marca",
+      "title": "Piccia · GTA Wiki",
+      "url": "https://gta.wiki/w/Piccia",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-piccia",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Piccia",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_piccia.webp?v=bc5b498d",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-principe",
+      "type": "Referência de marca",
+      "title": "Principe · GTA Wiki",
+      "url": "https://gta.wiki/w/Principe",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-principe",
+      "type": "Referência de veículo",
+      "title": "Principe Alvino V1",
+      "url": "https://gta6intel.com/vehicles/principe-alvino-v1",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-principe",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Principe",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_principe.webp?v=812572bc",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-progen",
+      "type": "Referência de marca",
+      "title": "Progen · GTA Wiki",
+      "url": "https://gta.wiki/w/Progen",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-progen",
+      "type": "Referência de veículo",
+      "title": "Progen Emerus",
+      "url": "https://gta6intel.com/vehicles/progen-emerus",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-progen",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Progen",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_progen.webp?v=1d471e98",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-reynolds",
+      "type": "Referência de marca",
+      "title": "Reynolds · GTA Wiki",
+      "url": "https://gta.wiki/w/Reynolds",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-reynolds",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Reynolds",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_reynolds.webp?v=0d893460",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-rugger",
+      "type": "Referência de marca",
+      "title": "Rugger · GTA Wiki",
+      "url": "https://gta.wiki/w/Rugger",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-rugger",
+      "type": "Referência de veículo",
+      "title": "Rugger Rhode",
+      "url": "https://gta6intel.com/vehicles/rugger-rhode",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-rugger",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Rugger",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_rugger.webp?v=ae44bd61",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-schyster",
+      "type": "Referência de marca",
+      "title": "Schyster · GTA Wiki",
+      "url": "https://gta.wiki/w/Schyster",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-schyster",
+      "type": "Referência de veículo",
+      "title": "Schyster Deviant",
+      "url": "https://gta6intel.com/vehicles/schyster-deviant",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-schyster",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Schyster",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_schyster.webp?v=207301ae",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-seashark",
+      "type": "Referência de marca",
+      "title": "Seashark · GTA Wiki",
+      "url": "https://gta.wiki/w/Seashark_(manufacturer)",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-seashark",
+      "type": "Referência de veículo",
+      "title": "Seashark Sedna",
+      "url": "https://gta6intel.com/vehicles/seashark-sedna",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-seashark",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Seashark",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_seashark.webp?v=85bcd7ba",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-shift-e",
+      "type": "Referência de marca",
+      "title": "Shift-E · GTA Wiki",
+      "url": "https://gta.wiki/w/Shift-E",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-shitzu",
+      "type": "Referência de marca",
+      "title": "Shitzu · GTA Wiki",
+      "url": "https://gta.wiki/w/Shitzu",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-shitzu",
+      "type": "Referência de veículo",
+      "title": "Shitzu Squalo",
+      "url": "https://gta6intel.com/vehicles/shitzu-squalo",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-shitzu",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Shitzu",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_shitsu.webp?v=eff459ce",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-sirius",
+      "type": "Referência de marca",
+      "title": "Sirius · GTA Wiki",
+      "url": "https://gta.wiki/w/Sirius",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-sirius",
+      "type": "Referência de veículo",
+      "title": "Sirius Sungrazer '61",
+      "url": "https://gta6intel.com/vehicles/sirius-sungrazer-61",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-sirius",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Sirius",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_sirius.webp?v=7a65b1b2",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-speeder",
+      "type": "Referência de marca",
+      "title": "Speeder · GTA VI · índice de fabricantes",
+      "url": "https://sixstarmods.com/wiki/blips/",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-speeder",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Speeder",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_speeder.webp?v=578642e6",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-speedophile",
+      "type": "Referência de marca",
+      "title": "Speedophile · GTA Wiki",
+      "url": "https://gta.wiki/w/Speedophile",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-speedophile",
+      "type": "Referência de veículo",
+      "title": "Seashark Hydroblast",
+      "url": "https://gta6intel.com/vehicles/seashark-hydroblast",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-speedophile",
+      "type": "Emblema",
+      "title": "Emblema da fabricante na série GTA · Speedophile",
+      "url": "https://gta.wiki/images/Name-V-Speedophile.png?e6b92",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-stanley",
+      "type": "Referência de marca",
+      "title": "Stanley · GTA VI · índice de fabricantes",
+      "url": "https://gta6.university/db/vehicles/?brand=stanley",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-stanley",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Stanley",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_stanley.webp?v=bb4f4e54",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-steel-horse",
+      "type": "Referência de marca",
+      "title": "Steel Horse · GTA Wiki",
+      "url": "https://gta.wiki/w/Steel_Horse",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-steel-horse",
+      "type": "Emblema",
+      "title": "Emblema da fabricante na série GTA · Steel Horse",
+      "url": "https://gta.wiki/images/thumb/SteelHorse-GTAO-Logo.png/300px-SteelHorse-GTAO-Logo.png?43411",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-taci",
+      "type": "Referência de marca",
+      "title": "Taci · GTA Wiki",
+      "url": "https://gta.wiki/w/Taci",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-taci",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Taci",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_taci.webp?v=d3c2f09b",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-truffade",
+      "type": "Referência de marca",
+      "title": "Truffade · GTA Wiki",
+      "url": "https://gta.wiki/w/Truffade",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-truffade",
+      "type": "Referência de veículo",
+      "title": "Truffade Thrax",
+      "url": "https://gta6intel.com/vehicles/truffade-thrax",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-truffade",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Truffade",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_truffade.webp?v=1e3e9819",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-tuff",
+      "type": "Referência de marca",
+      "title": "Tuff · GTA VI · índice de fabricantes",
+      "url": "https://gta6.university/db/vehicles/?brand=tuff",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-ubermacht",
+      "type": "Referência de marca",
+      "title": "Übermacht · GTA Wiki",
+      "url": "https://gta.wiki/w/%C3%9Cbermacht",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-ubermacht",
+      "type": "Referência de veículo",
+      "title": "Übermacht Apoc",
+      "url": "https://gta6intel.com/vehicles/ubermacht-apoc",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-ubermacht",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Übermacht",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_ubermacht.webp?v=79b630a2",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-vapid",
+      "type": "Referência de marca",
+      "title": "Vapid · GTA Wiki",
+      "url": "https://gta.wiki/w/Vapid",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-vapid",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Vapid",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_vapid.webp?v=39ec7e94",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-vulcar",
+      "type": "Referência de marca",
+      "title": "Vulcar · GTA Wiki",
+      "url": "https://gta.wiki/w/Vulcar",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-vulcar",
+      "type": "Referência de veículo",
+      "title": "Vulcar Ingot",
+      "url": "https://gta6intel.com/vehicles/vulcar-ingot",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-vulcar",
+      "type": "Emblema",
+      "title": "Emblema da fabricante na série GTA · Vulcar",
+      "url": "https://gta.wiki/images/thumb/Vulcar-GTAV-Logo.png/300px-Vulcar-GTAV-Logo.png?85bd4",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-vysser",
+      "type": "Referência de marca",
+      "title": "Vysser · GTA Wiki",
+      "url": "https://gta.wiki/w/Vysser",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-vysser",
+      "type": "Referência de veículo",
+      "title": "Vysser Neo",
+      "url": "https://gta6intel.com/vehicles/vysser-neo",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-vysser",
+      "type": "Emblema",
+      "title": "Emblema da fabricante na série GTA · Vysser",
+      "url": "https://gta.wiki/images/Vysser-GTAO-BadgeLogo.png?86df8",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-walter",
+      "type": "Referência de marca",
+      "title": "Walter · GTA VI · índice de fabricantes",
+      "url": "https://gta6.university/db/vehicles/?brand=walter",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-western-company",
+      "type": "Referência de marca",
+      "title": "Western Company · GTA Wiki",
+      "url": "https://gta.wiki/w/Western_Company",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-western-company",
+      "type": "Referência de veículo",
+      "title": "Lapwing Mallard",
+      "url": "https://gta6intel.com/vehicles/lapwing-mallard",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-western-company",
+      "type": "Emblema",
+      "title": "Emblema da fabricante na série GTA · Western Company",
+      "url": "https://gta.wiki/images/thumb/WesternCompany-GTAO-Logo.png/300px-WesternCompany-GTAO-Logo.png?69053",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-western-motorcycle-company",
+      "type": "Referência de marca",
+      "title": "Western Motorcycle Company · GTA Wiki",
+      "url": "https://gta.wiki/w/Western_Motorcycle_Company",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-western-motorcycle-company",
+      "type": "Referência de veículo",
+      "title": "Western Cliffhanger",
+      "url": "https://gta6intel.com/vehicles/western-cliffhanger",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-western-motorcycle-company",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Western Motorcycle Company",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_western.webp?v=a9a2a1f3",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-whiffler",
+      "type": "Referência de marca",
+      "title": "Whiffler · GTA Wiki",
+      "url": "https://gta.wiki/w/Whiffler",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-whiffler",
+      "type": "Referência de veículo",
+      "title": "Buster",
+      "url": "https://gta6intel.com/vehicles/buster",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-willard",
+      "type": "Referência de marca",
+      "title": "Willard · GTA Wiki",
+      "url": "https://gta.wiki/w/Willard",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-willard",
+      "type": "Referência de veículo",
+      "title": "Willard Faction Custom Donk",
+      "url": "https://gta6intel.com/vehicles/willard-faction-custom-donk",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-willard",
+      "type": "Emblema",
+      "title": "Emblema da interface de GTA VI · Willard",
+      "url": "https://sixstarmods.com/assets/img/blips/blip_vehicle_brand_willard.webp?v=ac3c40c1",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-zirconium",
+      "type": "Referência de marca",
+      "title": "Zirconium · GTA Wiki",
+      "url": "https://gta.wiki/w/Zirconium",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-zirconium",
+      "type": "Referência de veículo",
+      "title": "Zirconium Stratum",
+      "url": "https://gta6intel.com/vehicles/zirconium-stratum",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-zirconium",
+      "type": "Emblema",
+      "title": "Emblema da fabricante na série GTA · Zirconium",
+      "url": "https://gta.wiki/images/Name-IV-Zirconium.png?94579",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "marca-zoot",
+      "type": "Referência de marca",
+      "title": "ZOOT · GTA Wiki",
+      "url": "https://gta.wiki/w/ZOOT",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "modelo-zoot",
+      "type": "Referência de veículo",
+      "title": "Shift-E Fan-E",
+      "url": "https://gta6intel.com/vehicles/shift-e-fan-e",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "arte-zoot",
+      "type": "Emblema",
+      "title": "Emblema documentado em GTA VI · ZOOT",
+      "url": "https://vicesoluce.fr/img/marques/zoot-logo.webp",
+      "checkedAt": "2026-11-26"
     }
   ],
   "assets": [
     {
       "id": "hero",
-      "path": "/media/vapid-capa.webp",
+      "path": "/media/marcas/vapid/vapid-capa.webp",
       "alt": "Ganado diante da concessionária Vapid ao entardecer",
       "kind": "Ilustração",
       "credit": "Mockup fornecido",
@@ -92,7 +2648,7 @@
     },
     {
       "id": "dealer",
-      "path": "/media/southside.webp",
+      "path": "/media/marcas/vapid/southside.webp",
       "alt": "Fachada envidraçada da concessionária entre palmeiras",
       "kind": "Ilustração",
       "credit": "Mockup fornecido",
@@ -101,7 +2657,7 @@
     },
     {
       "id": "ganado-art",
-      "path": "/media/ganado.webp",
+      "path": "/media/marcas/vapid/ganado.webp",
       "alt": "Vapid Ganado azul visto de frente e de lado",
       "kind": "Ilustração",
       "credit": "Mockup fornecido",
@@ -110,12 +2666,732 @@
     },
     {
       "id": "ranchero-art",
-      "path": "/media/ranchero.webp",
+      "path": "/media/marcas/vapid/ranchero.webp",
       "alt": "Ford Ranchero azul visto do mesmo ângulo",
       "kind": "Ilustração",
       "credit": "Mockup fornecido",
       "usageBasis": "Material de referência do piloto",
       "sourceId": "brief"
+    },
+    {
+      "id": "logo-airgator-airboats",
+      "path": "/media/marcas/airgator-airboats/logo.webp",
+      "alt": "Emblema de Airgator Airboats",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-airgator-airboats"
+    },
+    {
+      "id": "logo-albany",
+      "path": "/media/marcas/albany/logo.webp",
+      "alt": "Emblema de Albany",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-albany"
+    },
+    {
+      "id": "logo-annis",
+      "path": "/media/marcas/annis/logo.webp",
+      "alt": "Emblema de Annis",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-annis"
+    },
+    {
+      "id": "logo-ascot",
+      "path": "/media/marcas/ascot/logo.webp",
+      "alt": "Emblema de Ascot",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-ascot"
+    },
+    {
+      "id": "logo-benefactor",
+      "path": "/media/marcas/benefactor/logo.webp",
+      "alt": "Emblema de Benefactor",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-benefactor"
+    },
+    {
+      "id": "logo-bf",
+      "path": "/media/marcas/bf/logo.webp",
+      "alt": "Emblema de BF",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-bf"
+    },
+    {
+      "id": "logo-blade",
+      "path": "/media/marcas/blade/logo.webp",
+      "alt": "Emblema de Blade",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-blade"
+    },
+    {
+      "id": "logo-bollokan",
+      "path": "/media/marcas/bollokan/logo.webp",
+      "alt": "Emblema de Bollokan",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-bollokan"
+    },
+    {
+      "id": "logo-bombora",
+      "path": "/media/marcas/bombora/logo.webp",
+      "alt": "Emblema de Bombora",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-bombora"
+    },
+    {
+      "id": "logo-bravado",
+      "path": "/media/marcas/bravado/logo.webp",
+      "alt": "Emblema de Bravado",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-bravado"
+    },
+    {
+      "id": "logo-brute",
+      "path": "/media/marcas/brute/logo.webp",
+      "alt": "Emblema de Brute",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-brute"
+    },
+    {
+      "id": "logo-buckingham",
+      "path": "/media/marcas/buckingham/logo.webp",
+      "alt": "Emblema de Buckingham",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-buckingham"
+    },
+    {
+      "id": "logo-calder",
+      "path": "/media/marcas/calder/logo.webp",
+      "alt": "Emblema de Calder",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-calder"
+    },
+    {
+      "id": "logo-canis",
+      "path": "/media/marcas/canis/logo.webp",
+      "alt": "Emblema de Canis",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-canis"
+    },
+    {
+      "id": "logo-cheval",
+      "path": "/media/marcas/cheval/logo.webp",
+      "alt": "Emblema de Cheval",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-cheval"
+    },
+    {
+      "id": "logo-clarion",
+      "path": "/media/marcas/clarion/logo.webp",
+      "alt": "Emblema de Clarion",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-clarion"
+    },
+    {
+      "id": "logo-classique",
+      "path": "/media/marcas/classique/logo.webp",
+      "alt": "Emblema de Classique",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-classique"
+    },
+    {
+      "id": "logo-coil",
+      "path": "/media/marcas/coil/logo.webp",
+      "alt": "Emblema de Coil",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-coil"
+    },
+    {
+      "id": "logo-crest-kayaks",
+      "path": "/media/marcas/crest-kayaks/logo.webp",
+      "alt": "Emblema de Crest Kayaks",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-crest-kayaks"
+    },
+    {
+      "id": "logo-declasse",
+      "path": "/media/marcas/declasse/logo.webp",
+      "alt": "Emblema de Declasse",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-declasse"
+    },
+    {
+      "id": "logo-del-perro",
+      "path": "/media/marcas/del-perro/logo.webp",
+      "alt": "Emblema de Del Perro",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-del-perro"
+    },
+    {
+      "id": "logo-dewbauchee",
+      "path": "/media/marcas/dewbauchee/logo.webp",
+      "alt": "Emblema de Dewbauchee",
+      "kind": "Emblema da fabricante na série GTA",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-dewbauchee"
+    },
+    {
+      "id": "logo-dingus",
+      "path": "/media/marcas/dingus/logo.webp",
+      "alt": "Emblema de Dingus",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-dingus"
+    },
+    {
+      "id": "logo-dinka",
+      "path": "/media/marcas/dinka/logo.webp",
+      "alt": "Emblema de Dinka",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-dinka"
+    },
+    {
+      "id": "logo-dundreary",
+      "path": "/media/marcas/dundreary/logo.webp",
+      "alt": "Emblema de Dundreary",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-dundreary"
+    },
+    {
+      "id": "logo-emperor",
+      "path": "/media/marcas/emperor/logo.webp",
+      "alt": "Emblema de Emperor",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-emperor"
+    },
+    {
+      "id": "logo-endurex",
+      "path": "/media/marcas/endurex/logo.webp",
+      "alt": "Emblema de Endurex",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-endurex"
+    },
+    {
+      "id": "logo-enus",
+      "path": "/media/marcas/enus/logo.webp",
+      "alt": "Emblema de Enus",
+      "kind": "Emblema da fabricante na série GTA",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-enus"
+    },
+    {
+      "id": "logo-fathom",
+      "path": "/media/marcas/fathom/logo.webp",
+      "alt": "Emblema de Fathom",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-fathom"
+    },
+    {
+      "id": "logo-gallivanter",
+      "path": "/media/marcas/gallivanter/logo.webp",
+      "alt": "Emblema de Gallivanter",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-gallivanter"
+    },
+    {
+      "id": "logo-granforma",
+      "path": "/media/marcas/granforma/logo.webp",
+      "alt": "Emblema de GranForma",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-granforma"
+    },
+    {
+      "id": "logo-grotti",
+      "path": "/media/marcas/grotti/logo.webp",
+      "alt": "Emblema de Grotti",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-grotti"
+    },
+    {
+      "id": "logo-hulls",
+      "path": "/media/marcas/hulls/logo.webp",
+      "alt": "Emblema de Hulls",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-hulls"
+    },
+    {
+      "id": "logo-hvy",
+      "path": "/media/marcas/hvy/logo.webp",
+      "alt": "Emblema de HVY",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-hvy"
+    },
+    {
+      "id": "logo-imponte",
+      "path": "/media/marcas/imponte/logo.webp",
+      "alt": "Emblema de Imponte",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-imponte"
+    },
+    {
+      "id": "logo-invetero",
+      "path": "/media/marcas/invetero/logo.webp",
+      "alt": "Emblema de Invetero",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-invetero"
+    },
+    {
+      "id": "logo-jack-sheepe",
+      "path": "/media/marcas/jack-sheepe/logo.webp",
+      "alt": "Emblema de Jack Sheepe",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-jack-sheepe"
+    },
+    {
+      "id": "logo-jobuilt",
+      "path": "/media/marcas/jobuilt/logo.webp",
+      "alt": "Emblema de JoBuilt",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-jobuilt"
+    },
+    {
+      "id": "logo-karin",
+      "path": "/media/marcas/karin/logo.webp",
+      "alt": "Emblema de Karin",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-karin"
+    },
+    {
+      "id": "logo-kraken-submersibles",
+      "path": "/media/marcas/kraken-submersibles/logo.webp",
+      "alt": "Emblema de Kraken Submersibles",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-kraken-submersibles"
+    },
+    {
+      "id": "logo-lampadati",
+      "path": "/media/marcas/lampadati/logo.webp",
+      "alt": "Emblema de Lampadati",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-lampadati"
+    },
+    {
+      "id": "logo-liberty-city-cycles",
+      "path": "/media/marcas/liberty-city-cycles/logo.webp",
+      "alt": "Emblema de Liberty City Cycles",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-liberty-city-cycles"
+    },
+    {
+      "id": "logo-lure-predator",
+      "path": "/media/marcas/lure-predator/logo.webp",
+      "alt": "Emblema de Lure Predator",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-lure-predator"
+    },
+    {
+      "id": "logo-maibatsu-corporation",
+      "path": "/media/marcas/maibatsu-corporation/logo.webp",
+      "alt": "Emblema de Maibatsu Corporation",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-maibatsu-corporation"
+    },
+    {
+      "id": "logo-mammoth",
+      "path": "/media/marcas/mammoth/logo.webp",
+      "alt": "Emblema de Mammoth",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-mammoth"
+    },
+    {
+      "id": "logo-mer-can",
+      "path": "/media/marcas/mer-can/logo.webp",
+      "alt": "Emblema de Mer-Can",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-mer-can"
+    },
+    {
+      "id": "logo-mtl",
+      "path": "/media/marcas/mtl/logo.webp",
+      "alt": "Emblema de MTL",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-mtl"
+    },
+    {
+      "id": "logo-nagasaki",
+      "path": "/media/marcas/nagasaki/logo.webp",
+      "alt": "Emblema de Nagasaki",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-nagasaki"
+    },
+    {
+      "id": "logo-nagasaki-marine",
+      "path": "/media/marcas/nagasaki-marine/logo.webp",
+      "alt": "Emblema de Nagasaki Marine",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-nagasaki-marine"
+    },
+    {
+      "id": "logo-obey",
+      "path": "/media/marcas/obey/logo.webp",
+      "alt": "Emblema de Obey",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-obey"
+    },
+    {
+      "id": "logo-ocelot",
+      "path": "/media/marcas/ocelot/logo.webp",
+      "alt": "Emblema de Ocelot",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-ocelot"
+    },
+    {
+      "id": "logo-osprey",
+      "path": "/media/marcas/osprey/logo.webp",
+      "alt": "Emblema de Osprey",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-osprey"
+    },
+    {
+      "id": "logo-overflod",
+      "path": "/media/marcas/overflod/logo.webp",
+      "alt": "Emblema de Överflöd",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-overflod"
+    },
+    {
+      "id": "logo-ped-cycles",
+      "path": "/media/marcas/ped-cycles/logo.webp",
+      "alt": "Emblema de PED Cycles",
+      "kind": "Emblema da fabricante na série GTA",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-ped-cycles"
+    },
+    {
+      "id": "logo-pegassi",
+      "path": "/media/marcas/pegassi/logo.webp",
+      "alt": "Emblema de Pegassi",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-pegassi"
+    },
+    {
+      "id": "logo-pfister",
+      "path": "/media/marcas/pfister/logo.webp",
+      "alt": "Emblema de Pfister",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-pfister"
+    },
+    {
+      "id": "logo-piccia",
+      "path": "/media/marcas/piccia/logo.webp",
+      "alt": "Emblema de Piccia",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-piccia"
+    },
+    {
+      "id": "logo-principe",
+      "path": "/media/marcas/principe/logo.webp",
+      "alt": "Emblema de Principe",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-principe"
+    },
+    {
+      "id": "logo-progen",
+      "path": "/media/marcas/progen/logo.webp",
+      "alt": "Emblema de Progen",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-progen"
+    },
+    {
+      "id": "logo-reynolds",
+      "path": "/media/marcas/reynolds/logo.webp",
+      "alt": "Emblema de Reynolds",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-reynolds"
+    },
+    {
+      "id": "logo-rugger",
+      "path": "/media/marcas/rugger/logo.webp",
+      "alt": "Emblema de Rugger",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-rugger"
+    },
+    {
+      "id": "logo-schyster",
+      "path": "/media/marcas/schyster/logo.webp",
+      "alt": "Emblema de Schyster",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-schyster"
+    },
+    {
+      "id": "logo-seashark",
+      "path": "/media/marcas/seashark/logo.webp",
+      "alt": "Emblema de Seashark",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-seashark"
+    },
+    {
+      "id": "logo-shitzu",
+      "path": "/media/marcas/shitzu/logo.webp",
+      "alt": "Emblema de Shitzu",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-shitzu"
+    },
+    {
+      "id": "logo-sirius",
+      "path": "/media/marcas/sirius/logo.webp",
+      "alt": "Emblema de Sirius",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-sirius"
+    },
+    {
+      "id": "logo-speeder",
+      "path": "/media/marcas/speeder/logo.webp",
+      "alt": "Emblema de Speeder",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-speeder"
+    },
+    {
+      "id": "logo-speedophile",
+      "path": "/media/marcas/speedophile/logo.webp",
+      "alt": "Emblema de Speedophile",
+      "kind": "Emblema da fabricante na série GTA",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-speedophile"
+    },
+    {
+      "id": "logo-stanley",
+      "path": "/media/marcas/stanley/logo.webp",
+      "alt": "Emblema de Stanley",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-stanley"
+    },
+    {
+      "id": "logo-steel-horse",
+      "path": "/media/marcas/steel-horse/logo.webp",
+      "alt": "Emblema de Steel Horse",
+      "kind": "Emblema da fabricante na série GTA",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-steel-horse"
+    },
+    {
+      "id": "logo-taci",
+      "path": "/media/marcas/taci/logo.webp",
+      "alt": "Emblema de Taci",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-taci"
+    },
+    {
+      "id": "logo-truffade",
+      "path": "/media/marcas/truffade/logo.webp",
+      "alt": "Emblema de Truffade",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-truffade"
+    },
+    {
+      "id": "logo-ubermacht",
+      "path": "/media/marcas/ubermacht/logo.webp",
+      "alt": "Emblema de Übermacht",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-ubermacht"
+    },
+    {
+      "id": "logo-vapid",
+      "path": "/media/marcas/vapid/logo.webp",
+      "alt": "Emblema de Vapid",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-vapid"
+    },
+    {
+      "id": "logo-vulcar",
+      "path": "/media/marcas/vulcar/logo.webp",
+      "alt": "Emblema de Vulcar",
+      "kind": "Emblema da fabricante na série GTA",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-vulcar"
+    },
+    {
+      "id": "logo-vysser",
+      "path": "/media/marcas/vysser/logo.webp",
+      "alt": "Emblema de Vysser",
+      "kind": "Emblema da fabricante na série GTA",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-vysser"
+    },
+    {
+      "id": "logo-western-company",
+      "path": "/media/marcas/western-company/logo.webp",
+      "alt": "Emblema de Western Company",
+      "kind": "Emblema da fabricante na série GTA",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-western-company"
+    },
+    {
+      "id": "logo-western-motorcycle-company",
+      "path": "/media/marcas/western-motorcycle-company/logo.webp",
+      "alt": "Emblema de Western Motorcycle Company",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-western-motorcycle-company"
+    },
+    {
+      "id": "logo-willard",
+      "path": "/media/marcas/willard/logo.webp",
+      "alt": "Emblema de Willard",
+      "kind": "Emblema da interface de GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-willard"
+    },
+    {
+      "id": "logo-zirconium",
+      "path": "/media/marcas/zirconium/logo.webp",
+      "alt": "Emblema de Zirconium",
+      "kind": "Emblema da fabricante na série GTA",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-zirconium"
+    },
+    {
+      "id": "logo-zoot",
+      "path": "/media/marcas/zoot/logo.webp",
+      "alt": "Emblema de ZOOT",
+      "kind": "Emblema documentado em GTA VI",
+      "credit": "Rockstar Games",
+      "usageBasis": "Identificação editorial da marca",
+      "sourceId": "arte-zoot"
     }
   ]
 }

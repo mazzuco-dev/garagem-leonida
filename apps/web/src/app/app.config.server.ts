@@ -4,7 +4,7 @@ import { LOAD_CATALOG, loadFromApi } from '@garage/web/data-access-catalog';
 import {
   publicCatalog,
   editorialSnapshot,
-  vehicleIndex,
+  catalogIndex,
   details,
 } from '@garage/shared/domain-catalog';
 import { appConfig } from './app.config';
@@ -26,7 +26,7 @@ export const config = mergeApplicationConfig(appConfig, {
           const data = publicCatalog(editorialSnapshot);
           const [kind, slug] = path.split('/');
           return path === 'index'
-            ? { brands: data.brands, vehicles: vehicleIndex(data) }
+            ? catalogIndex(data)
             : details(data, kind, slug);
         };
       },

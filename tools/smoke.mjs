@@ -30,3 +30,18 @@ assert((await page('/sitemap.xml')).includes(base + '/marcas/vapid'));
 console.log(
   'Fluxo do catálogo, PostgreSQL, filtros, sitemap e 404 verificados.',
 );
+
+const index = JSON.parse(await page('/api/index'));
+const directory = await page(base + '/marcas');
+for (const brand of index.brands) {
+  assert(directory.includes(base + '/marcas/' + brand.slug), brand.name);
+  if (brand.logo) assert(directory.includes(brand.logo), brand.logo);
+}
+const grotti = index.brands.find((brand) => brand.slug === 'grotti');
+assert(grotti?.logo);
+assert((await page(base + '/marcas/grotti')).includes(grotti.logo));
+const emblem = await fetch(new URL(grotti.logo, origin));
+assert(
+  emblem.ok && emblem.headers.get('content-type')?.startsWith('image/webp'),
+);
+console.log(index.brands.length + ' fichas de fabricantes no diretório.');

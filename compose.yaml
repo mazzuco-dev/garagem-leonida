@@ -2,6 +2,8 @@ services:
   api:
     build:
       context: .
+      args:
+        MEDIA_CDN_URL: ${MEDIA_CDN_URL:-}
       target: api
     restart: unless-stopped
     environment:
@@ -25,6 +27,8 @@ services:
   web:
     build:
       context: .
+      args:
+        MEDIA_CDN_URL: ${MEDIA_CDN_URL:-}
       target: web
     restart: unless-stopped
     environment:

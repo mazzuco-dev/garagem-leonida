@@ -33,6 +33,7 @@ const links = {
   assetIds: 'assets',
   assetId: 'assets',
   heroAssetId: 'assets',
+  logoAssetId: 'assets',
   sourceIds: 'sources',
   sourceId: 'sources',
 };

@@ -1,6 +1,6 @@
 import { Controller, Get, Param, NotFoundException } from '@nestjs/common';
 import { CatalogRepository } from '@garage/api/data-access-postgres';
-import { vehicleIndex, details } from '@garage/shared/domain-catalog';
+import { catalogIndex, details } from '@garage/shared/domain-catalog';
 
 @Controller()
 export class AppController {
@@ -11,7 +11,7 @@ export class AppController {
   }
   @Get('index') async index() {
     const data = await this.repository.read();
-    return { brands: data.brands, vehicles: vehicleIndex(data) };
+    return catalogIndex(data);
   }
   @Get(':kind/:slug') async detail(
     @Param('kind') kind: string,

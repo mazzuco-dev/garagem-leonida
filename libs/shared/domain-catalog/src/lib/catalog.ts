@@ -21,13 +21,14 @@ export function publicCatalog(data: Catalog): Catalog {
     comparisons.some((c) => c.realModelId === item.id),
   );
   const usedAssets = new Set([
-    ...brands.map((b) => b.heroAssetId),
+    ...brands.flatMap((b) => [b.heroAssetId, b.logoAssetId]),
     ...vehicles.flatMap((v) => v.assetIds),
     ...appearances.map((a) => a.assetId),
     ...comparisons.flatMap((c) => c.assetIds),
   ]);
   const assets = data.assets.filter((a) => usedAssets.has(a.id));
   const usedSources = new Set([
+    ...brands.flatMap((b) => b.sourceIds ?? []),
     ...assets.map((a) => a.sourceId),
     ...vehicles.flatMap((v) => v.sourceIds),
     ...appearances.flatMap((a) => a.sourceIds),
@@ -47,6 +48,16 @@ export function publicCatalog(data: Catalog): Catalog {
     sources: data.sources.filter((s) => usedSources.has(s.id)),
   };
 }
+
+export function catalogIndex(data: Catalog) {
+  const assets = new Map(data.assets.map((a) => [a.id, a]));
+  const brands = data.brands.map((b) => ({
+    ...b,
+    logo: assets.get(b.logoAssetId ?? '')?.path,
+  }));
+  return { brands, vehicles: vehicleIndex(data) };
+}
+export type CatalogIndex = ReturnType<typeof catalogIndex>;
 
 export function modelName(model: Catalog['realModels'][number]) {
   return [model.make, model.name, model.year].filter(Boolean).join(' ');
