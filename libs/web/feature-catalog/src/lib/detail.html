@@ -1,17 +1,23 @@
 @if (data && brand) {
   <section class="hero">
-    @if (
-      asset(vehiclePage ? vehicle?.assetIds?.[0] : brand.heroAssetId);
-      as cover
-    ) {
-      <img class="cover" [src]="cover.path" [alt]="cover.alt" />
+    @if (cover; as photo) {
+      <img
+        class="cover"
+        [class.cutout]="vehiclePage || !brand.heroAssetId"
+        [src]="photo.path"
+        alt=""
+      />
     }
     <nav aria-label="Trilha de navegação" class="crumb">
-      <a [href]="base">Garagem de Leonida</a> /
-      <a [href]="base + (vehiclePage ? '/veiculos' : '/marcas')">{{
-        vehiclePage ? 'Veículos' : 'Marcas'
-      }}</a>
-      / <b>{{ vehiclePage ? vehicle?.name : brand.name }}</b>
+      <a [href]="base + '/marcas'">Marcas</a>
+      <span aria-hidden="true">/</span>
+      @if (vehiclePage && vehicle) {
+        <a [href]="brandGallery">{{ brand.name }}</a>
+        <span aria-hidden="true">/</span>
+        <b aria-current="page">{{ vehicle.name }}</b>
+      } @else {
+        <b aria-current="page">{{ brand.name }}</b>
+      }
     </nav>
     <div class="hero-copy">
       @if (!vehiclePage && asset(brand.logoAssetId); as logo) {
@@ -25,99 +31,75 @@
       }
       <div class="stripe">
         <h1>{{ vehiclePage ? vehicle?.name : brand.name }}</h1>
-        <p>
-          @if (vehiclePage) {
-            <a [href]="base + '/marcas/' + brand.slug">{{ brand.name }}</a>
-          } @else {
-            {{ brand.summary }}
-          }
-        </p>
+        @if (vehiclePage && vehicle) {
+          <p>
+            <a [href]="brandGallery">{{ brand.name }}</a> · {{ vehicle.class }}
+          </p>
+        } @else {
+          <p>
+            {{ gallery.length }}
+            {{
+              gallery.length === 1
+                ? 'veículo no catálogo'
+                : 'veículos no catálogo'
+            }}
+          </p>
+        }
       </div>
-      @if (!vehiclePage && data.appearances[0]; as a) {
-        <p class="place">
-          ⌖ &nbsp; {{ a.title.replace('Concessionária em ', '') }},
-          {{ a.location }}
-        </p>
-      }
     </div>
   </section>
-  @if (
-    vehiclePage ||
-    data.appearances.length ||
-    data.vehicles.length ||
-    data.comparisons.length
-  ) {
-    <nav class="tabs" aria-label="Seções">
-      <a [href]="url + '#visao-geral'">Visão geral</a>
-      @if (!vehiclePage && data.vehicles.length) {
-        <a [href]="url + '#veiculos'">Veículos</a>
+  @if (vehiclePage && vehicle) {
+    <nav class="tabs" aria-label="Seções da ficha">
+      <a [href]="url + '#lore'">Lore no jogo</a>
+      @if (comparisons.length) {
+        <a [href]="url + '#comparacao'">Inspiração real</a>
       }
-      @if (data.comparisons.length) {
-        <a [href]="url + (vehiclePage ? '#comparacao' : '#inspiracoes')"
-          >Inspirações</a
-        >
-      }
+      <a [href]="url + '#fontes'">Fontes</a>
     </nav>
-    <div id="visao-geral" class="panels">
-      @if (!vehiclePage && data.appearances.length) {
-        <garage-panel heading="A marca em Leonida">
-          @for (a of data.appearances; track a.id) {
-            <garage-photo [asset]="asset(a.assetId)" />
-            <h3>{{ a.title }}</h3>
-            <p class="muted">⌖ &nbsp; {{ a.location }}</p>
-            @if (a.hasSpoiler) {
-              <details>
-                <summary>Mostrar spoiler</summary>
-                {{ a.description }}
-              </details>
-            }
+    <div class="panels" id="visao-geral">
+      <garage-panel heading="Lore no jogo" id="lore">
+        @if (vehicle.lore.hasSpoiler) {
+          <details class="story">
+            <summary>Ler história com spoilers</summary>
+            <p>{{ vehicle.lore.text }}</p>
+          </details>
+        } @else {
+          <p class="story">{{ vehicle.lore.text }}</p>
+        }
+        <div class="source-links">
+          <strong>Fontes da história</strong>
+          @for (s of loreSources; track s.id) {
+            <a [href]="s.url">{{ s.title }}</a>
           }
-        </garage-panel>
-      }
-      @if (vehiclePage && vehicle) {
-        <garage-panel heading="Modelo no jogo"
-          ><garage-photo [asset]="asset(vehicle.assetIds[0])" />
-          <h3>{{ vehicle.name }}</h3>
-          <p>{{ vehicle.class }}</p>
-          <a class="action" [href]="base + '/marcas/' + brand.slug"
-            >{{ brand.name }} <span>→</span></a
-          ></garage-panel
-        >
-      }
-      @if (data.comparisons.length) {
-        <garage-panel
-          [id]="vehiclePage ? 'comparacao' : 'inspiracoes'"
-          heading="Do jogo à vida real"
-        >
+        </div>
+      </garage-panel>
+      @if (comparisons.length) {
+        <garage-panel id="comparacao" heading="Inspiração no mundo real">
           @for (item of comparisons; track item.comparison.id) {
-            @let c = item.comparison; @let v = item.vehicle;
-            @let m = item.model;
+            @let c = item.comparison;
+            @let name = modelName(item.model);
             <div class="pair">
               <figure>
-                <garage-photo
-                  [asset]="asset(c.vehicleAssetId ?? v.assetIds[0])"
-                />
+                <garage-photo [asset]="asset(vehicle.assetIds[0])" />
                 <figcaption>
-                  {{ brand.name.split(' ')[0] }} {{ v.name }}
+                  {{ vehicle.name }}<small>No jogo</small>
                 </figcaption>
               </figure>
               <figure>
                 @if (asset(c.assetIds[0]); as photo) {
                   <a
                     [href]="photo.path"
-                    [attr.aria-label]="'Ampliar foto de ' + modelName(m)"
+                    [attr.aria-label]="'Ampliar imagem de ' + name"
                     ><garage-photo [asset]="photo"
                   /></a>
                 } @else if (item.photoGallery?.url; as galleryUrl) {
-                  <a class="photo-pending" [href]="galleryUrl">
-                    Ver fotos de {{ modelName(m) }} na fonte
-                  </a>
-                } @else {
-                  <p class="photo-pending">Foto de referência em pesquisa</p>
+                  <a class="photo-pending" [href]="galleryUrl"
+                    >Ver fotos de {{ name }} na fonte →</a
+                  >
                 }
                 <span class="badge">{{ labels[c.confidence] }}</span>
                 <figcaption>
-                  {{ modelName(m) }}
+                  {{ name }}
                   @if (asset(c.assetIds[0]); as photo) {
                     @if (photo.caption) {
                       <small>Na foto: {{ photo.caption }}</small>
@@ -135,28 +117,82 @@
                 </div>
               }
             </dl>
-            @if (!vehiclePage) {
-              <a
-                class="action"
-                [href]="base + '/veiculos/' + v.slug + '#comparacao'"
-                >Ver comparação <span>→</span></a
-              >
-            }
+            <div class="source-links">
+              @if (item.designSources.length) {
+                <strong>Fontes da comparação</strong>
+                @for (s of item.designSources; track s.id) {
+                  <a [href]="s.url">{{ s.title }}</a>
+                }
+              } @else {
+                <small>Comparação visual da Garagem de Leonida.</small>
+              }
+            </div>
           }
         </garage-panel>
       }
     </div>
-  }
-  @if (!vehiclePage && data.vehicles.length) {
+    <div class="return-link">
+      <a class="action" [href]="brandGallery"
+        >← Ver veículos de {{ brand.name }}</a
+      >
+    </div>
+  } @else {
+    <nav class="tabs" aria-label="Seções da marca">
+      <a [href]="url + '#veiculos'">Veículos</a>
+      @if (data.appearances.length) {
+        <a [href]="url + '#visao-geral'">A marca em Leonida</a>
+      }
+      @if (comparisons.length) {
+        <a [href]="url + '#inspiracoes'">Inspirações</a>
+      }
+    </nav>
     <section class="below" id="veiculos">
       <h2>Veículos da marca</h2>
       <garage-vehicle-gallery [items]="gallery" />
     </section>
+    <div class="panels brand-context" id="visao-geral">
+      @if (data.appearances.length) {
+        <garage-panel heading="A marca em Leonida">
+          @for (a of data.appearances; track a.id) {
+            <garage-photo [asset]="asset(a.assetId)" />
+            <h3>{{ a.title }}</h3>
+            <p class="story">{{ a.location }}</p>
+            @if (a.hasSpoiler) {
+              <details class="story">
+                <summary>Ler com spoilers</summary>
+                <p>{{ a.description }}</p>
+              </details>
+            } @else {
+              <p class="story">{{ a.description }}</p>
+            }
+          }
+        </garage-panel>
+      }
+      @if (comparisons[0]; as item) {
+        <garage-panel id="inspiracoes" heading="Do jogo à vida real">
+          <div class="teaser">
+            <garage-photo [asset]="asset(item.vehicle.assetIds[0])" />
+            <div>
+              <h3>{{ item.vehicle.name }}</h3>
+              <p>
+                {{ labels[item.comparison.confidence] }} ·
+                {{ modelName(item.model) }}
+              </p>
+              <a
+                class="action"
+                [href]="base + '/veiculos/' + item.vehicle.slug + '#comparacao'"
+                >Ver comparação →</a
+              >
+            </div>
+          </div>
+        </garage-panel>
+      }
+    </div>
   }
-  <section class="below">
+  <section class="below" id="fontes">
     <details>
       <summary>Fontes e imagens</summary>
-      @for (s of data.sources; track s.id) {
+      @for (s of pageSources; track s.id) {
         <p>
           @if (s.url) {
             <a [href]="s.url">{{ s.title }}</a>
@@ -169,18 +205,10 @@
         </p>
       }
     </details>
-    @if (asset(brand.logoAssetId); as logo) {
-      <small>{{ logo.kind }} · {{ logo.credit }}</small>
-    } @else {
-      <small>Emblema em pesquisa.</small>
-    }
-    @if (brand.heroAssetId) {
-      <small>Imagens ilustrativas do mockup editorial.</small>
-    }
   </section>
 } @else {
   <section class="below">
     <h1>Página não encontrada</h1>
-    <a [href]="base">Voltar à garagem</a>
+    <a [href]="base + '/marcas'">Ver marcas</a>
   </section>
 }

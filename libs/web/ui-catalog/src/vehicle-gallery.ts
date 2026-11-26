@@ -46,8 +46,9 @@ import { base, type IndexItem } from '@garage/shared/domain-catalog';
             >
             <strong>{{ v.name }}</strong>
             @if (v.models[0]; as model) {
-              <span>Comparar com {{ model.label }} →</span>
+              <span>{{ model.label }}</span>
             }
+            <span class="card-action">Ver detalhes →</span>
           </div>
         </a>
       } @empty {

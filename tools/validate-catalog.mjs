@@ -72,6 +72,7 @@ for (const { collection, record } of byId.values()) {
     );
   }
   if (collection === 'vehicles' && record.status === 'published') {
+    checkLinks(record, record.lore);
     const brand = byId.get(record.brandId).record;
     assert(record.assetIds.length, 'Veículo sem imagem: ' + record.slug);
     for (const id of record.assetIds) {

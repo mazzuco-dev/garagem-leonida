@@ -14,6 +14,7 @@ export interface Brand extends Page {
   sourceIds?: string[];
 }
 export interface Vehicle extends Page {
+  lore: { text: string; sourceIds: string[]; hasSpoiler?: boolean };
   brandId: string;
   class: string;
   aliases: string[];

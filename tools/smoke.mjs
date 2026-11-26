@@ -10,7 +10,22 @@ assert.equal(JSON.parse(await page('/api/health')).status, 'ok');
 const brand = await page(base + '/marcas/vapid');
 assert.match(brand, /<h1[^>]*>Vapid Motor Company<\/h1>/);
 assert(brand.includes(base + '/veiculos/ganado#comparacao'));
+assert(brand.indexOf('id="veiculos"') < brand.indexOf('id="inspiracoes"'));
+assert(brand.includes('href="' + base + '/veiculos/ganado"'));
 const vehicle = await page(base + '/veiculos/ganado');
+assert(vehicle.includes('id="lore"') && vehicle.includes('Jason Duval'));
+assert(vehicle.includes('href="' + base + '/marcas/vapid#veiculos"'));
+assert(
+  vehicle.includes('Ford Ranchero 1970') && vehicle.includes('Mercury Cougar'),
+);
+assert(vehicle.includes('https://www.gtabase.com/vehicles/gta-6/ganado'));
+const variant = await page(base + '/veiculos/vapid-smush-ganado');
+assert(variant.includes('casa de sucos abandonada em Gellhorn'));
+const spoiler = await page(base + '/veiculos/dundreary-sal-s-chino');
+assert.match(
+  spoiler,
+  /<details[^>]*>\s*<summary[^>]*>Ler história com spoilers<\/summary>/,
+);
 const kitCar = await page(base + '/veiculos/reynolds-kit-car');
 assert(kitCar.includes('Na foto: Kellison J4R de competição'));
 assert(
@@ -49,6 +64,10 @@ for (const brand of index.brands) {
     brand.slug,
   );
   assert(directory.includes(base + '/marcas/' + brand.slug), brand.name);
+  assert.equal(
+    brand.vehicleCount,
+    index.vehicles.filter((v) => v.brandSlug === brand.slug).length,
+  );
   assert(brand.logo && directory.includes(brand.logo), brand.name);
   assert(
     new URL(brand.logo, origin).pathname.endsWith('/logo.webp'),

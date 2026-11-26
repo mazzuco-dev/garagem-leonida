@@ -15,7 +15,7 @@ class MissingPage {
 }
 const garage = 'garagem-de-leonida';
 export const appRoutes: Routes = [
-  { path: '', pathMatch: 'full', redirectTo: garage + '/marcas/vapid' },
+  { path: '', pathMatch: 'full', redirectTo: garage + '/marcas' },
   {
     path: garage,
     component: ListPage,

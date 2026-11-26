@@ -10,8 +10,8 @@ export function publicCatalog(data: Catalog): Catalog {
   const brands = data.brands.filter(
     (item) => item.status === 'published' && manufacturers.has(item.id),
   );
-  const vehicles = documentedVehicles.filter(
-    (item) => brands.some((b) => b.id === item.brandId),
+  const vehicles = documentedVehicles.filter((item) =>
+    brands.some((b) => b.id === item.brandId),
   );
   const appearances = data.appearances.filter(
     (item) =>
@@ -35,7 +35,7 @@ export function publicCatalog(data: Catalog): Catalog {
   const usedSources = new Set([
     ...brands.flatMap((b) => b.sourceIds ?? []),
     ...assets.map((a) => a.sourceId),
-    ...vehicles.flatMap((v) => v.sourceIds),
+    ...vehicles.flatMap((v) => [...v.sourceIds, ...v.lore.sourceIds]),
     ...appearances.flatMap((a) => a.sourceIds),
     ...comparisons.flatMap((c) => [
       ...c.sourceIds,
@@ -58,6 +58,7 @@ export function catalogIndex(data: Catalog) {
   const assets = new Map(data.assets.map((a) => [a.id, a]));
   const brands = data.brands.map((b) => ({
     ...b,
+    vehicleCount: data.vehicles.filter((v) => v.brandId === b.id).length,
     logo: assets.get(b.logoAssetId ?? '')?.path,
   }));
   return { brands, vehicles: vehicleIndex(data) };

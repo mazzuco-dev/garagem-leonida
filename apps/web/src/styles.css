@@ -557,13 +557,19 @@ footer span {
     gap: 0.2rem 0.5rem;
   }
 }
-body:has(#veiculos:target, #inspiracoes:target, #comparacao:target)
+body:has(
+    #inspiracoes:target,
+    #comparacao:target,
+    #visao-geral:target .teaser,
+    #fontes:target
+  )
   .tabs
   a:first-child {
   border-color: transparent;
   font-weight: 400;
 }
-body:has(#veiculos:target) .tabs a[href$='#veiculos'],
+body:has(#visao-geral:target .teaser) .tabs a[href$='#visao-geral'],
+body:has(#fontes:target) .tabs a[href$='#fontes'],
 body:has(#inspiracoes:target) .tabs a[href$='#inspiracoes'],
 body:has(#comparacao:target) .tabs a[href$='#comparacao'] {
   border-color: #20e2ef;
@@ -712,4 +718,83 @@ body:has(#comparacao:target) .tabs a[href$='#comparacao'] {
   cursor: pointer;
   font-weight: bold;
   padding-block: 0.8rem;
+}
+
+.crumb,
+.tabs {
+  flex-wrap: wrap;
+}
+.cover.cutout {
+  object-fit: contain;
+  object-position: center;
+}
+.panels > :only-child {
+  grid-column: 1 / -1;
+}
+.story,
+.source-links {
+  margin: 0.8rem 0.55rem;
+  max-width: 64ch;
+  line-height: 1.65;
+}
+.source-links {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+.source-links a,
+#fontes details a {
+  color: #94edf2;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.story summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+.story summary + p {
+  margin-top: 0.5rem;
+}
+.return-link {
+  margin: 1rem 3% 0;
+}
+.teaser {
+  display: grid;
+  grid-template-columns: minmax(0, 18rem) 1fr;
+  align-items: center;
+  gap: 1rem;
+}
+.teaser h3 {
+  margin-inline: 0;
+}
+.teaser .action {
+  margin-block: 1rem;
+}
+.teaser garage-photo img,
+.pair figure:first-child img {
+  object-fit: contain;
+  background: #171321;
+}
+.vehicle-card .card-action {
+  margin-top: 0.45rem;
+  color: var(--text);
+  font-weight: bold;
+}
+#fontes {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .teaser {
+    grid-template-columns: 1fr;
+  }
+  .cover.cutout {
+    height: 68%;
+    bottom: 15%;
+  }
+  .crumb {
+    gap: 0.35rem;
+  }
+  .hero h1 {
+    overflow-wrap: anywhere;
+  }
 }

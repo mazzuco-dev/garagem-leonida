@@ -29,7 +29,7 @@ export class CatalogTitles extends TitleStrategy {
           ? vehicle.name +
             ' · ' +
             brand.name +
-            '. Veja a ficha e as possíveis inspirações reais.'
+            '. Conheça sua história no jogo e as referências do design no mundo real.'
           : brand.name +
             ' · ' +
             brand.summary +

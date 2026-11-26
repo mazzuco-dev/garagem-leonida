@@ -32,6 +32,23 @@ export class DetailPage {
     this.route.snapshot.paramMap.get('slug');
   readonly gallery =
     this.data && !this.vehiclePage ? vehicleIndex(this.data) : [];
+  readonly brandGallery = base + '/marcas/' + this.brand?.slug + '#veiculos';
+  readonly cover = this.asset(
+    (!this.vehiclePage && this.brand?.heroAssetId) || this.vehicle?.assetIds[0],
+  );
+  readonly loreSources = this.vehiclePage
+    ? this.sources(this.vehicle?.lore.sourceIds ?? [])
+    : [];
+  readonly pageSources = this.vehiclePage
+    ? this.data?.sources
+    : this.data?.sources.filter(
+        (s) =>
+          this.brand?.sourceIds?.includes(s.id) ||
+          this.data?.appearances.some((a) => a.sourceIds.includes(s.id)) ||
+          [this.brand?.heroAssetId, this.brand?.logoAssetId].some(
+            (id) => this.asset(id)?.sourceId === s.id,
+          ),
+      );
   readonly comparisons =
     (this.vehiclePage
       ? this.data?.comparisons
@@ -42,6 +59,9 @@ export class DetailPage {
       model: this.data!.realModels.find(
         (m) => m.id === comparison.realModelId,
       )!,
+      designSources: this.sources(comparison.sourceIds).filter((s) =>
+        ['Referência editorial', 'Catálogo de veículos'].includes(s.type),
+      ),
       photoGallery: this.data!.sources.find(
         (source) =>
           source.type === 'Galeria fotográfica' &&
@@ -54,6 +74,9 @@ export class DetailPage {
     strong: 'Inspiração forte',
     official: 'Oficial',
   };
+  private sources(ids: string[]) {
+    return this.data?.sources.filter((s) => s.url && ids.includes(s.id)) ?? [];
+  }
   asset(id: string | undefined) {
     return this.data?.assets.find((a) => a.id === id);
   }
