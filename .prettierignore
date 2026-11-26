@@ -5,3 +5,7 @@
 /.nx/workspace-data
 .nx/self-healing
 .angular
+
+# Skills de terceiros são mantidas no formato original.
+/.agents/skills/angular-*/
+/.agents/skills/nestjs*/

@@ -1,0 +1,9 @@
+@if (asset(); as a) {
+  <img
+    loading="lazy"
+    decoding="async"
+    [src]="a.path"
+    [alt]="a.alt"
+    (error)="hideImage($event)"
+  />
+}

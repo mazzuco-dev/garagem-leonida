@@ -34,7 +34,7 @@ jobs:
 
       # Prepend any command with "nx record --" to record its logs to Nx Cloud
       - run: npx nx record -- npx nx format:check --base="remotes/origin/main"
-      - run: npm exec nx -- run shared-domain-catalog:validate --no-cloud
+      - run: npm exec nx -- run catalog-domain:validate --no-cloud
       - run: npm exec nx -- run-many -t lint build
 
   docker:

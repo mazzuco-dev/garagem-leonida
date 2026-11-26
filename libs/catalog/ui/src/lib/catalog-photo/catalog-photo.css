@@ -1,0 +1,13 @@
+:host {
+  display: block;
+}
+img {
+  display: block;
+  width: 100%;
+  max-height: var(--photo-max-height, none);
+  object-fit: cover;
+  border-radius: 8px;
+}
+img[hidden] {
+  display: none;
+}

@@ -2,7 +2,7 @@
   "singleQuote": true,
   "overrides": [
     {
-      "files": ["apps/web/src/app/*.html", "libs/web/**/*.html"],
+      "files": ["apps/web/src/app/**/*.html", "libs/catalog/**/*.html"],
       "options": { "parser": "angular" }
     }
   ]

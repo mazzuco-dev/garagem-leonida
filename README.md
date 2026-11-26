@@ -27,17 +27,19 @@ Para testar no celular conectado à mesma rede, defina `WEB_BIND=0.0.0.0` e `SIT
 
 ## Organização do workspace
 
-| Projeto Nx               | Responsabilidade                                                      |
-| ------------------------ | --------------------------------------------------------------------- |
-| web                      | Servidor Angular, roteamento, metadados e hidratação                  |
-| api                      | Controllers NestJS, endpoints públicos e saúde do banco               |
-| web-feature-catalog      | Entrada, catálogos, filtros e fichas                                  |
-| web-ui-catalog           | Busca, painéis e imagens                                              |
-| web-data-access-catalog  | Carregamento dos dados e transferência entre SSR e navegador          |
-| shared-domain-catalog    | Contratos, conteúdo versionado, projeções públicas e ranking da busca |
-| api-data-access-postgres | Publicação transacional e leitura das versões em PostgreSQL           |
+| Projeto Nx                   | Responsabilidade                                                      |
+| ---------------------------- | --------------------------------------------------------------------- |
+| web                          | Servidor Angular, roteamento, metadados e hidratação                  |
+| api                          | Controllers NestJS, endpoints públicos e saúde do banco               |
+| catalog-feature              | Entrada, catálogos, filtros e fichas                                  |
+| catalog-ui                   | Busca, painéis e imagens                                              |
+| catalog-data-access-http     | Carregamento dos dados e transferência entre SSR e navegador          |
+| catalog-domain               | Contratos, conteúdo versionado, projeções públicas e ranking da busca |
+| catalog-data-access-postgres | Publicação transacional e leitura das versões em PostgreSQL           |
 
-Importe cada biblioteca por seu ponto de entrada `@garage/<escopo>/<módulo>`. O ESLint aplica `@nx/enforce-module-boundaries` nos apps e nas libs. As tags `scope:web`, `scope:api` e `scope:shared` isolam plataformas. As tags `type:*` definem as dependências permitidas entre camadas em `eslint.config.mjs`.
+As bibliotecas do domínio ficam em `libs/catalog`. Importe cada uma por seu ponto de entrada `@garage/catalog/<camada>`. Cada componente Angular reúne classe, template e estilos próprios em sua pasta. O ESLint aplica `@nx/enforce-module-boundaries` nos apps e nas libs. As tags `scope:web`, `scope:api` e `scope:shared` isolam plataformas. As tags `type:*` definem as dependências permitidas entre camadas em `eslint.config.mjs`.
+
+As skills oficiais de [Angular](https://github.com/angular/skills/tree/8be7db32d66e643c5e8e2a871dedd44435df6b7a) e [NestJS](https://github.com/nestjs/agent-skills/tree/bbcc011bd4b90fa5d7408a0e9966ea8c4eaf09f2) estão instaladas em `.agents/skills`.
 
 ## Desenvolvimento
 
@@ -51,7 +53,7 @@ npm exec nx -- serve api
 npm exec nx -- serve web
 ```
 
-O arquivo `libs/shared/domain-catalog/src/lib/pilot.json` é a origem editorial. O build pré-renderiza a entrada e as fichas publicadas. As listagens usam SSR por requisição para preservar filtros na URL. O navegador hidrata o HTML. A API guarda uma versão pública em JSONB por revisão de conteúdo, com inserção idempotente no início da aplicação. Publique web e API da mesma revisão.
+O arquivo `libs/catalog/domain/src/lib/pilot.json` é a origem editorial. O build pré-renderiza a entrada e as fichas publicadas. As listagens usam SSR por requisição para preservar filtros na URL. O navegador hidrata o HTML. A API guarda uma versão pública em JSONB por revisão de conteúdo, com inserção idempotente no início da aplicação. Publique web e API da mesma revisão.
 
 A busca global leva à listagem de veículos. Experimente `/garagem-de-leonida/veiculos?q=Ranchero`. O sitemap está em `/sitemap.xml` e a saúde da API em `/api/health`. A validação do catálogo confere o schema, referências, imagens e estados de publicação antes do deploy. As imagens e observações do piloto vêm do mockup e precisam de revisão editorial para publicação como evidência de jogo.
 
@@ -70,6 +72,5 @@ docker compose up -d --build --wait
 ```
 
 O publicador envia somente as imagens do catálogo, com tipo WebP e cache de uma hora, e confere o SHA-256 dos bytes entregues pelo domínio público. Os arquivos ficam em `garagem-leonida/<marca>/`, com pastas e arquivos em snake_case, por exemplo `garagem-leonida/vapid/logo.webp` e `garagem-leonida/vapid/ganado.webp`. O bucket deste projeto é `refugio` e o domínio público é `https://bucket.refugiogamer.com`. O parâmetro de consulta `v` identifica a versão pelo hash do conteúdo e muda quando a imagem é atualizada. O build usa a mesma regra no HTML pré-renderizado, nos metadados e na API. Para desenvolvimento sem conta Cloudflare, deixe `MEDIA_CDN_URL` vazio e o servidor local entrega os arquivos.
-
 
 As imagens dos veículos reais ficam em `garagem-leonida/<marca>/comparacoes/`. Para publicar e verificar apenas essas imagens, execute `node --env-file=.env tools/media-cdn.mjs publish --comparacoes`. A ficha apresenta a fonte da fotografia, o crédito e a licença. Quando falta uma foto revisada, a comparação continua disponível em texto. As variantes identificam o modelo-base usado na análise.

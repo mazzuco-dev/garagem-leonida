@@ -1,8 +1,5 @@
 import { PrerenderFallback, RenderMode, ServerRoute } from '@angular/ssr';
-import {
-  editorialSnapshot,
-  publicCatalog,
-} from '@garage/shared/domain-catalog';
+import { editorialSnapshot, publicCatalog } from '@garage/catalog/domain';
 const data = publicCatalog(editorialSnapshot);
 export const serverRoutes: ServerRoute[] = [
   { path: 'garagem-de-leonida', renderMode: RenderMode.Prerender },

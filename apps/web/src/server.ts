@@ -11,7 +11,7 @@ import {
   base,
   editorialSnapshot,
   publicCatalog,
-} from '@garage/shared/domain-catalog';
+} from '@garage/catalog/domain';
 
 const app = express();
 const publicOrigin = new URL(

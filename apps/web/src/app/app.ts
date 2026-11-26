@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { RouterOutlet, Router } from '@angular/router';
-import { SearchBox } from '@garage/web/ui-catalog';
-import { base } from '@garage/shared/domain-catalog';
+import { SearchBox } from '@garage/catalog/ui';
+import { base } from '@garage/catalog/domain';
 
 @Component({
   selector: 'app-root',

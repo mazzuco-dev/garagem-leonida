@@ -1,18 +1,8 @@
-import { Component, inject, RESPONSE_INIT } from '@angular/core';
 import { Routes } from '@angular/router';
-import { resolveCatalog } from '@garage/web/data-access-catalog';
-import { DetailPage, ListPage } from '@garage/web/feature-catalog';
+import { resolveCatalog } from '@garage/catalog/data-access-http';
+import { DetailPage, ListPage } from '@garage/catalog/feature';
+import { MissingPage } from './missing-page/missing-page';
 
-@Component({
-  template:
-    '<section class="below"><h1>Página não encontrada</h1><a href="/garagem-de-leonida">Voltar à garagem</a></section>',
-})
-class MissingPage {
-  constructor() {
-    const response = inject(RESPONSE_INIT, { optional: true });
-    if (response) response.status = 404;
-  }
-}
 const garage = 'garagem-de-leonida';
 export const appRoutes: Routes = [
   { path: '', pathMatch: 'full', redirectTo: garage + '/marcas' },

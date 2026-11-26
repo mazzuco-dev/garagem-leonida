@@ -15,18 +15,14 @@
     "target": "es2022",
     "noUncheckedSideEffectImports": false,
     "paths": {
-      "@garage/shared/domain-catalog": [
-        "./libs/shared/domain-catalog/src/index.ts"
+      "@garage/catalog/domain": ["./libs/catalog/domain/src/index.ts"],
+      "@garage/catalog/feature": ["./libs/catalog/feature/src/index.ts"],
+      "@garage/catalog/ui": ["./libs/catalog/ui/src/index.ts"],
+      "@garage/catalog/data-access-http": [
+        "./libs/catalog/data-access-http/src/index.ts"
       ],
-      "@garage/web/feature-catalog": [
-        "./libs/web/feature-catalog/src/index.ts"
-      ],
-      "@garage/web/ui-catalog": ["./libs/web/ui-catalog/src/index.ts"],
-      "@garage/web/data-access-catalog": [
-        "./libs/web/data-access-catalog/src/index.ts"
-      ],
-      "@garage/api/data-access-postgres": [
-        "./libs/api/data-access-postgres/src/index.ts"
+      "@garage/catalog/data-access-postgres": [
+        "./libs/catalog/data-access-postgres/src/index.ts"
       ]
     },
     "resolveJsonModule": true,

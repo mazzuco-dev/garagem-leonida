@@ -4,7 +4,7 @@ import Ajv from 'ajv';
 
 const catalog = JSON.parse(
   readFileSync(
-    process.argv[2] ?? 'libs/shared/domain-catalog/src/lib/pilot.json',
+    process.argv[2] ?? 'libs/catalog/domain/src/lib/pilot.json',
   ),
 );
 const schema = JSON.parse(

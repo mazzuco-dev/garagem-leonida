@@ -6,7 +6,7 @@ import { PutObjectCommand, S3Client } from '@aws-sdk/client-s3';
 const mode = process.argv[2];
 assert(['prepare', 'publish'].includes(mode), 'Use prepare ou publish.');
 const manifest = new URL(
-  '../libs/shared/domain-catalog/src/lib/media-urls.json',
+  '../libs/catalog/domain/src/lib/media-urls.json',
   import.meta.url,
 );
 const catalog = JSON.parse(

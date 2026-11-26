@@ -1,0 +1,10 @@
+<form class="search" role="search" [action]="base + '/veiculos'">
+  <button aria-label="Buscar"><span class="magnifier"></span></button>
+  <input
+    type="search"
+    aria-label="Buscar carro ou marca"
+    name="q"
+    placeholder="Buscar carro ou marca"
+    [value]="term()"
+  />
+</form>

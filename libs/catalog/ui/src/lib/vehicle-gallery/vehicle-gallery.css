@@ -1,0 +1,72 @@
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 235px), 1fr));
+  gap: 1rem;
+}
+.vehicle-card {
+  display: grid;
+  align-content: start;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.vehicle-card:hover,
+.vehicle-card:focus-visible {
+  border-color: #14d5df;
+}
+.vehicle-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.73;
+  object-fit: contain;
+  background: #171321;
+}
+.vehicle-card > div {
+  padding: 0.85rem 1rem 1.1rem;
+  display: grid;
+  gap: 0.35rem;
+}
+.vehicle-card strong {
+  font-size: 1.35rem;
+}
+.vehicle-card span {
+  color: #80e3ec;
+  font-size: 0.9rem;
+}
+.gallery-toolbar,
+.gallery-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.gallery-toolbar {
+  justify-content: space-between;
+}
+.gallery-toolbar label {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+.gallery-pages {
+  justify-content: center;
+}
+.gallery-pages button,
+.gallery-toolbar select {
+  min-height: 44px;
+  padding: 0.5rem 0.85rem;
+  border-radius: 6px;
+  background: var(--surface);
+  color: inherit;
+  border: 1px solid var(--border);
+}
+.gallery-pages button:disabled {
+  opacity: 0.45;
+}
+.vehicle-card .card-action {
+  margin-top: 0.45rem;
+  color: var(--text);
+  font-weight: bold;
+}

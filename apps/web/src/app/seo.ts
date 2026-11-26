@@ -1,7 +1,7 @@
 import { DOCUMENT, Injectable, inject } from '@angular/core';
 import { RouterStateSnapshot, TitleStrategy } from '@angular/router';
 import { Meta, Title } from '@angular/platform-browser';
-import { Catalog } from '@garage/shared/domain-catalog';
+import { Catalog } from '@garage/catalog/domain';
 
 @Injectable()
 export class CatalogTitles extends TitleStrategy {

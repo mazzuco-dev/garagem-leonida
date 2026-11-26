@@ -1,12 +1,12 @@
 import { mergeApplicationConfig, REQUEST, inject } from '@angular/core';
 import { provideServerRendering, withRoutes } from '@angular/ssr';
-import { LOAD_CATALOG, loadFromApi } from '@garage/web/data-access-catalog';
+import { LOAD_CATALOG, loadFromApi } from '@garage/catalog/data-access-http';
 import {
   publicCatalog,
   editorialSnapshot,
   catalogIndex,
   details,
-} from '@garage/shared/domain-catalog';
+} from '@garage/catalog/domain';
 import { appConfig } from './app.config';
 import { serverRoutes } from './app.routes.server';
 

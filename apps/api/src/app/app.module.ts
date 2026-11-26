@@ -1,6 +1,5 @@
 import { Module } from '@nestjs/common';
-import { CatalogRepository } from '@garage/api/data-access-postgres';
-import { AppController } from './app.controller';
+import { CatalogModule } from './catalog/catalog.module';
 
-@Module({ controllers: [AppController], providers: [CatalogRepository] })
+@Module({ imports: [CatalogModule] })
 export class AppModule {}

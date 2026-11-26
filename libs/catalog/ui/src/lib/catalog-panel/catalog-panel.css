@@ -1,0 +1,10 @@
+.panel {
+  height: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2c1b36, var(--surface));
+  padding: clamp(0.8rem, 1vw, 1.2rem);
+}
+.panel h2 {
+  padding: 0.1rem 0.55rem 0;
+}
