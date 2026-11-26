@@ -9,9 +9,10 @@ const manifest = new URL(
   '../libs/shared/domain-catalog/src/lib/media-urls.json',
   import.meta.url,
 );
-const assets = JSON.parse(
+const catalog = JSON.parse(
   await readFile(new URL('./pilot.json', manifest), 'utf8'),
-).assets;
+);
+const assets = catalog.assets;
 const origin = process.env.MEDIA_CDN_URL;
 const urls = {};
 if (origin) {
@@ -78,6 +79,26 @@ if (origin) {
     const selected = selection
       ? objects.filter((obj) => obj.key.includes('/comparacoes/'))
       : objects;
+    const foldersWithPhotos = new Set(
+      objects
+        .filter((obj) => obj.key.includes('/comparacoes/'))
+        .map((obj) => obj.key.slice(0, obj.key.lastIndexOf('/') + 1)),
+    );
+    for (const brand of catalog.brands.filter(
+      (b) => b.status === 'published',
+    )) {
+      const folder =
+        'garagem-leonida/' + brand.slug.replaceAll('-', '_') + '/comparacoes/';
+      if (!foldersWithPhotos.has(folder)) {
+        await client.send(
+          new PutObjectCommand({
+            Bucket: process.env.R2_BUCKET,
+            Key: folder,
+            Body: Buffer.alloc(0),
+          }),
+        );
+      }
+    }
     const pending = selected.values();
     async function publishNext() {
       for (const { key, body, hash, url } of pending) {
