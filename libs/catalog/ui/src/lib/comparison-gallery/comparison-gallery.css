@@ -9,10 +9,10 @@
 }
 figure {
   min-width: 0;
-  --side-color: #78e9f2;
+  --side-color: var(--accent);
 }
 figure:nth-child(2) {
-  --side-color: #e2a8ff;
+  --side-color: var(--primary);
 }
 .frame {
   position: relative;
@@ -22,7 +22,7 @@ figure:nth-child(2) {
   overflow: hidden;
   border: 1px solid var(--border);
   border-radius: 0.6rem;
-  background: #13101c;
+  background: #141323;
   cursor: zoom-in;
 }
 .frame img,
@@ -80,7 +80,7 @@ figcaption small {
   text-transform: uppercase;
 }
 .confidence {
-  color: #e2a8ff;
+  color: var(--primary);
   font-size: 0.85rem;
 }
 .choices {
@@ -108,14 +108,14 @@ figcaption small {
   flex: 1;
 }
 .choices button[aria-pressed='true'] {
-  color: #95f5fa;
-  background: #20353b;
-  box-shadow: inset 0 -2px #54dfe7;
+  color: #ffdaa7;
+  background: #49312d;
+  box-shadow: inset 0 -2px var(--accent);
 }
 .choices button:nth-child(2)[aria-pressed='true'] {
-  color: #f3d6ff;
-  background: #422850;
-  box-shadow: inset 0 -2px #d495f5;
+  color: #ffd6e2;
+  background: #472637;
+  box-shadow: inset 0 -2px var(--primary);
 }
 dialog {
   position: fixed;

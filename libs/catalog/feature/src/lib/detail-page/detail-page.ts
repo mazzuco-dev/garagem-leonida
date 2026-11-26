@@ -11,6 +11,7 @@ import {
 @Component({
   imports: [CatalogPanel, CatalogPhoto, ComparisonGallery, VehicleGallery],
   templateUrl: './detail-page.html',
+  styleUrl: './detail-page.css',
 })
 export class DetailPage {
   readonly route = inject(ActivatedRoute);

@@ -1,89 +1,125 @@
 <section class="listing">
-  <a class="back" [href]="base">Garagem de Leonida</a>
-  <h1>
-    {{
-      kind === 'home'
-        ? 'Garagem de Leonida'
-        : kind === 'marcas'
-          ? 'Marcas'
-          : 'Veículos'
-    }}
-  </h1>
-  @if (kind === 'home') {
-    <p>
-      Escolha uma marca para conhecer seus veículos, suas histórias em Leonida e
-      suas inspirações reais.
-    </p>
-    <garage-search />
-  } @else {
-    <form class="filters" method="get" (submit)="filter($event)">
-      <label
-        >Buscar<input
-          name="q"
-          type="search"
-          [value]="q()"
-          placeholder="Nome ou modelo"
-      /></label>
-      @if (kind === 'veiculos') {
-        <label
-          >Marca<select name="marca">
-            <option value="">Todas</option>
-            @for (b of index.brands; track b.id) {
-              <option [value]="b.slug" [selected]="marca() === b.slug">
-                {{ b.name }}
-              </option>
-            }
-          </select></label
-        ><label
-          >Classe<select name="classe">
-            <option value="">Todas</option>
-            @for (c of classes; track c) {
-              <option [value]="c" [selected]="classe() === c">{{ c }}</option>
-            }
-          </select></label
-        >
-      }
-      <button class="action">Filtrar</button
-      ><a [href]="base + '/' + kind">Limpar filtros</a>
-    </form>
-  }
-  @if (kind !== 'veiculos') {
-    @if (kind === 'home') {
-      <h2>Fabricantes</h2>
-      <a class="brand-directory" [href]="base + '/marcas'"
-        >Ver todas as marcas →</a
-      >
+  <div class="poster">
+    @if (coverBrand; as featured) {
+      <img
+        class="poster-art"
+        [src]="featured.cover"
+        alt=""
+        fetchpriority="high"
+      />
     }
-    <div class="brand-grid">
-      @for (
-        b of kind === 'home' ? brands().slice(0, 6) : brands();
-        track b.id
-      ) {
-        <a class="brand-tile" [href]="base + '/marcas/' + b.slug">
-          @if (b.logo) {
-            <img [src]="b.logo" loading="lazy" alt="" width="64" height="64" />
-          }
-          <strong>{{ b.name }}</strong>
-          <span
-            >{{ b.vehicleCount }}
-            {{ b.vehicleCount === 1 ? 'veículo' : 'veículos' }} →</span
-          ></a
-        >
-      } @empty {
-        <p>Nenhuma marca encontrada.</p>
-      }
+    <div class="poster-copy">
+      <p class="eyebrow">Catálogo de GTA VI</p>
+      <h1>
+        {{
+          kind === 'home'
+            ? 'Garagem'
+            : kind === 'marcas'
+              ? 'Marcas'
+              : 'Veículos'
+        }}
+        de <span>Leonida</span>
+      </h1>
+      <p class="inventory">
+        {{ index.brands.length }} marcas <span aria-hidden="true">/</span>
+        {{ index.vehicles.length }} veículos
+      </p>
     </div>
-  }
-  @if (kind !== 'marcas') {
-    <h2>{{ kind === 'home' ? 'Veículos em destaque' : 'Resultados' }}</h2>
-    <garage-vehicle-gallery
-      [items]="kind === 'home' ? vehicles().slice(0, 6) : vehicles()"
-      [controls]="kind !== 'home'"
-    />
-    @if (kind === 'home') {
-      <a class="brand-directory" [href]="base + '/veiculos'"
-        >Ver todos os veículos →</a
+    @if (coverBrand; as featured) {
+      <a class="cover-link" [href]="base + '/marcas/' + featured.slug"
+        >{{ featured.name }} <span aria-hidden="true">↗</span></a
       >
     }
-  }
+  </div>
+  <div class="directory">
+    @if (kind === 'home') {
+      <garage-search />
+    } @else {
+      <form class="filters" method="get" (submit)="filter($event)">
+        <label
+          >Buscar<input
+            name="q"
+            type="search"
+            [value]="q()"
+            placeholder="Nome ou modelo"
+        /></label>
+        @if (kind === 'veiculos') {
+          <label
+            >Marca<select name="marca">
+              <option value="">Todas</option>
+              @for (b of index.brands; track b.id) {
+                <option [value]="b.slug" [selected]="marca() === b.slug">
+                  {{ b.name }}
+                </option>
+              }
+            </select></label
+          ><label
+            >Classe<select name="classe">
+              <option value="">Todas</option>
+              @for (c of classes; track c) {
+                <option [value]="c" [selected]="classe() === c">{{ c }}</option>
+              }
+            </select></label
+          >
+        }
+        <button class="action">Filtrar</button
+        ><a [href]="base + '/' + kind">Limpar filtros</a>
+      </form>
+    }
+    @if (kind !== 'veiculos') {
+      @if (kind === 'home') {
+        <h2>Fabricantes</h2>
+        <a class="brand-directory" [href]="base + '/marcas'"
+          >Ver todas as marcas →</a
+        >
+      }
+      @if (kind === 'marcas') {
+        <h2>
+          Fabricantes <small>({{ brands().length }})</small>
+        </h2>
+      }
+      <div class="brand-grid">
+        @for (
+          b of kind === 'home' ? brands().slice(0, 6) : brands();
+          track b.id
+        ) {
+          <a class="brand-tile" [href]="base + '/marcas/' + b.slug">
+            <div class="emblem-frame">
+              @if (b.logo) {
+                <img
+                  [src]="b.logo"
+                  loading="lazy"
+                  alt=""
+                  width="64"
+                  height="64"
+                />
+              }
+            </div>
+            <div class="brand-info">
+              <strong>{{ b.name }}</strong>
+              <span
+                >{{ b.vehicleCount }}
+                {{ b.vehicleCount === 1 ? 'veículo' : 'veículos' }}</span
+              >
+            </div>
+            <i aria-hidden="true">↗</i></a
+          >
+        } @empty {
+          <p>Nenhuma marca encontrada.</p>
+        }
+      </div>
+    }
+    @if (kind !== 'marcas') {
+      <h2>{{ kind === 'home' ? 'Veículos em destaque' : 'Resultados' }}</h2>
+      <garage-vehicle-gallery
+        [items]="kind === 'home' ? vehicles().slice(0, 6) : vehicles()"
+        [controls]="kind !== 'home'"
+      />
+      @if (kind === 'home') {
+        <a class="brand-directory" [href]="base + '/veiculos'"
+          >Ver todos os veículos →</a
+        >
+      }
+    }
+  </div>
 </section>

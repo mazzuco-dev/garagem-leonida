@@ -3,14 +3,25 @@
 >
 <header>
   <nav aria-label="Principal">
-    <div class="identity">
-      <a class="portal" [href]="base">Refúgio Gamer</a
-      ><i aria-hidden="true">/</i
-      ><a class="site" [href]="base">Garagem de Leonida</a>
-    </div>
+    <a class="identity" [href]="base">
+      <span class="monogram" aria-hidden="true">RG</span>
+      <span
+        ><small>Refúgio Gamer</small><strong>Garagem de Leonida</strong></span
+      >
+    </a>
     <div class="site-links">
-      <a [href]="base + '/marcas'">Marcas</a>
-      <a [href]="base + '/veiculos'">Veículos</a>
+      <a
+        [routerLink]="base + '/marcas'"
+        routerLinkActive="current"
+        ariaCurrentWhenActive="location"
+        >Marcas</a
+      >
+      <a
+        [routerLink]="base + '/veiculos'"
+        routerLinkActive="current"
+        ariaCurrentWhenActive="location"
+        >Veículos</a
+      >
     </div>
     <garage-search />
   </nav>

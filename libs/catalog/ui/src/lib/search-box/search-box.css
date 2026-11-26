@@ -1,9 +1,9 @@
 .search {
   display: flex;
   align-items: center;
-  border: 1px solid #dd66fb;
-  border-radius: 9px;
-  background: #302138;
+  border: 1px solid var(--border);
+  border-radius: 3rem;
+  background: var(--surface);
 }
 .search input,
 .search button {
@@ -18,7 +18,9 @@
   min-width: 0;
 }
 .search button {
+  min-height: 44px;
   padding: 0.5rem 1rem;
+  color: var(--accent);
 }
 .magnifier {
   display: block;

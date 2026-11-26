@@ -8,6 +8,7 @@ import { VehicleGallery, SearchBox } from '@garage/catalog/ui';
 @Component({
   imports: [VehicleGallery, SearchBox],
   templateUrl: './list-page.html',
+  styleUrl: './list-page.css',
 })
 export class ListPage {
   private readonly route = inject(ActivatedRoute);
@@ -16,6 +17,7 @@ export class ListPage {
     initialValue: this.route.snapshot.queryParamMap,
   });
   readonly index = this.route.snapshot.data['catalog'] as CatalogIndex;
+  readonly coverBrand = this.index.brands.find((brand) => brand.cover);
   readonly kind = this.route.snapshot.data['kind'] as string;
   readonly q = computed(() => this.params().get('q') ?? '');
   readonly marca = computed(() => this.params().get('marca') ?? '');

@@ -1,11 +1,16 @@
 import { Component, inject } from '@angular/core';
-import { RouterOutlet, Router } from '@angular/router';
+import {
+  RouterOutlet,
+  Router,
+  RouterLink,
+  RouterLinkActive,
+} from '@angular/router';
 import { SearchBox } from '@garage/catalog/ui';
 import { base } from '@garage/catalog/domain';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, SearchBox],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, SearchBox],
   templateUrl: './app.html',
 })
 export class App {

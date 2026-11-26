@@ -60,6 +60,7 @@ export function catalogIndex(data: Catalog) {
     ...b,
     vehicleCount: data.vehicles.filter((v) => v.brandId === b.id).length,
     logo: assets.get(b.logoAssetId ?? '')?.path,
+    cover: assets.get(b.heroAssetId ?? '')?.path,
   }));
   return { brands, vehicles: vehicleIndex(data) };
 }

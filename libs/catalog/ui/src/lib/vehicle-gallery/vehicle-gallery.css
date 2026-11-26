@@ -13,14 +13,14 @@
 }
 .vehicle-card:hover,
 .vehicle-card:focus-visible {
-  border-color: #14d5df;
+  border-color: var(--primary);
 }
 .vehicle-card img {
   width: 100%;
   height: auto;
   aspect-ratio: 1.73;
   object-fit: contain;
-  background: #171321;
+  background: radial-gradient(ellipse at 50% 100%, #514258, #211f33 80%);
 }
 .vehicle-card > div {
   padding: 0.85rem 1rem 1.1rem;
@@ -28,10 +28,10 @@
   gap: 0.35rem;
 }
 .vehicle-card strong {
-  font-size: 1.35rem;
+  font: 800 1.75rem/1 var(--display);
 }
 .vehicle-card span {
-  color: #80e3ec;
+  color: var(--accent);
   font-size: 0.9rem;
 }
 .gallery-toolbar,
@@ -67,6 +67,6 @@
 }
 .vehicle-card .card-action {
   margin-top: 0.45rem;
-  color: var(--text);
+  color: var(--accent);
   font-weight: bold;
 }
