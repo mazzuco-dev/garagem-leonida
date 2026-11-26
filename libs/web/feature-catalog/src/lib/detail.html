@@ -30,85 +30,47 @@
         />
       }
       <div class="stripe">
-        <h1>{{ vehiclePage ? vehicle?.name : brand.name }}</h1>
         @if (vehiclePage && vehicle) {
           <p>
             <a [href]="brandGallery">{{ brand.name }}</a> · {{ vehicle.class }}
           </p>
+        }
+        <h1>{{ vehiclePage ? vehicle?.name : brand.name }}</h1>
+      </div>
+      <div class="hero-profile">
+        @if (vehiclePage && vehicle) {
+          @if (vehicle.lore.hasSpoiler) {
+            <details id="lore">
+              <summary>Ler história com spoilers</summary>
+              <p>{{ vehicle.lore.text }}</p>
+            </details>
+          } @else {
+            <p id="lore">{{ vehicle.lore.text }}</p>
+          }
         } @else {
-          <p>
-            {{ gallery.length }}
-            {{
-              gallery.length === 1
-                ? 'veículo no catálogo'
-                : 'veículos no catálogo'
-            }}
-          </p>
+          <p>{{ brand.summary }}</p>
+          <dl>
+            <dt>Inspiração real</dt>
+            <dd>{{ brand.inspiration }}</dd>
+          </dl>
         }
       </div>
     </div>
   </section>
   @if (vehiclePage && vehicle) {
-    <nav class="tabs" aria-label="Seções da ficha">
-      <a [href]="url + '#lore'">Lore no jogo</a>
-      @if (comparisons.length) {
-        <a [href]="url + '#comparacao'">Inspiração real</a>
-      }
-      <a [href]="url + '#fontes'">Fontes</a>
-    </nav>
-    <div class="panels" id="visao-geral">
-      <garage-panel heading="Lore no jogo" id="lore">
-        @if (vehicle.lore.hasSpoiler) {
-          <details class="story">
-            <summary>Ler história com spoilers</summary>
-            <p>{{ vehicle.lore.text }}</p>
-          </details>
-        } @else {
-          <p class="story">{{ vehicle.lore.text }}</p>
-        }
-        <div class="source-links">
-          <strong>Fontes da história</strong>
-          @for (s of loreSources; track s.id) {
-            <a [href]="s.url">{{ s.title }}</a>
-          }
-        </div>
-      </garage-panel>
-      @if (comparisons.length) {
+    @if (comparisons.length) {
+      <div class="panels">
         <garage-panel id="comparacao" heading="Inspiração no mundo real">
           @for (item of comparisons; track item.comparison.id) {
             @let c = item.comparison;
-            @let name = modelName(item.model);
-            <div class="pair">
-              <figure>
-                <garage-photo [asset]="asset(vehicle.assetIds[0])" />
-                <figcaption>
-                  {{ vehicle.name }}<small>No jogo</small>
-                </figcaption>
-              </figure>
-              <figure>
-                @if (asset(c.assetIds[0]); as photo) {
-                  <a
-                    [href]="photo.path"
-                    [attr.aria-label]="'Ampliar imagem de ' + name"
-                    ><garage-photo [asset]="photo"
-                  /></a>
-                } @else if (item.photoGallery?.url; as galleryUrl) {
-                  <a class="photo-pending" [href]="galleryUrl"
-                    >Ver fotos de {{ name }} na fonte →</a
-                  >
-                }
-                <span class="badge">{{ labels[c.confidence] }}</span>
-                <figcaption>
-                  {{ name }}
-                  @if (asset(c.assetIds[0]); as photo) {
-                    @if (photo.caption) {
-                      <small>Na foto: {{ photo.caption }}</small>
-                    }
-                    <small>{{ photo.credit }} · {{ photo.usageBasis }}</small>
-                  }
-                </figcaption>
-              </figure>
-            </div>
+            <garage-comparison-gallery
+              [vehicleName]="vehicle.name"
+              [gamePhoto]="asset(vehicle.assetIds[0])"
+              [modelName]="modelName(item.model)"
+              [realPhoto]="asset(c.assetIds[0])"
+              [confidence]="labels[c.confidence]"
+              [sourceUrl]="item.photoGallery?.url"
+            />
             <dl>
               @for (o of c.observations; track o.part) {
                 <div>
@@ -117,41 +79,26 @@
                 </div>
               }
             </dl>
-            <div class="source-links">
-              @if (item.designSources.length) {
-                <strong>Fontes da comparação</strong>
-                @for (s of item.designSources; track s.id) {
-                  <a [href]="s.url">{{ s.title }}</a>
-                }
-              } @else {
-                <small>Comparação visual da Garagem de Leonida.</small>
-              }
-            </div>
           }
         </garage-panel>
-      }
-    </div>
-    <div class="return-link">
-      <a class="action" [href]="brandGallery"
-        >← Ver veículos de {{ brand.name }}</a
-      >
-    </div>
+      </div>
+    }
   } @else {
     <nav class="tabs" aria-label="Seções da marca">
       <a [href]="url + '#veiculos'">Veículos</a>
       @if (data.appearances.length) {
         <a [href]="url + '#visao-geral'">A marca em Leonida</a>
       }
-      @if (comparisons.length) {
-        <a [href]="url + '#inspiracoes'">Inspirações</a>
-      }
     </nav>
     <section class="below" id="veiculos">
-      <h2>Veículos da marca</h2>
+      <h2>
+        Veículos da marca
+        <small class="brand-vehicle-count">({{ gallery.length }})</small>
+      </h2>
       <garage-vehicle-gallery [items]="gallery" />
     </section>
-    <div class="panels brand-context" id="visao-geral">
-      @if (data.appearances.length) {
+    @if (data.appearances.length) {
+      <div class="panels brand-context" id="visao-geral">
         <garage-panel heading="A marca em Leonida">
           @for (a of data.appearances; track a.id) {
             <garage-photo [asset]="asset(a.assetId)" />
@@ -167,27 +114,8 @@
             }
           }
         </garage-panel>
-      }
-      @if (comparisons[0]; as item) {
-        <garage-panel id="inspiracoes" heading="Do jogo à vida real">
-          <div class="teaser">
-            <garage-photo [asset]="asset(item.vehicle.assetIds[0])" />
-            <div>
-              <h3>{{ item.vehicle.name }}</h3>
-              <p>
-                {{ labels[item.comparison.confidence] }} ·
-                {{ modelName(item.model) }}
-              </p>
-              <a
-                class="action"
-                [href]="base + '/veiculos/' + item.vehicle.slug + '#comparacao'"
-                >Ver comparação →</a
-              >
-            </div>
-          </div>
-        </garage-panel>
-      }
-    </div>
+      </div>
+    }
   }
   <section class="below" id="fontes">
     <details>

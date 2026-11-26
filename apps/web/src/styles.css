@@ -179,9 +179,10 @@ header garage-search {
   inset: 0;
   background: linear-gradient(
     90deg,
-    #100d1b 15%,
-    #100d1bf8 28%,
-    transparent 56%
+    #100d1b 5%,
+    #100d1bf5 43%,
+    #100d1bb8 58%,
+    transparent 78%
   );
   z-index: -1;
 }
@@ -241,8 +242,9 @@ h2 {
 }
 .panels {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 2fr);
-  gap: 1rem;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 76rem;
+  margin-inline: auto;
   padding: 1.7rem 1.7% 0.8rem;
 }
 .panel {
@@ -281,35 +283,11 @@ garage-photo img {
 garage-photo img[hidden] {
   display: none;
 }
-.pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.6rem;
-}
-.pair figure {
-  position: relative;
-}
-.pair img {
-  aspect-ratio: 2.16;
-}
-.pair figcaption {
-  font-weight: 700;
-  padding: 0.25rem 0.4rem;
-  font-size: 1.17rem;
-}
-.badge,
 dt {
   border: 1px solid #26e5eb;
   border-radius: 7px;
   color: #89ffff;
   background: #181322;
-}
-.badge {
-  position: absolute;
-  top: 8px;
-  right: 7px;
-  padding: 2px 8px;
-  font-size: 0.86rem;
 }
 dl {
   margin: 1rem 0.4rem;
@@ -417,17 +395,11 @@ footer span {
   .divider {
     display: none;
   }
-  .panels {
-    grid-template-columns: 1fr;
-  }
   .hero h1 {
     max-width: 80%;
   }
   .panel > garage-photo img {
     max-height: 340px;
-  }
-  .hero:after {
-    background: linear-gradient(90deg, #100d1bf5, transparent);
   }
 }
 @media (max-width: 600px) {
@@ -449,20 +421,6 @@ footer span {
   .hero {
     min-height: 330px;
   }
-  .cover {
-    width: 100%;
-    height: 100%;
-    object-position: 62% center;
-  }
-  .hero:after {
-    background: linear-gradient(
-      0deg,
-      #100d1b 0%,
-      #100d1b99 48%,
-      #100d1b33 75%,
-      #100d1bdc
-    );
-  }
   .crumb {
     font-size: 0.85rem;
     padding: 1rem 4%;
@@ -478,14 +436,8 @@ footer span {
     padding: 0.8rem 0.65rem;
     font-size: 1rem;
   }
-  .pair {
-    grid-template-columns: 1fr;
-  }
   .panels {
     padding: 1rem 3%;
-  }
-  .badge {
-    font-size: 0.8rem;
   }
   dl div {
     display: block;
@@ -557,21 +509,11 @@ footer span {
     gap: 0.2rem 0.5rem;
   }
 }
-body:has(
-    #inspiracoes:target,
-    #comparacao:target,
-    #visao-geral:target .teaser,
-    #fontes:target
-  )
-  .tabs
-  a:first-child {
+body:has(#visao-geral:target) .tabs a:first-child {
   border-color: transparent;
   font-weight: 400;
 }
-body:has(#visao-geral:target .teaser) .tabs a[href$='#visao-geral'],
-body:has(#fontes:target) .tabs a[href$='#fontes'],
-body:has(#inspiracoes:target) .tabs a[href$='#inspiracoes'],
-body:has(#comparacao:target) .tabs a[href$='#comparacao'] {
+body:has(#visao-geral:target) .tabs a[href$='#visao-geral'] {
   border-color: #20e2ef;
   font-weight: 700;
 }
@@ -699,21 +641,6 @@ body:has(#comparacao:target) .tabs a[href$='#comparacao'] {
 .gallery-pages button:disabled {
   opacity: 0.45;
 }
-.pair small {
-  display: block;
-  font-weight: normal;
-  font-size: 0.8rem;
-  overflow-wrap: anywhere;
-}
-.photo-pending {
-  display: grid;
-  place-items: center;
-  min-height: 9rem;
-  padding-top: 2rem;
-  background: #171321;
-  border-radius: 0.5rem;
-  color: var(--muted);
-}
 .below summary {
   cursor: pointer;
   font-weight: bold;
@@ -728,52 +655,27 @@ body:has(#comparacao:target) .tabs a[href$='#comparacao'] {
   object-fit: contain;
   object-position: center;
 }
-.panels > :only-child {
-  grid-column: 1 / -1;
+.brand-context {
+  max-width: 54rem;
 }
-.story,
-.source-links {
+.story {
   margin: 0.8rem 0.55rem;
   max-width: 64ch;
   line-height: 1.65;
 }
-.source-links {
-  display: grid;
-  gap: 0.25rem;
-  font-size: 0.9rem;
-}
-.source-links a,
 #fontes details a {
   color: #94edf2;
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
+.hero-profile summary,
 .story summary {
   cursor: pointer;
   font-weight: bold;
 }
+.hero-profile summary + p,
 .story summary + p {
   margin-top: 0.5rem;
-}
-.return-link {
-  margin: 1rem 3% 0;
-}
-.teaser {
-  display: grid;
-  grid-template-columns: minmax(0, 18rem) 1fr;
-  align-items: center;
-  gap: 1rem;
-}
-.teaser h3 {
-  margin-inline: 0;
-}
-.teaser .action {
-  margin-block: 1rem;
-}
-.teaser garage-photo img,
-.pair figure:first-child img {
-  object-fit: contain;
-  background: #171321;
 }
 .vehicle-card .card-action {
   margin-top: 0.45rem;
@@ -784,17 +686,68 @@ body:has(#comparacao:target) .tabs a[href$='#comparacao'] {
   overflow-wrap: anywhere;
 }
 @media (max-width: 600px) {
-  .teaser {
-    grid-template-columns: 1fr;
-  }
-  .cover.cutout {
-    height: 68%;
-    bottom: 15%;
-  }
   .crumb {
     gap: 0.35rem;
   }
   .hero h1 {
     overflow-wrap: anywhere;
+  }
+}
+
+.hero-profile {
+  line-height: 1.45;
+  display: grid;
+  gap: 0.8rem;
+  width: min(52%, 58ch);
+  margin: 1rem 0 0.4rem;
+  padding-inline-start: calc(1.4rem + 8px);
+}
+.hero-profile dl {
+  margin: 0;
+}
+.hero-profile dt {
+  display: block;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #8eeef4;
+  text-align: start;
+  font-size: 0.85rem;
+}
+.hero-profile dd {
+  margin: 0.2rem 0 0;
+  color: var(--text);
+  line-height: 1.45;
+}
+.brand-vehicle-count {
+  font:
+    400 1.1rem 'DM Sans',
+    sans-serif;
+  vertical-align: middle;
+}
+@media (max-width: 700px) {
+  .hero .cover {
+    width: 100%;
+    height: 13rem;
+    top: 0;
+    bottom: auto;
+  }
+  .hero::after {
+    background: linear-gradient(
+      to bottom,
+      #100d1bcf,
+      #100d1b38 4rem,
+      #100d1b 13rem
+    );
+  }
+  .hero .hero-copy {
+    margin: 4.5rem 4% 0;
+  }
+  .hero h1 {
+    max-width: 100%;
+  }
+  .hero-profile {
+    width: 100%;
+    padding-inline: 0.55rem;
   }
 }

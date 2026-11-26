@@ -7,11 +7,14 @@
       "name": "Airgator Airboats",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Airboat 09",
+      "summary": "A Airgator equipa quem cruza os alagados de Leonida. Seu Airboat 09 passa por águas rasas com uma grande hélice na popa.",
       "sourceIds": [
-        "ficha-airgator"
+        "ficha-airgator",
+        "contexto-airgator",
+        "referencia-airgator-airboats-airboat-09"
       ],
-      "logoAssetId": "logo-airgator-airboats"
+      "logoAssetId": "logo-airgator-airboats",
+      "inspiration": "Os aerobarcos da Diamondback são a referência visual para o casco de fundo chato e a hélice protegida por uma grade."
     },
     {
       "id": "b-albany",
@@ -19,11 +22,20 @@
       "name": "Albany",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '65 Buccaneer",
+      "summary": "Os carros da Albany contam várias décadas do luxo americano em Leonida, do cupê Devanity de 1959 ao sedã Emperor dos anos 1980.",
       "sourceIds": [
-        "ficha-buccaneer"
+        "ficha-buccaneer",
+        "contexto-devanity",
+        "ficha-devanity",
+        "referencia-albany-59-devanity",
+        "contexto-buccaneer",
+        "referencia-albany-65-buccaneer",
+        "contexto-emperor",
+        "ficha-emperor",
+        "referencia-albany-85-emperor"
       ],
-      "logoAssetId": "logo-albany"
+      "logoAssetId": "logo-albany",
+      "inspiration": "A Cadillac é uma referência recorrente, visível no Devanity e no Emperor. O Buccaneer também lembra o Buick Riviera."
     },
     {
       "id": "b-annis",
@@ -31,11 +43,17 @@
       "name": "Annis",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '90 Elegy",
+      "summary": "A Annis tem raízes na cultura de preparação de rua de Leonida. O Elegy dos anos 1990 é um de seus cupês de drift, enquanto o Hellion leva a marca para fora do asfalto.",
       "sourceIds": [
-        "ficha-elegy"
+        "ficha-elegy",
+        "contexto-elegy",
+        "referencia-annis-90-elegy",
+        "contexto-hellion",
+        "ficha-hellion",
+        "referencia-annis-95-hellion"
       ],
-      "logoAssetId": "logo-annis"
+      "logoAssetId": "logo-annis",
+      "inspiration": "A Nissan aparece nas duas vertentes da marca, com o Skyline GT-R R32 no Elegy e o Patrol no Hellion."
     },
     {
       "id": "b-ascot",
@@ -43,11 +61,14 @@
       "name": "Ascot",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Paragon",
+      "summary": "A Ascot faz cupês de luxo. Em Waning Sands, a pintura em ouro rosé distingue o Queen Bee dos outros exemplares do Paragon.",
       "sourceIds": [
-        "ficha-paragon"
+        "ficha-paragon",
+        "contexto-paragon",
+        "referencia-ascot-paragon"
       ],
-      "logoAssetId": "logo-ascot"
+      "logoAssetId": "logo-ascot",
+      "inspiration": "O Bentley Continental GT é a referência para as proporções do Paragon, um cupê grande de duas portas."
     },
     {
       "id": "b-benefactor",
@@ -55,11 +76,21 @@
       "name": "Benefactor",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Dubsta",
+      "summary": "A estrela da linha Benefactor em Leonida é o robusto Dubsta. A marca também assina os sedãs Schafter e os furgões Spritz.",
       "sourceIds": [
-        "ficha-dubsta"
+        "ficha-dubsta",
+        "gtabase-marcas-hd",
+        "contexto-dubsta",
+        "referencia-benefactor-dubsta",
+        "contexto-schafters",
+        "ficha-schafters",
+        "referencia-benefactor-schafter-s",
+        "contexto-spritz",
+        "ficha-spritz",
+        "referencia-benefactor-spritz"
       ],
-      "logoAssetId": "logo-benefactor"
+      "logoAssetId": "logo-benefactor",
+      "inspiration": "A linha remete à Mercedes-Benz, do Classe G no Dubsta à Sprinter no furgão Spritz."
     },
     {
       "id": "b-bf",
@@ -67,11 +98,18 @@
       "name": "BF",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '77 Bandito",
+      "summary": "A BF aparece tanto nas ruas, com o sedã Greta, quanto na terra, com os compactos de suspensão alta Injection e Bandito.",
       "sourceIds": [
-        "ficha-bandito"
+        "ficha-bandito",
+        "contexto-bfinjection4",
+        "ficha-bfinjection4",
+        "contexto-bandito",
+        "contexto-greta",
+        "ficha-greta",
+        "referencia-bf-greta"
       ],
-      "logoAssetId": "logo-bf"
+      "logoAssetId": "logo-bf",
+      "inspiration": "O Bandito lembra os Volkswagen preparados no estilo Baja Bug. O Injection se aproxima do buggy Meyers Manx."
     },
     {
       "id": "b-blade",
@@ -79,11 +117,15 @@
       "name": "Blade",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: 500",
+      "summary": "A Blade fabrica o 500, catamarã que usa dois motores para ganhar velocidade nas águas abertas de Leonida.",
       "sourceIds": [
-        "ficha-blade500"
+        "ficha-blade500",
+        "contexto-blade500",
+        "referencia-blade-500",
+        "gtabase-blade-500"
       ],
-      "logoAssetId": "logo-blade"
+      "logoAssetId": "logo-blade",
+      "inspiration": "O Skater 388 inspira a comparação pelo casco duplo comprido e pelo perfil baixo de lancha de corrida."
     },
     {
       "id": "b-bombora",
@@ -91,11 +133,14 @@
       "name": "Bombora",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: S23 CCS",
+      "summary": "A Bombora aparece nas pescarias de águas rasas com o S23 CCS, um barco compacto de convés aberto.",
       "sourceIds": [
-        "ficha-bombora"
+        "ficha-bombora",
+        "contexto-bombora",
+        "referencia-bombora-s23-ccs"
       ],
-      "logoAssetId": "logo-bombora"
+      "logoAssetId": "logo-bombora",
+      "inspiration": "O Contender 25 Bay é o paralelo real para a embarcação de pesca com comando central."
     },
     {
       "id": "b-bottcher",
@@ -103,11 +148,22 @@
       "name": "Bottcher",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Buzzard",
+      "summary": "A Bottcher vai das pistas do aeroporto internacional de Vice City aos voos de baixa altitude, com jatos de passageiros, helicópteros e aviões agrícolas.",
       "sourceIds": [
-        "ficha-buzzard"
+        "ficha-buzzard",
+        "origem-bottcher-aviacao",
+        "ficha-jet2",
+        "referencia-bottcher-015a",
+        "ficha-jet",
+        "referencia-bottcher-020",
+        "contexto-buzzard",
+        "referencia-bottcher-buzzard",
+        "contexto-duster",
+        "ficha-duster",
+        "referencia-bottcher-duster"
       ],
-      "logoAssetId": "logo-bottcher"
+      "logoAssetId": "logo-bottcher",
+      "inspiration": "Os jatos 015A e 020 lembram os Boeing 767 e 747. Para o helicóptero Buzzard, a referência é o MD 500 Defender."
     },
     {
       "id": "b-bravado",
@@ -115,11 +171,21 @@
       "name": "Bravado",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Aphid",
+      "summary": "A Bravado leva a tradição dos muscle cars às ruas com o Gauntlet e o Buffalo. A mesma marca equipa as vans Youga.",
       "sourceIds": [
-        "ficha-aphid"
+        "ficha-aphid",
+        "contexto-buffalo",
+        "ficha-buffalo",
+        "referencia-bravado-07-buffalo",
+        "contexto-gauntlet5",
+        "ficha-gauntlet5",
+        "referencia-bravado-69-gauntlet-custom",
+        "contexto-youga2",
+        "ficha-youga2",
+        "referencia-bravado-74-youga"
       ],
-      "logoAssetId": "logo-bravado"
+      "logoAssetId": "logo-bravado",
+      "inspiration": "A Dodge atravessa a linha, do Challenger no Gauntlet e do Charger no Buffalo à van Tradesman na Youga."
     },
     {
       "id": "b-brute",
@@ -127,11 +193,18 @@
       "name": "Brute",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Boxville",
+      "summary": "A Brute está no trabalho cotidiano de Leonida. O Boxville faz entregas, o Taco Van serve comida na rua e o Ripley atende ao aeroporto.",
       "sourceIds": [
-        "ficha-boxville"
+        "ficha-boxville",
+        "contexto-boxville",
+        "referencia-brute-boxville",
+        "contexto-ripley",
+        "ficha-ripley",
+        "referencia-brute-ripley",
+        "ficha-taco"
       ],
-      "logoAssetId": "logo-brute"
+      "logoAssetId": "logo-brute",
+      "inspiration": "O Boxville lembra os furgões de entrega da GMC. O trator de aeroporto Ripley se aproxima do Schopf F300."
     },
     {
       "id": "b-buckingham",
@@ -139,11 +212,20 @@
       "name": "Buckingham",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Jubilee",
+      "summary": "A Buckingham assina tanto os helicópteros Maverick e os jatos Shamal quanto o Jubilee, SUV de luxo visto em Leaf Links.",
       "sourceIds": [
-        "ficha-jubilee"
+        "ficha-jubilee",
+        "contexto-jubilee",
+        "referencia-buckingham-jubilee",
+        "contexto-maverick",
+        "ficha-maverick",
+        "referencia-buckingham-maverick",
+        "contexto-shamal",
+        "ficha-shamal",
+        "referencia-buckingham-shamal"
       ],
-      "logoAssetId": "logo-buckingham"
+      "logoAssetId": "logo-buckingham",
+      "inspiration": "O Maverick remete ao Bell 206, o Shamal ao Learjet 45 e o Jubilee ao Rolls-Royce Cullinan."
     },
     {
       "id": "b-calder",
@@ -151,11 +233,19 @@
       "name": "Calder",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: CB69",
+      "summary": "A Calder reúne embarcações de lazer nas marinas de Leonida. Sua linha inclui o catamarã CB69, a lancha Torlan e o veleiro Marquis.",
       "sourceIds": [
-        "ficha-calder"
+        "ficha-calder",
+        "contexto-calder",
+        "referencia-calder-cb69",
+        "contexto-marquis",
+        "ficha-marquis",
+        "referencia-calder-marquis",
+        "ficha-torlan",
+        "referencia-calder-torlan"
       ],
-      "logoAssetId": "logo-calder"
+      "logoAssetId": "logo-calder",
+      "inspiration": "Os barcos vêm de tradições diferentes de construção naval. O CB69 lembra o Horizon PC60, o Torlan se aproxima do Azimut Atlantis 45 e o Marquis remete ao veleiro Adjutor."
     },
     {
       "id": "b-canis",
@@ -163,11 +253,20 @@
       "name": "Canis",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '82 Crawler",
+      "summary": "Os utilitários da Canis foram feitos para a terra. O pequeno Crawler de dois lugares divide a linha com o Kamacho e o Mesa.",
       "sourceIds": [
-        "ficha-crawler"
+        "ficha-crawler",
+        "contexto-crawler",
+        "referencia-canis-82-crawler",
+        "contexto-kamacho",
+        "ficha-kamacho",
+        "referencia-canis-kamacho",
+        "contexto-mesa",
+        "ficha-mesa",
+        "referencia-canis-mesa"
       ],
-      "logoAssetId": "logo-canis"
+      "logoAssetId": "logo-canis",
+      "inspiration": "A Jeep é a principal referência visual, do CJ-8 Scrambler no Crawler ao Wrangler no Mesa."
     },
     {
       "id": "b-cartright",
@@ -175,11 +274,17 @@
       "name": "Cartright",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Biff",
+      "summary": "A Cartright leva cargas pesadas pelas estradas de Leonida com caminhões como o Biff e o cavalo mecânico Hauler.",
       "sourceIds": [
-        "ficha-biff"
+        "ficha-biff",
+        "contexto-biff",
+        "referencia-cartright-biff",
+        "contexto-hauler",
+        "ficha-hauler",
+        "referencia-cartright-hauler"
       ],
-      "logoAssetId": "logo-cartright"
+      "logoAssetId": "logo-cartright",
+      "inspiration": "A linha reúne dois perfis de caminhão americano, o Kenworth T800 de capô comprido e o Freightliner FLA de cabine avançada."
     },
     {
       "id": "b-clarion",
@@ -187,11 +292,14 @@
       "name": "Clarion",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Clarion",
+      "summary": "A Clarion dá seu próprio nome a uma lancha de corrida. O casco estreito acomoda dois motores para as provas na água.",
       "sourceIds": [
-        "ficha-clarion"
+        "ficha-clarion",
+        "contexto-clarion",
+        "referencia-clarion-clarion"
       ],
-      "logoAssetId": "logo-clarion"
+      "logoAssetId": "logo-clarion",
+      "inspiration": "A Cigarette 38 Top Gun é o paralelo real para essa lancha de alta velocidade."
     },
     {
       "id": "b-classique",
@@ -199,11 +307,14 @@
       "name": "Classique",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '68 Stallion",
+      "summary": "A Classique aparece em Leonida com o Stallion de 1968. Perto de Mount Kalaga, um exemplar foi reforçado para provas de demolição.",
       "sourceIds": [
-        "ficha-stallion"
+        "ficha-stallion",
+        "contexto-stallion",
+        "referencia-classique-68-stallion"
       ],
-      "logoAssetId": "logo-classique"
+      "logoAssetId": "logo-classique",
+      "inspiration": "O Oldsmobile Cutlass é a referência para a silhueta desse muscle car dos anos 1960."
     },
     {
       "id": "b-coil",
@@ -211,11 +322,14 @@
       "name": "Coil",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Raiden",
+      "summary": "A Coil representa os elétricos de alto desempenho. Seu sedã Raiden ganhou espaço em Leonida pela aceleração ágil e pela condução silenciosa.",
       "sourceIds": [
-        "ficha-raiden"
+        "ficha-raiden",
+        "contexto-raiden",
+        "referencia-coil-raiden"
       ],
-      "logoAssetId": "logo-coil"
+      "logoAssetId": "logo-coil",
+      "inspiration": "O Tesla Model S é a referência para o Raiden, que também reúne quatro portas e propulsão elétrica."
     },
     {
       "id": "b-crest-kayaks",
@@ -223,11 +337,13 @@
       "name": "Crest Kayaks",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Kayak",
+      "summary": "A Crest Kayaks leva os moradores de Leonida para a água a remo. Seu caiaque aberto acomoda uma pessoa sentada sobre o casco.",
       "sourceIds": [
-        "ficha-kayak"
+        "ficha-kayak",
+        "contexto-kayak"
       ],
-      "logoAssetId": "logo-crest-kayaks"
+      "logoAssetId": "logo-crest-kayaks",
+      "inspiration": "O Crescent UltraLite é o modelo real associado ao caiaque individual da marca."
     },
     {
       "id": "b-decker",
@@ -235,11 +351,14 @@
       "name": "Decker",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Crake",
+      "summary": "A Decker aparece nos céus de Leonida com o Crake, helicóptero leve usado em voos comerciais e particulares.",
       "sourceIds": [
-        "ficha-crake"
+        "ficha-crake",
+        "contexto-crake",
+        "referencia-decker-crake"
       ],
-      "logoAssetId": "logo-decker"
+      "logoAssetId": "logo-decker",
+      "inspiration": "O Eurocopter EC135 é a referência para o formato da cabine e da cauda do Crake."
     },
     {
       "id": "b-declasse",
@@ -247,11 +366,21 @@
       "name": "Declasse",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Akane",
+      "summary": "A Declasse reúne gerações de carros de uso diário, do Bobcat 500 dos anos 1950 ao sedã Impaler de 2020. A picape Yosemite também leva seu emblema.",
       "sourceIds": [
-        "ficha-akane"
+        "ficha-akane",
+        "contexto-meritlx",
+        "ficha-meritlx",
+        "referencia-declasse-20-impaler",
+        "contexto-declasse500",
+        "ficha-declasse500",
+        "referencia-declasse-55-bobcat-500",
+        "contexto-yosemite",
+        "ficha-yosemite",
+        "referencia-declasse-67-yosemite"
       ],
-      "logoAssetId": "logo-declasse"
+      "logoAssetId": "logo-declasse",
+      "inspiration": "A Chevrolet é uma presença recorrente, com a picape 3100 no Bobcat, a C10 no Yosemite e o Impala no Impaler."
     },
     {
       "id": "b-del-perro",
@@ -259,11 +388,17 @@
       "name": "Del Perro",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Erode",
+      "summary": "A Del Perro equipa as trilhas de Leonida com bicicletas de montanha. Em Port Gellhorn aparece uma versão azul da elétrica Erode.",
       "sourceIds": [
-        "ficha-erode"
+        "ficha-erode",
+        "contexto-erode",
+        "referencia-del-perro-erode",
+        "contexto-scorcher",
+        "ficha-scorcher",
+        "referencia-del-perro-scorcher"
       ],
-      "logoAssetId": "logo-del-perro"
+      "logoAssetId": "logo-del-perro",
+      "inspiration": "A Erode lembra as elétricas da linha Crestline RS, enquanto a Scorcher remete à Saracen Zen."
     },
     {
       "id": "b-dingus",
@@ -271,11 +406,19 @@
       "name": "Dingus",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Garda",
+      "summary": "A Dingus ocupa as águas de Leonida com o semirrígido Como e embarcações de serviço como a Garda.",
       "sourceIds": [
-        "ficha-coastguard"
+        "ficha-coastguard",
+        "contexto-dinghy",
+        "ficha-dinghy",
+        "contexto-coastguard",
+        "referencia-dingus-garda",
+        "contexto-nepa",
+        "ficha-nepa",
+        "referencia-dingus-nepa"
       ],
-      "logoAssetId": "logo-dingus"
+      "logoAssetId": "logo-dingus",
+      "inspiration": "O Como lembra os semirrígidos Zodiac Hurricane. A Garda se aproxima das lanchas de resposta rápida da Guarda Costeira americana."
     },
     {
       "id": "b-dinka",
@@ -283,11 +426,20 @@
       "name": "Dinka",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '85 Blista",
+      "summary": "A Dinka divide sua linha entre duas e quatro rodas. A Enduro passa do asfalto para a terra, enquanto o compacto Blista pertence à geração dos anos 1980.",
       "sourceIds": [
-        "ficha-blista2"
+        "ficha-blista2",
+        "contexto-enduro",
+        "ficha-enduro",
+        "referencia-dinka-72-enduro",
+        "contexto-blista2",
+        "referencia-dinka-85-blista",
+        "contexto-sugoi",
+        "ficha-sugoi",
+        "referencia-dinka-sugoi"
       ],
-      "logoAssetId": "logo-dinka"
+      "logoAssetId": "logo-dinka",
+      "inspiration": "A Honda une essas referências, com a família XR nas motos, o CR-X no Blista e o Civic Type R no Sugoi."
     },
     {
       "id": "b-dundreary",
@@ -295,11 +447,20 @@
       "name": "Dundreary",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '93 Arcturus",
+      "summary": "A Dundreary acompanha décadas do luxo sobre rodas em Leonida, do comprido Chino de 1965 ao SUV Landstalker XL.",
       "sourceIds": [
-        "ficha-arcturus"
+        "ficha-arcturus",
+        "contexto-chino",
+        "ficha-chino",
+        "referencia-dundreary-65-chino",
+        "contexto-arcturus",
+        "referencia-dundreary-93-arcturus",
+        "contexto-landstalker2",
+        "ficha-landstalker2",
+        "referencia-dundreary-landstalker-xl"
       ],
-      "logoAssetId": "logo-dundreary"
+      "logoAssetId": "logo-dundreary",
+      "inspiration": "A Lincoln aparece em gerações diferentes da marca. O Chino lembra o Continental, o Arcturus remete ao Mark VIII e o Landstalker XL ao Navigator."
     },
     {
       "id": "b-emperor",
@@ -307,11 +468,17 @@
       "name": "Emperor",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Sultan",
+      "summary": "A Emperor faz esportivos com propostas distintas. O Sultan combina desempenho e espaço para passageiros, enquanto o Vectre adota uma carroceria de cupê.",
       "sourceIds": [
-        "ficha-sultan"
+        "ficha-sultan",
+        "contexto-sultan",
+        "referencia-emperor-sultan",
+        "contexto-vectre",
+        "ficha-vectre",
+        "referencia-emperor-vectre"
       ],
-      "logoAssetId": "logo-emperor"
+      "logoAssetId": "logo-emperor",
+      "inspiration": "O Vectre se aproxima do Lexus RC F. Já o Sultan encontra seu paralelo no Subaru Impreza."
     },
     {
       "id": "b-endurex",
@@ -319,11 +486,14 @@
       "name": "Endurex",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Aerobike",
+      "summary": "A Endurex aparece nas provas de triatlo com a Aerobike, bicicleta de quadro desenhado para cortar o vento.",
       "sourceIds": [
-        "ficha-tribike"
+        "ficha-tribike",
+        "contexto-tribike",
+        "referencia-endurex-aerobike"
       ],
-      "logoAssetId": "logo-endurex"
+      "logoAssetId": "logo-endurex",
+      "inspiration": "A família Pinarello Dogma é a referência visual para o desenho da bicicleta."
     },
     {
       "id": "b-fathom",
@@ -331,11 +501,14 @@
       "name": "Fathom",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: FR36",
+      "summary": "A Fathom leva o luxo aos cupês esportivos de Leonida. As superfícies curvas da carroceria distinguem seu FR36.",
       "sourceIds": [
-        "ficha-fr36"
+        "ficha-fr36",
+        "contexto-fr36",
+        "referencia-fathom-fr36"
       ],
-      "logoAssetId": "logo-fathom"
+      "logoAssetId": "logo-fathom",
+      "inspiration": "O Infiniti G35 Coupé é o paralelo real para as proporções do FR36."
     },
     {
       "id": "b-gallivanter",
@@ -343,11 +516,17 @@
       "name": "Gallivanter",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Baller",
+      "summary": "A Gallivanter faz SUVs de luxo que circulam tanto pela cidade quanto pelo interior de Leonida. O Baller e o Baller ST-D levam seu emblema.",
       "sourceIds": [
-        "ficha-baller2"
+        "ficha-baller2",
+        "contexto-baller2",
+        "referencia-gallivanter-baller",
+        "contexto-baller8",
+        "ficha-baller8",
+        "referencia-gallivanter-baller-st-d"
       ],
-      "logoAssetId": "logo-gallivanter"
+      "logoAssetId": "logo-gallivanter",
+      "inspiration": "A família Range Rover da Land Rover inspira a linha, com o Range Rover Sport como referência para o Baller."
     },
     {
       "id": "b-granforma",
@@ -355,11 +534,14 @@
       "name": "GranForma",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Zorrusso",
+      "summary": "A GranForma aparece entre os fabricantes de supercarros italianos. Seu Zorrusso é reconhecível pelas grandes aberturas no capô.",
       "sourceIds": [
-        "ficha-zorrusso"
+        "ficha-zorrusso",
+        "contexto-zorrusso",
+        "referencia-granforma-zorrusso"
       ],
-      "logoAssetId": "logo-granforma"
+      "logoAssetId": "logo-granforma",
+      "inspiration": "O Italdesign Zerouno é a referência visual para o Zorrusso."
     },
     {
       "id": "b-grotti",
@@ -367,11 +549,21 @@
       "name": "Grotti",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Carbonizzare",
+      "summary": "A Grotti atravessa diferentes gerações de supercarros, das linhas retas do Cheetah dos anos 1990 às curvas do Itali RSX.",
       "sourceIds": [
-        "ficha-carbonizzare"
+        "ficha-carbonizzare",
+        "gtabase-marcas-hd",
+        "contexto-cheetah2",
+        "ficha-cheetah2",
+        "referencia-grotti-95-cheetah",
+        "contexto-carbonizzare",
+        "referencia-grotti-carbonizzare",
+        "contexto-italirsx",
+        "ficha-italirsx",
+        "referencia-grotti-itali-rsx"
       ],
-      "logoAssetId": "logo-grotti"
+      "logoAssetId": "logo-grotti",
+      "inspiration": "A Ferrari é a principal inspiração. O Cheetah lembra a Testarossa, enquanto o Itali RSX se aproxima da SF90 Stradale."
     },
     {
       "id": "b-hauners-industries",
@@ -379,11 +571,18 @@
       "name": "Hauners Industries",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: APC",
+      "summary": "A Hauners Industries equipa forças militares em terra e no ar. O blindado APC e o helicóptero de transporte Cargobob fazem parte da sua linha.",
       "sourceIds": [
-        "ficha-apc"
+        "ficha-apc",
+        "contexto-cargobob",
+        "ficha-cargobob",
+        "referencia-hauners-industries-cargobob",
+        "contexto-rhino",
+        "ficha-rhino",
+        "referencia-hauners-industries-rhino-tank"
       ],
-      "logoAssetId": "logo-hauners-industries"
+      "logoAssetId": "logo-hauners-industries",
+      "inspiration": "As referências variam com a função do veículo. O APC lembra o Stryker e o Cargobob remete ao Sikorsky CH-53K."
     },
     {
       "id": "b-hulls",
@@ -391,11 +590,19 @@
       "name": "Hulls",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Flatdeck",
+      "summary": "A Hulls trabalha nos portos e canais de Leonida. O Flatdeck transporta cargas e veículos, enquanto o Seacab leva passageiros por água.",
       "sourceIds": [
-        "ficha-flatdeck"
+        "ficha-flatdeck",
+        "contexto-flatdeck",
+        "referencia-hulls-flatdeck",
+        "contexto-seaenchantress",
+        "ficha-seaenchantress",
+        "gtabase-hulls-sea-enchantress",
+        "contexto-seacab",
+        "ficha-seacab"
       ],
-      "logoAssetId": "logo-hulls"
+      "logoAssetId": "logo-hulls",
+      "inspiration": "O navio de carga Brion, do estaleiro De Hoop, inspira a comparação do Flatdeck. O Seacab lembra os táxis aquáticos de Miami."
     },
     {
       "id": "b-hvy",
@@ -403,11 +610,20 @@
       "name": "HVY",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Airtug",
+      "summary": "A HVY equipa os bastidores de Leonida. O Airtug reboca bagagens no aeroporto e a empilhadeira Lifta movimenta cargas.",
       "sourceIds": [
-        "ficha-airtug"
+        "ficha-airtug",
+        "contexto-airtug",
+        "referencia-hvy-airtug",
+        "contexto-bulldozer",
+        "ficha-bulldozer",
+        "referencia-hvy-bulldozer",
+        "contexto-forklift",
+        "ficha-forklift",
+        "referencia-hvy-lifta"
       ],
-      "logoAssetId": "logo-hvy"
+      "logoAssetId": "logo-hvy",
+      "inspiration": "O Airtug se aproxima do trator de bagagem Clark CT30. A empilhadeira tem como referência a Yale GLP060VX."
     },
     {
       "id": "b-imponte",
@@ -415,11 +631,17 @@
       "name": "Imponte",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '77 Phoenix",
+      "summary": "A Imponte conserva duas gerações de muscle cars nas ruas de Leonida, com o Phoenix de 1977 e o Ruiner de 1982.",
       "sourceIds": [
-        "ficha-phoenix"
+        "ficha-phoenix",
+        "contexto-phoenix",
+        "referencia-imponte-77-phoenix",
+        "contexto-ruiner",
+        "ficha-ruiner",
+        "referencia-imponte-82-ruiner"
       ],
-      "logoAssetId": "logo-imponte"
+      "logoAssetId": "logo-imponte",
+      "inspiration": "A família Pontiac Firebird liga os dois desenhos, com o Trans Am como referência para o Phoenix."
     },
     {
       "id": "b-interstate",
@@ -427,11 +649,21 @@
       "name": "Interstate",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Ambulance",
+      "summary": "Os caminhões da Interstate atendem a oficinas, depósitos e serviços de transporte. O Yankee dos anos 1980 aparece em operações de reboque.",
       "sourceIds": [
-        "ficha-ambulance2"
+        "ficha-ambulance2",
+        "contexto-towtruck",
+        "ficha-towtruck",
+        "referencia-interstate-80-yankee",
+        "contexto-benson",
+        "ficha-benson",
+        "referencia-interstate-97-benson",
+        "contexto-stockade",
+        "ficha-stockade",
+        "referencia-interstate-99-stockade"
       ],
-      "logoAssetId": "logo-interstate"
+      "logoAssetId": "logo-interstate",
+      "inspiration": "A International é uma referência recorrente. O Yankee lembra a série S, enquanto o Benson se aproxima do International 4700."
     },
     {
       "id": "b-invetero",
@@ -439,11 +671,20 @@
       "name": "Invetero",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Coquette",
+      "summary": "O Coquette atravessa gerações da Invetero. O clássico de 1964 divide as ruas de Leonida com o Coquette moderno e o D10.",
       "sourceIds": [
-        "ficha-coquette"
+        "ficha-coquette",
+        "contexto-coquette2",
+        "ficha-coquette2",
+        "referencia-invetero-64-coquette",
+        "contexto-coquette",
+        "referencia-invetero-coquette",
+        "contexto-coquette4",
+        "ficha-coquette4",
+        "referencia-invetero-coquette-d10"
       ],
-      "logoAssetId": "logo-invetero"
+      "logoAssetId": "logo-invetero",
+      "inspiration": "A sequência acompanha o Chevrolet Corvette, do C2 dos anos 1960 ao C8 de motor central."
     },
     {
       "id": "b-jack-sheepe",
@@ -451,11 +692,17 @@
       "name": "Jack Sheepe",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: B3000 Excavator",
+      "summary": "A Jack Sheepe fornece máquinas para o campo e para a construção. O trator Fieldmaster tem cabine fechada, e a B3000 trabalha sobre esteiras.",
       "sourceIds": [
-        "ficha-digger"
+        "ficha-digger",
+        "contexto-tractor2",
+        "ficha-tractor2",
+        "referencia-jack-sheepe-99-fieldmaster",
+        "contexto-digger",
+        "referencia-jack-sheepe-b3000-excavator"
       ],
-      "logoAssetId": "logo-jack-sheepe"
+      "logoAssetId": "logo-jack-sheepe",
+      "inspiration": "O Fieldmaster lembra o John Deere 7810. A escavadeira B3000 se aproxima da Liebherr R 954."
     },
     {
       "id": "b-jobuilt",
@@ -463,11 +710,18 @@
       "name": "JoBuilt",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: MB2-10",
+      "summary": "A JoBuilt equipa o transporte rodoviário pesado. O Phantom Custom tem capô longo e cabine-leito para viagens de carga pelo país.",
       "sourceIds": [
-        "ficha-mb210"
+        "ficha-mb210",
+        "contexto-phantom3",
+        "ficha-phantom3",
+        "referencia-jobuilt-81-phantom-custom",
+        "contexto-rubble",
+        "ficha-rubble",
+        "referencia-jobuilt-rubble"
       ],
-      "logoAssetId": "logo-jobuilt"
+      "logoAssetId": "logo-jobuilt",
+      "inspiration": "Os caminhões Peterbilt são uma referência recorrente, com o 379 no Phantom Custom e o 359 no Rubble."
     },
     {
       "id": "b-karin",
@@ -475,11 +729,20 @@
       "name": "Karin",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Allander",
+      "summary": "A Karin vai das picapes compactas de trabalho aos cupês de rua. A Rebel de 1984 e o Futo de 1985 representam essas duas faces da marca.",
       "sourceIds": [
-        "ficha-allander"
+        "ficha-allander",
+        "contexto-rebel",
+        "ficha-rebel",
+        "referencia-karin-84-rebel",
+        "contexto-futo",
+        "ficha-futo",
+        "referencia-karin-85-futo",
+        "contexto-allander",
+        "referencia-karin-allander"
       ],
-      "logoAssetId": "logo-karin"
+      "logoAssetId": "logo-karin",
+      "inspiration": "A Toyota aparece na Hilux que lembra a Rebel e no Corolla Levin AE86 que dá ao Futo suas proporções."
     },
     {
       "id": "b-lapwing",
@@ -487,11 +750,18 @@
       "name": "Lapwing",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: 300-H",
+      "summary": "A Lapwing reúne aviões leves para o campo, para os aeroclubes e para acrobacias. Um 300-H com pintura militar aparece em Bobcat Key.",
       "sourceIds": [
-        "ficha-duster2"
+        "ficha-duster2",
+        "contexto-mallard",
+        "ficha-mallard",
+        "referencia-lapwing-mallard",
+        "contexto-mammatus",
+        "ficha-mammatus",
+        "referencia-lapwing-mammatus"
       ],
-      "logoAssetId": "logo-lapwing"
+      "logoAssetId": "logo-lapwing",
+      "inspiration": "O agrícola 300-H lembra o Air Tractor AT-502. O Mallard se aproxima do acrobático Extra EA-300 e o Mammatus, do Cessna 172."
     },
     {
       "id": "b-liberty-city-cycles",
@@ -499,11 +769,14 @@
       "name": "Liberty City Cycles",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Avarus",
+      "summary": "A Liberty City Cycles mantém viva a cultura das choppers. Sua Avarus combina assento baixo, garfo comprido e pneu traseiro largo.",
       "sourceIds": [
-        "ficha-avarus"
+        "ficha-avarus",
+        "contexto-avarus",
+        "referencia-liberty-city-cycles-avarus"
       ],
-      "logoAssetId": "logo-liberty-city-cycles"
+      "logoAssetId": "logo-liberty-city-cycles",
+      "inspiration": "A T-Rex Rigid da oficina Orange County Choppers é o paralelo real para a construção da Avarus."
     },
     {
       "id": "b-lure-predator",
@@ -511,11 +784,17 @@
       "name": "Lure Predator",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: L35P",
+      "summary": "A Lure Predator faz barcos de pesca para as águas de Leonida. Seu L20S alcança áreas rasas em pescarias curtas.",
       "sourceIds": [
-        "ficha-lurepredator"
+        "ficha-lurepredator",
+        "contexto-skivvy",
+        "ficha-skivvy",
+        "contexto-lurepredator",
+        "referencia-lure-predator-l35p",
+        "gtabase-lure-predator-l35p"
       ],
-      "logoAssetId": "logo-lure-predator"
+      "logoAssetId": "logo-lure-predator",
+      "inspiration": "O L20S lembra o Boston Whaler Montauk. Para a embarcação maior, a L35P, a referência é o Contender 25T."
     },
     {
       "id": "b-maibatsu-corporation",
@@ -523,11 +802,19 @@
       "name": "Maibatsu Corporation",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Caddy",
+      "summary": "A Maibatsu ocupa tanto os campos de golfe de Leonida, com os carrinhos Caddy, quanto as ruas, com o cupê Penumbra FF.",
       "sourceIds": [
-        "ficha-caddy"
+        "ficha-caddy",
+        "contexto-caddy2",
+        "ficha-caddy2",
+        "contexto-penumbraff",
+        "ficha-penumbraff",
+        "referencia-maibatsu-corporation-97-penumbra-ff",
+        "contexto-caddy",
+        "referencia-maibatsu-corporation-caddy"
       ],
-      "logoAssetId": "logo-maibatsu-corporation"
+      "logoAssetId": "logo-maibatsu-corporation",
+      "inspiration": "O Penumbra FF lembra o Mitsubishi Eclipse. Os Caddy têm paralelos nos carrinhos de golfe da Club Car."
     },
     {
       "id": "b-mammoth",
@@ -535,11 +822,17 @@
       "name": "Mammoth",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Dodo",
+      "summary": "A Mammoth assina o Patriot, utilitário de origem militar que transporta pessoal por terrenos difíceis, e o avião leve Dodo.",
       "sourceIds": [
-        "ficha-dodo"
+        "ficha-dodo",
+        "contexto-patriot3",
+        "ficha-patriot3",
+        "referencia-mammoth-92-patriot",
+        "contexto-dodo",
+        "referencia-mammoth-dodo"
       ],
-      "logoAssetId": "logo-mammoth"
+      "logoAssetId": "logo-mammoth",
+      "inspiration": "O Patriot remete ao Hummer H1. No ar, o desenho do Dodo se aproxima do Cessna 206 Stationair."
     },
     {
       "id": "b-mer-can",
@@ -547,11 +840,17 @@
       "name": "Mer-Can",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Blast",
+      "summary": "Os utilitários compactos da Mer-Can passam por trilhas estreitas de Leonida. O Blast e o Outlaw deixam as rodas expostas para o uso fora de estrada.",
       "sourceIds": [
-        "ficha-blast"
+        "ficha-blast",
+        "contexto-blast",
+        "referencia-mer-can-blast",
+        "contexto-outlaw",
+        "ficha-outlaw",
+        "referencia-mer-can-outlaw"
       ],
-      "logoAssetId": "logo-mer-can"
+      "logoAssetId": "logo-mer-can",
+      "inspiration": "O Blast lembra o Polaris Ranger e o Outlaw se aproxima do Can-Am Maverick X3."
     },
     {
       "id": "b-mtl",
@@ -559,11 +858,20 @@
       "name": "MTL",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: CR5013",
+      "summary": "A MTL reúne máquinas pesadas e veículos de serviço. O guindaste CR5013 trabalha em canteiros de obras e o Pumper atende aos bombeiros.",
       "sourceIds": [
-        "ficha-crane"
+        "ficha-crane",
+        "contexto-crane",
+        "referencia-mtl-cr5013",
+        "contexto-dump",
+        "ficha-dump",
+        "referencia-mtl-dump",
+        "contexto-firetruk2",
+        "ficha-firetruk2",
+        "referencia-mtl-pumper"
       ],
-      "logoAssetId": "logo-mtl"
+      "logoAssetId": "logo-mtl",
+      "inspiration": "O CR5013 lembra o guindaste American Hoist 9299. O caminhão de bombeiros tem como referência o Pierce Arrow XT."
     },
     {
       "id": "b-nagasaki",
@@ -571,11 +879,21 @@
       "name": "Nagasaki",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Street Blazer",
+      "summary": "A Nagasaki vai da pequena scooter Nimbe à superbike Carbon RS. O emblema também aparece no helicóptero Sea Sparrow.",
       "sourceIds": [
-        "ficha-blazer4"
+        "ficha-blazer4",
+        "contexto-carbonrs",
+        "ficha-carbonrs",
+        "referencia-nagasaki-carbon-rs",
+        "contexto-nimbe",
+        "ficha-nimbe",
+        "referencia-nagasaki-nimbe",
+        "contexto-seasparrow",
+        "ficha-seasparrow",
+        "referencia-nagasaki-sea-sparrow"
       ],
-      "logoAssetId": "logo-nagasaki"
+      "logoAssetId": "logo-nagasaki",
+      "inspiration": "A Carbon RS lembra a Ducati 1199 Panigale, a Nimbe remete à Yamaha Zuma 125 e o Sea Sparrow se aproxima do Bell 47."
     },
     {
       "id": "b-obey",
@@ -583,11 +901,20 @@
       "name": "Obey",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Animus",
+      "summary": "A Obey reúne esportivos de estrada como o cupê 8F Drafter e o sedã Tailgater S.",
       "sourceIds": [
-        "ficha-animus"
+        "ficha-animus",
+        "contexto-drafter",
+        "ficha-drafter",
+        "referencia-obey-8f-drafter",
+        "contexto-animus",
+        "referencia-obey-animus",
+        "contexto-tailgater2",
+        "ficha-tailgater2",
+        "referencia-obey-tailgater-s"
       ],
-      "logoAssetId": "logo-obey"
+      "logoAssetId": "logo-obey",
+      "inspiration": "A linha esportiva da Audi aparece nas comparações, com o RS 5 no Drafter, o RS 7 no Animus e o RS 3 Sedan no Tailgater S."
     },
     {
       "id": "b-ocelot",
@@ -595,11 +922,14 @@
       "name": "Ocelot",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Jugular",
+      "summary": "A Ocelot deu ao Jugular uma carroceria de sedã com a postura baixa de um carro de competição.",
       "sourceIds": [
-        "ficha-jugular"
+        "ficha-jugular",
+        "contexto-jugular",
+        "referencia-ocelot-jugular"
       ],
-      "logoAssetId": "logo-ocelot"
+      "logoAssetId": "logo-ocelot",
+      "inspiration": "O Jaguar XE SV Project 8 é a referência para essa combinação de quatro portas e preparação esportiva."
     },
     {
       "id": "b-osprey",
@@ -607,11 +937,14 @@
       "name": "Osprey",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '78 Journey",
+      "summary": "A Osprey assina o Journey de 1978. Por trás da frente reta, o motorhome abriga uma pequena casa sobre rodas.",
       "sourceIds": [
-        "ficha-journey"
+        "ficha-journey",
+        "contexto-journey",
+        "referencia-osprey-78-journey"
       ],
-      "logoAssetId": "logo-osprey"
+      "logoAssetId": "logo-osprey",
+      "inspiration": "O Fleetwood Pace Arrow é a referência visual para esse motorhome dos anos 1970."
     },
     {
       "id": "b-pegassi",
@@ -619,11 +952,20 @@
       "name": "Pegassi",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '96 Infernus",
+      "summary": "A Pegassi levou as portas de abertura vertical às ruas com o Infernus dos anos 1990. O Tempesta e o SUV Toros ampliam a linha de alto desempenho.",
       "sourceIds": [
-        "ficha-infernus2"
+        "ficha-infernus2",
+        "contexto-infernus2",
+        "referencia-pegassi-96-infernus",
+        "contexto-tempesta",
+        "ficha-tempesta",
+        "referencia-pegassi-tempesta",
+        "contexto-toros",
+        "ficha-toros",
+        "referencia-pegassi-toros"
       ],
-      "logoAssetId": "logo-pegassi"
+      "logoAssetId": "logo-pegassi",
+      "inspiration": "A Lamborghini liga as gerações, do Diablo no Infernus ao Huracán no Tempesta e ao Urus no Toros."
     },
     {
       "id": "b-pfister",
@@ -631,11 +973,20 @@
       "name": "Pfister",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Astron",
+      "summary": "As curvas do Comet dos anos 1980 ainda identificam os esportivos da Pfister. A marca também aparece no SUV Astron e no elétrico Neon.",
       "sourceIds": [
-        "ficha-astron"
+        "ficha-astron",
+        "contexto-cometretro",
+        "ficha-cometretro",
+        "referencia-pfister-88-comet",
+        "contexto-astron",
+        "referencia-pfister-astron",
+        "contexto-neon",
+        "ficha-neon",
+        "referencia-pfister-neon"
       ],
-      "logoAssetId": "logo-pfister"
+      "logoAssetId": "logo-pfister",
+      "inspiration": "A Porsche é uma referência recorrente, com o 911 Turbo no Comet clássico, o Macan no Astron e o Taycan no Neon."
     },
     {
       "id": "b-piccia",
@@ -643,11 +994,14 @@
       "name": "Piccia",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Furia",
+      "summary": "A Piccia aparece entre os fabricantes de supercarros de Leonida com o Furia, um esportivo de desenho italiano.",
       "sourceIds": [
-        "ficha-furia"
+        "ficha-furia",
+        "contexto-furia",
+        "referencia-piccia-furia"
       ],
-      "logoAssetId": "logo-piccia"
+      "logoAssetId": "logo-piccia",
+      "inspiration": "O Pininfarina Battista é a referência real para as linhas do Furia."
     },
     {
       "id": "b-principe",
@@ -655,11 +1009,20 @@
       "name": "Principe",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Alvino V1",
+      "summary": "A Principe reúne estilos distintos de moto, da carenagem esportiva da Alvino V1 à silhueta mais despojada da Esskey.",
       "sourceIds": [
-        "ficha-alvinov1"
+        "ficha-alvinov1",
+        "contexto-alvinov1",
+        "referencia-principe-alvino-v1",
+        "contexto-esskey",
+        "ficha-esskey",
+        "referencia-principe-esskey",
+        "contexto-lectro",
+        "ficha-lectro",
+        "referencia-principe-lectro"
       ],
-      "logoAssetId": "logo-principe"
+      "logoAssetId": "logo-principe",
+      "inspiration": "A Ducati aparece nas três comparações, com a Panigale V2 na Alvino, a Scrambler na Esskey e a Streetfighter na Lectro."
     },
     {
       "id": "b-progen",
@@ -667,11 +1030,14 @@
       "name": "Progen",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Emerus",
+      "summary": "A Progen leva às ruas o desenho das pistas. O grande aerofólio traseiro distingue o seu supercarro Emerus.",
       "sourceIds": [
-        "ficha-emerus"
+        "ficha-emerus",
+        "contexto-emerus",
+        "referencia-progen-emerus"
       ],
-      "logoAssetId": "logo-progen"
+      "logoAssetId": "logo-progen",
+      "inspiration": "O McLaren Senna é a referência para o perfil e a aerodinâmica do Emerus."
     },
     {
       "id": "b-reynolds",
@@ -679,11 +1045,14 @@
       "name": "Reynolds",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Kit Car",
+      "summary": "A Reynolds pertence à cultura dos carros montados em oficina. Perto de Capri, Wyman usa peças de seu ferro-velho para construir o Revival Kit Car.",
       "sourceIds": [
-        "ficha-wymankitcar"
+        "ficha-wymankitcar",
+        "referencia-reynolds-kit-car",
+        "gtabase-reynolds-kit-car"
       ],
-      "logoAssetId": "logo-reynolds"
+      "logoAssetId": "logo-reynolds",
+      "inspiration": "O Kellison J4, cupê americano vendido em kit, é a referência visual para esse esportivo de carroceria baixa."
     },
     {
       "id": "b-rugger",
@@ -691,11 +1060,18 @@
       "name": "Rugger",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Cretacean",
+      "summary": "A Rugger equipa a pesca comercial na costa de Leonida. O Cretacean e o Fortune trabalham como camaroneiros, enquanto o Hemming tem um convés de pesca menor.",
       "sourceIds": [
-        "ficha-cretacean"
+        "ficha-cretacean",
+        "contexto-cretacean",
+        "contexto-fortune",
+        "ficha-fortune",
+        "contexto-hemming",
+        "ficha-hemming",
+        "referencia-rugger-hemming"
       ],
-      "logoAssetId": "logo-rugger"
+      "logoAssetId": "logo-rugger",
+      "inspiration": "Os dois camaroneiros lembram arrastões de casco longo. Para o Hemming, o paralelo é o Steiger Craft 31 Miami."
     },
     {
       "id": "b-schyster",
@@ -703,11 +1079,20 @@
       "name": "Schyster",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '72 Deviant",
+      "summary": "A Schyster reúne estilos americanos de épocas diferentes, do muscle car Deviant de 1972 ao sedã PMP 700, passando pela perua Woodland.",
       "sourceIds": [
-        "ficha-deviant"
+        "ficha-deviant",
+        "contexto-deviant",
+        "referencia-schyster-72-deviant",
+        "contexto-woodland",
+        "ficha-woodland",
+        "referencia-schyster-85-woodland",
+        "contexto-pmp700",
+        "ficha-pmp700",
+        "referencia-schyster-pmp-700"
       ],
-      "logoAssetId": "logo-schyster"
+      "logoAssetId": "logo-schyster",
+      "inspiration": "O Deviant lembra o AMC Javelin. A Chrysler aparece na LeBaron Town & Country da Woodland e no 300 que lembra o PMP 700."
     },
     {
       "id": "b-seashark",
@@ -715,11 +1100,17 @@
       "name": "Seashark",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Azure",
+      "summary": "A Seashark fabrica motos aquáticas para as águas de Leonida. A pequena Azure privilegia as manobras rápidas.",
       "sourceIds": [
-        "ficha-azure"
+        "ficha-azure",
+        "contexto-azure",
+        "referencia-seashark-azure",
+        "contexto-sedna",
+        "ficha-sedna",
+        "referencia-seashark-sedna"
       ],
-      "logoAssetId": "logo-seashark"
+      "logoAssetId": "logo-seashark",
+      "inspiration": "A linha Sea-Doo fornece os paralelos visuais, com a Spark na Azure e a RXT-X na Sedna."
     },
     {
       "id": "b-shift-e",
@@ -727,11 +1118,14 @@
       "name": "Shift-E",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: FAN-E",
+      "summary": "A Shift-E aparece nos percursos curtos pela cidade. Seu FAN-E é um patinete elétrico acessível para os deslocamentos diários.",
       "sourceIds": [
-        "ficha-eboost"
+        "ficha-eboost",
+        "contexto-eboost",
+        "referencia-shift-e-fan-e"
       ],
-      "logoAssetId": "logo-shift-e"
+      "logoAssetId": "logo-shift-e",
+      "inspiration": "O Bird One é a referência para o desenho do patinete urbano."
     },
     {
       "id": "b-shitzu",
@@ -739,11 +1133,15 @@
       "name": "Shitzu",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Squalo",
+      "summary": "A Shitzu aparece nas marinas de Leonida com a Squalo, lancha de passeio com versões associadas a Port Gellhorn e Key Lento.",
       "sourceIds": [
-        "ficha-squalo"
+        "ficha-squalo",
+        "contexto-squalo",
+        "referencia-shitzu-squalo",
+        "gtabase-shitzu-squalo"
       ],
-      "logoAssetId": "logo-shitzu"
+      "logoAssetId": "logo-shitzu",
+      "inspiration": "Na linha náutica, a Squalo lembra as lanchas esportivas Chris-Craft Stinger, em especial a 390 X."
     },
     {
       "id": "b-sirius",
@@ -751,11 +1149,17 @@
       "name": "Sirius",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '61 Sungrazer",
+      "summary": "A Sirius preserva duas silhuetas americanas dos anos 1960, o compacto Sungrazer de 1961 e o cupê Transgressor de 1967.",
       "sourceIds": [
-        "ficha-sungrazer"
+        "ficha-sungrazer",
+        "contexto-sungrazer",
+        "referencia-sirius-61-sungrazer",
+        "contexto-transgressor",
+        "ficha-transgressor",
+        "referencia-sirius-67-transgressor"
       ],
-      "logoAssetId": "logo-sirius"
+      "logoAssetId": "logo-sirius",
+      "inspiration": "A Mercury liga os dois clássicos. O Sungrazer lembra o Comet e o Transgressor se aproxima do Cougar."
     },
     {
       "id": "b-speeder",
@@ -763,11 +1167,14 @@
       "name": "Speeder",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: 700 GT",
+      "summary": "A Speeder alia velocidade e acabamento de luxo na lancha 700 GT, uma embarcação de lazer de perfil baixo.",
       "sourceIds": [
-        "ficha-speeder700gt"
+        "ficha-speeder700gt",
+        "contexto-speeder700gt",
+        "referencia-speeder-700-gt"
       ],
-      "logoAssetId": "logo-speeder"
+      "logoAssetId": "logo-speeder",
+      "inspiration": "A Frauscher 1017 GT é a referência para as linhas da 700 GT."
     },
     {
       "id": "b-stanley",
@@ -775,11 +1182,13 @@
       "name": "Stanley",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Furrow TC 2350",
+      "summary": "A Stanley aparece nos campos de Leonida com o Furrow TC 2350, trator para o trabalho agrícola.",
       "sourceIds": [
-        "ficha-furrowtc2350"
+        "ficha-furrowtc2350",
+        "contexto-furrowtc2350"
       ],
-      "logoAssetId": "logo-stanley"
+      "logoAssetId": "logo-stanley",
+      "inspiration": "O Furrow lembra os tratores agrícolas da Massey Ferguson."
     },
     {
       "id": "b-taci",
@@ -787,11 +1196,14 @@
       "name": "Taci",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Ragno",
+      "summary": "A Taci faz o Ragno, scooter de desenho retrô para percorrer as ruas de Leonida.",
       "sourceIds": [
-        "ficha-ragno"
+        "ficha-ragno",
+        "contexto-ragno",
+        "referencia-taci-ragno"
       ],
-      "logoAssetId": "logo-taci"
+      "logoAssetId": "logo-taci",
+      "inspiration": "A Vespa Primavera, da Piaggio, é a referência visual para a carroceria do Ragno."
     },
     {
       "id": "b-truffade",
@@ -799,11 +1211,14 @@
       "name": "Truffade",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Thrax",
+      "summary": "A Truffade faz supercarros voltados às pistas. No Thrax, o aerofólio hidráulico é um dos detalhes que identificam a marca.",
       "sourceIds": [
-        "ficha-thrax"
+        "ficha-thrax",
+        "contexto-thrax",
+        "referencia-truffade-thrax"
       ],
-      "logoAssetId": "logo-truffade"
+      "logoAssetId": "logo-truffade",
+      "inspiration": "O Bugatti Divo é a referência para a carroceria e a aerodinâmica do Thrax."
     },
     {
       "id": "b-tuff",
@@ -811,11 +1226,13 @@
       "name": "Tuff",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: BMX",
+      "summary": "A Tuff equipa quem usa a cidade para fazer manobras de bicicleta. Uma de suas BMX aparece junto à piscina abandonada de Hamlet.",
       "sourceIds": [
-        "ficha-bmx"
+        "ficha-bmx",
+        "contexto-bmx"
       ],
-      "logoAssetId": "logo-tuff"
+      "logoAssetId": "logo-tuff",
+      "inspiration": "As BMX da Mongoose são o paralelo real para as bicicletas de manobra da marca."
     },
     {
       "id": "b-ubermacht",
@@ -823,25 +1240,45 @@
       "name": "Übermacht",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Cypher",
+      "summary": "A Übermacht fez do conversível Sentinel um símbolo de status nos anos 1980. Além dos carros esportivos, a marca assina a moto FCR 1000.",
       "sourceIds": [
-        "ficha-cypher"
+        "ficha-cypher",
+        "contexto-sentinelclassic2",
+        "ficha-sentinelclassic2",
+        "referencia-ubermacht-85-sentinel",
+        "contexto-cypher",
+        "referencia-ubermacht-cypher",
+        "contexto-fcr",
+        "ficha-fcr",
+        "referencia-ubermacht-fcr-1000"
       ],
-      "logoAssetId": "logo-ubermacht"
+      "logoAssetId": "logo-ubermacht",
+      "inspiration": "A BMW liga os modelos, da Série 3 E30 no Sentinel ao M2 no Cypher e à moto R 100 na FCR."
     },
     {
       "id": "b-vapid",
       "slug": "vapid",
       "name": "Vapid Motor Company",
-      "summary": "A montadora em Leonida",
+      "summary": "A Vapid faz parte da vida de Jason Duval em Leonida. Seu carro pessoal é o Ganado de 1970, um cupê com caçamba da mesma marca que assina a picape Slamvan.",
       "heroAssetId": "hero",
       "status": "published",
       "updatedAt": "2026-11-26",
       "sourceIds": [
         "ficha-aleutian",
-        "brief"
+        "brief",
+        "gtabase-marcas-hd",
+        "gtabase-ganado",
+        "contexto-ganado",
+        "ficha-ganado",
+        "contexto-stanier55",
+        "ficha-stanier55",
+        "referencia-vapid-55-stanier",
+        "contexto-slamvan",
+        "ficha-slamvan",
+        "referencia-vapid-56-slamvan"
       ],
-      "logoAssetId": "logo-vapid"
+      "logoAssetId": "logo-vapid",
+      "inspiration": "A Ford é a principal inspiração da Vapid. O Ganado lembra o Ranchero de 1970 e a Slamvan traz as formas da picape F-100."
     },
     {
       "id": "b-walter",
@@ -849,11 +1286,18 @@
       "name": "Walter",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Cruiser",
+      "summary": "A Walter atende a diferentes ciclistas de Leonida, com a Cruiser para passeios, a Crusher para manobras e a Lombike para uso compartilhado.",
       "sourceIds": [
-        "ficha-cruiser"
+        "ficha-cruiser",
+        "contexto-cruiser",
+        "contexto-crusher",
+        "ficha-crusher",
+        "contexto-lombike",
+        "ficha-lombike",
+        "referencia-walter-lombike"
       ],
-      "logoAssetId": "logo-walter"
+      "logoAssetId": "logo-walter",
+      "inspiration": "A Cruiser lembra as bicicletas de passeio da Schwinn. A Crusher remete às BMX da Haro, e a Lombike às bicicletas do sistema Citi Bike."
     },
     {
       "id": "b-western-motorcycle-company",
@@ -861,11 +1305,20 @@
       "name": "Western Motorcycle Company",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '72 Cliffhanger",
+      "summary": "A Western Motorcycle Company reúne a moto de terra Cliffhanger, dos anos 1970, e grandes motos de estrada como a Sovereign 107.",
       "sourceIds": [
-        "ficha-cliffhanger"
+        "ficha-cliffhanger",
+        "contexto-cliffhanger",
+        "referencia-western-motorcycle-company-72-cliffhanger",
+        "contexto-nightblade2",
+        "ficha-nightblade2",
+        "referencia-western-motorcycle-company-nightblade",
+        "contexto-sovereign107",
+        "ficha-sovereign107",
+        "referencia-western-motorcycle-company-sovereign-107"
       ],
-      "logoAssetId": "logo-western-motorcycle-company"
+      "logoAssetId": "logo-western-motorcycle-company",
+      "inspiration": "A Harley-Davidson liga os dois estilos, com a XR-750 na Cliffhanger e a Road King na Sovereign."
     },
     {
       "id": "b-whiffler",
@@ -873,11 +1326,19 @@
       "name": "Whiffler",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: Airport Bus",
+      "summary": "A Whiffler transporta passageiros entre terminais de aeroporto, pelas ruas e em viagens rodoviárias com o Dashound.",
       "sourceIds": [
-        "ficha-airbus"
+        "ficha-airbus",
+        "contexto-airbus",
+        "contexto-bus2",
+        "ficha-bus2",
+        "referencia-whiffler-bus",
+        "contexto-coach",
+        "ficha-coach",
+        "referencia-whiffler-dashound"
       ],
-      "logoAssetId": "logo-whiffler"
+      "logoAssetId": "logo-whiffler",
+      "inspiration": "Os ônibus urbanos lembram os da New Flyer. O rodoviário Dashound se aproxima da série E da Motor Coach Industries."
     },
     {
       "id": "b-willard",
@@ -885,11 +1346,21 @@
       "name": "Willard",
       "status": "published",
       "updatedAt": "2026-11-26",
-      "summary": "Modelo documentado: '92 Grouse",
+      "summary": "A Willard aparece tanto nas estradas, com os motorhomes Moocher e Trotter, quanto nas ruas, com carros de passeio como o Grouse.",
       "sourceIds": [
-        "ficha-grouse"
+        "ficha-grouse",
+        "contexto-moocher",
+        "ficha-moocher",
+        "referencia-willard-83-moocher",
+        "contexto-grouse",
+        "referencia-willard-92-grouse",
+        "contexto-trotter",
+        "ficha-trotter",
+        "referencia-willard-95-trotter",
+        "gtabase-willard-95-trotter"
       ],
-      "logoAssetId": "logo-willard"
+      "logoAssetId": "logo-willard",
+      "inspiration": "O Grouse lembra o Buick Skylark. Os motorhomes têm referências próprias, o Fleetwood Southwind no Moocher e o Rexhall Rose Air no Trotter."
     }
   ],
   "vehicles": [
@@ -46567,6 +47038,13 @@
       "title": "Yachting Developments · Cygnus Montanus delivered",
       "url": "https://www.charterworld.com/news/pr-cygnus-montanus-delivered-owners",
       "locator": "Matt Crawford / Yachting Developments · Foto de divulgação do estaleiro · Foto externa creditada a Matt Crawford no comunicado de entrega do Cygnus Montanus · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "gtabase-marcas-hd",
+      "type": "Referência editorial",
+      "title": "GTA Base · fabricantes e inspirações da série",
+      "url": "https://www.gtabase.com/grand-theft-auto-v/vehicles/",
       "checkedAt": "2026-11-26"
     }
   ],

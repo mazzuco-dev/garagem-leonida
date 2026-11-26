@@ -9,11 +9,12 @@ import {
 import {
   CatalogPanel,
   CatalogPhoto,
+  ComparisonGallery,
   VehicleGallery,
 } from '@garage/web/ui-catalog';
 
 @Component({
-  imports: [CatalogPanel, CatalogPhoto, VehicleGallery],
+  imports: [CatalogPanel, CatalogPhoto, ComparisonGallery, VehicleGallery],
   templateUrl: './detail.html',
 })
 export class DetailPage {
@@ -36,9 +37,6 @@ export class DetailPage {
   readonly cover = this.asset(
     (!this.vehiclePage && this.brand?.heroAssetId) || this.vehicle?.assetIds[0],
   );
-  readonly loreSources = this.vehiclePage
-    ? this.sources(this.vehicle?.lore.sourceIds ?? [])
-    : [];
   readonly pageSources = this.vehiclePage
     ? this.data?.sources
     : this.data?.sources.filter(
@@ -50,18 +48,11 @@ export class DetailPage {
           ),
       );
   readonly comparisons =
-    (this.vehiclePage
-      ? this.data?.comparisons
-      : this.data?.comparisons.slice(0, 1)
-    )?.map((comparison) => ({
+    (this.vehiclePage ? this.data?.comparisons : [])?.map((comparison) => ({
       comparison,
-      vehicle: this.data!.vehicles.find((v) => v.id === comparison.vehicleId)!,
       model: this.data!.realModels.find(
         (m) => m.id === comparison.realModelId,
       )!,
-      designSources: this.sources(comparison.sourceIds).filter((s) =>
-        ['Referência editorial', 'Catálogo de veículos'].includes(s.type),
-      ),
       photoGallery: this.data!.sources.find(
         (source) =>
           source.type === 'Galeria fotográfica' &&
@@ -74,9 +65,6 @@ export class DetailPage {
     strong: 'Inspiração forte',
     official: 'Oficial',
   };
-  private sources(ids: string[]) {
-    return this.data?.sources.filter((s) => s.url && ids.includes(s.id)) ?? [];
-  }
   asset(id: string | undefined) {
     return this.data?.assets.find((a) => a.id === id);
   }

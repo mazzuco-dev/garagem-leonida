@@ -9,11 +9,28 @@ async function page(path, status = 200) {
 assert.equal(JSON.parse(await page('/api/health')).status, 'ok');
 const brand = await page(base + '/marcas/vapid');
 assert.match(brand, /<h1[^>]*>Vapid Motor Company<\/h1>/);
-assert(brand.includes(base + '/veiculos/ganado#comparacao'));
-assert(brand.indexOf('id="veiculos"') < brand.indexOf('id="inspiracoes"'));
+const brandIntro = brand.match(
+  /<h1[^>]*>Vapid Motor Company<\/h1>([\s\S]*?)<\/section>/,
+)?.[1];
+assert(brandIntro?.includes('Jason Duval'));
+assert(!brandIntro.includes('Lore no jogo'));
+assert(brandIntro.includes('Inspiração real') && brandIntro.includes('Ford'));
+assert(
+  !brand.includes('id="inspiracoes"') &&
+    !brand.includes('href="' + base + '/marcas/vapid#inspiracoes"'),
+);
+assert(brand.indexOf('id="veiculos"') < brand.indexOf('id="visao-geral"'));
 assert(brand.includes('href="' + base + '/veiculos/ganado"'));
 const vehicle = await page(base + '/veiculos/ganado');
-assert(vehicle.includes('id="lore"') && vehicle.includes('Jason Duval'));
+const vehicleIntro = vehicle.match(
+  /<h1[^>]*>Ganado<\/h1>([\s\S]*?)<\/section>/,
+)?.[1];
+assert(
+  vehicleIntro?.includes('id="lore"') && vehicleIntro.includes('Jason Duval'),
+);
+assert(!vehicleIntro.includes('Lore no jogo'));
+assert(!vehicle.includes('class="tabs"'));
+assert(vehicle.indexOf('id="comparacao"') < vehicle.indexOf('id="fontes"'));
 assert(vehicle.includes('href="' + base + '/marcas/vapid#veiculos"'));
 assert(
   vehicle.includes('Ford Ranchero 1970') && vehicle.includes('Mercury Cougar'),

@@ -30,10 +30,7 @@ export class CatalogTitles extends TitleStrategy {
             ' · ' +
             brand.name +
             '. Conheça sua história no jogo e as referências do design no mundo real.'
-          : brand.name +
-            ' · ' +
-            brand.summary +
-            '. Explore veículos, aparições e referências reais.'
+          : brand.summary
         : 'Explore marcas e veículos de Leonida e suas possíveis inspirações no mundo real.',
     });
     const path = snapshot.url.split(/[?#]/)[0];

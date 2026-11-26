@@ -50,3 +50,4 @@ export class CatalogPanel {
 }
 
 export { VehicleGallery } from './vehicle-gallery';
+export { ComparisonGallery } from './comparison-gallery';

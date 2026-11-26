@@ -9,6 +9,7 @@ interface Page extends Publication {
 }
 export interface Brand extends Page {
   summary: string;
+  inspiration: string;
   heroAssetId?: string;
   logoAssetId?: string;
   sourceIds?: string[];

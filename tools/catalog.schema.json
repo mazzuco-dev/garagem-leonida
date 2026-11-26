@@ -32,6 +32,10 @@
             "type": "string",
             "minLength": 1
           },
+          "inspiration": {
+            "type": "string",
+            "minLength": 1
+          },
           "heroAssetId": {
             "type": "string",
             "minLength": 1
@@ -49,7 +53,15 @@
             "minLength": 1
           }
         },
-        "required": ["id", "slug", "status", "updatedAt", "name", "summary"],
+        "required": [
+          "id",
+          "slug",
+          "status",
+          "updatedAt",
+          "name",
+          "summary",
+          "inspiration"
+        ],
         "additionalProperties": false
       }
     },
