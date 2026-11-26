@@ -1,0 +1,19 @@
+<a class="skip" [attr.href]="router.url.split('#')[0] + '#conteudo'"
+  >Pular para o conteúdo</a
+>
+<header>
+  <nav aria-label="Principal">
+    <div class="identity">
+      <a class="portal" [href]="base">Refúgio Gamer</a
+      ><i aria-hidden="true">/</i
+      ><a class="site" [href]="base">Garagem de Leonida</a>
+    </div>
+    <div class="site-links">
+      <a [href]="base + '/veiculos'">Veículos</a
+      ><a [href]="base + '/marcas'">Marcas</a>
+    </div>
+    <garage-search />
+  </nav>
+</header>
+<main id="conteudo"><router-outlet /></main>
+<footer>Refúgio Gamer <span>/</span> Garagem de Leonida</footer>

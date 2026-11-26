@@ -22,7 +22,7 @@ jobs:
       # This enables task distribution via Nx Cloud
       # Run this command as early as possible, before dependencies are installed
       # Learn more at https://nx.dev/docs/reference/nx-cloud-cli#npx-nxcloud-startcirun
-      - run: npx nx start-ci-run --distribute-on="3 linux-medium-js" --stop-agents-after="e2e"
+      - run: npx nx start-ci-run --distribute-on="3 linux-medium-js" --stop-agents-after="build,lint"
 
       # Cache node_modules
       - uses: actions/setup-node@v5
@@ -34,4 +34,16 @@ jobs:
 
       # Prepend any command with "nx record --" to record its logs to Nx Cloud
       - run: npx nx record -- npx nx format:check --base="remotes/origin/main"
-      - run: npx nx run-many -t lint test build typecheck e2e
+      - run: npm exec nx -- run shared-domain-catalog:validate --no-cloud
+      - run: npm exec nx -- run-many -t lint build
+
+  docker:
+    runs-on: ubuntu-latest
+    env:
+      PGPASSWORD: local-ci-only
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker compose up --build --wait
+      - run: node tools/smoke.mjs
+      - if: failure()
+        run: docker compose logs

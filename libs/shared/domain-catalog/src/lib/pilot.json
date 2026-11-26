@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "brands": [
+    {
+      "id": "b-vapid",
+      "slug": "vapid",
+      "name": "Vapid Motor Company",
+      "summary": "A montadora em Leonida",
+      "heroAssetId": "hero",
+      "status": "published",
+      "updatedAt": "2026-11-26"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "v-ganado",
+      "slug": "ganado",
+      "brandId": "b-vapid",
+      "name": "Ganado",
+      "class": "Utilitário-cupê",
+      "aliases": ["Vapid Ganado"],
+      "assetIds": ["ganado-art"],
+      "sourceIds": ["brief"],
+      "status": "published",
+      "updatedAt": "2026-11-26"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "southside",
+      "brandId": "b-vapid",
+      "type": "Concessionária",
+      "title": "Concessionária em Southside",
+      "description": "Representação da concessionária no material ilustrativo do piloto.",
+      "location": "Vice City",
+      "assetId": "dealer",
+      "sourceIds": ["brief"],
+      "hasSpoiler": false,
+      "status": "published"
+    }
+  ],
+  "realModels": [
+    {
+      "id": "r-ranchero",
+      "make": "Ford",
+      "name": "Ranchero",
+      "year": 1970,
+      "aliases": []
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "c-ranchero",
+      "vehicleId": "v-ganado",
+      "realModelId": "r-ranchero",
+      "confidence": "possible",
+      "observations": [
+        {
+          "part": "Frente",
+          "description": "Grade reta com faróis duplos e visual robusto, típica dos utilitários-cupê americanos do início dos anos 1970.",
+          "sourceIds": ["brief"]
+        },
+        {
+          "part": "Carroceria",
+          "description": "Configuração cupê-utilitário com caçamba integrada e linhas longas e baixas.",
+          "sourceIds": ["brief"]
+        }
+      ],
+      "assetIds": ["ranchero-art"],
+      "sourceIds": ["brief"],
+      "status": "published"
+    }
+  ],
+  "sources": [
+    {
+      "id": "brief",
+      "type": "Ilustração",
+      "title": "Mockup editorial da Garagem de Leonida",
+      "locator": "Vapid na Garagem de Leonida.png · painéis A marca em Leonida e Do jogo à vida real",
+      "checkedAt": "2026-11-26"
+    }
+  ],
+  "assets": [
+    {
+      "id": "hero",
+      "path": "/media/vapid-capa.webp",
+      "alt": "Ganado diante da concessionária Vapid ao entardecer",
+      "kind": "Ilustração",
+      "credit": "Mockup fornecido",
+      "usageBasis": "Material de referência do piloto",
+      "sourceId": "brief"
+    },
+    {
+      "id": "dealer",
+      "path": "/media/southside.webp",
+      "alt": "Fachada envidraçada da concessionária entre palmeiras",
+      "kind": "Ilustração",
+      "credit": "Mockup fornecido",
+      "usageBasis": "Material de referência do piloto",
+      "sourceId": "brief"
+    },
+    {
+      "id": "ganado-art",
+      "path": "/media/ganado.webp",
+      "alt": "Vapid Ganado azul visto de frente e de lado",
+      "kind": "Ilustração",
+      "credit": "Mockup fornecido",
+      "usageBasis": "Material de referência do piloto",
+      "sourceId": "brief"
+    },
+    {
+      "id": "ranchero-art",
+      "path": "/media/ranchero.webp",
+      "alt": "Ford Ranchero azul visto do mesmo ângulo",
+      "kind": "Ilustração",
+      "credit": "Mockup fornecido",
+      "usageBasis": "Material de referência do piloto",
+      "sourceId": "brief"
+    }
+  ]
+}

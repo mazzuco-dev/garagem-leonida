@@ -1,13 +1,10 @@
 {
   "compilerOptions": {
-    "composite": true,
-    "declarationMap": true,
-    "emitDeclarationOnly": true,
     "importHelpers": true,
     "isolatedModules": true,
-    "lib": ["es2022"],
-    "module": "nodenext",
-    "moduleResolution": "nodenext",
+    "lib": ["es2022", "dom", "dom.iterable"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
     "noEmitOnError": true,
     "noFallthroughCasesInSwitch": true,
     "noImplicitOverride": true,
@@ -16,8 +13,24 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@org/source"],
     "noUncheckedSideEffectImports": false,
-    "types": ["*"]
+    "paths": {
+      "@garage/shared/domain-catalog": [
+        "./libs/shared/domain-catalog/src/index.ts"
+      ],
+      "@garage/web/feature-catalog": [
+        "./libs/web/feature-catalog/src/index.ts"
+      ],
+      "@garage/web/ui-catalog": ["./libs/web/ui-catalog/src/index.ts"],
+      "@garage/web/data-access-catalog": [
+        "./libs/web/data-access-catalog/src/index.ts"
+      ],
+      "@garage/api/data-access-postgres": [
+        "./libs/api/data-access-postgres/src/index.ts"
+      ]
+    },
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "rootDir": "."
   }
 }

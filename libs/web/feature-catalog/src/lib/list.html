@@ -1,0 +1,76 @@
+<section class="listing">
+  <a class="back" [href]="base">Garagem de Leonida</a>
+  <h1>
+    {{
+      kind === 'home'
+        ? 'Garagem de Leonida'
+        : kind === 'marcas'
+          ? 'Marcas'
+          : 'Veículos'
+    }}
+  </h1>
+  @if (kind === 'home') {
+    <p>Explore os veículos de Leonida e suas possíveis inspirações reais.</p>
+    <garage-search />
+  } @else {
+    <form class="filters" method="get" (submit)="filter($event)">
+      <label
+        >Buscar<input
+          name="q"
+          type="search"
+          [value]="q()"
+          placeholder="Nome ou modelo"
+      /></label>
+      @if (kind === 'veiculos') {
+        <label
+          >Marca<select name="marca">
+            <option value="">Todas</option>
+            @for (b of index.brands; track b.id) {
+              <option [value]="b.slug" [selected]="marca() === b.slug">
+                {{ b.name }}
+              </option>
+            }
+          </select></label
+        ><label
+          >Classe<select name="classe">
+            <option value="">Todas</option>
+            @for (c of classes; track c) {
+              <option [value]="c" [selected]="classe() === c">{{ c }}</option>
+            }
+          </select></label
+        >
+      }
+      <button class="action">Filtrar</button
+      ><a [href]="base + '/' + kind">Limpar filtros</a>
+    </form>
+  }
+  @if (kind !== 'veiculos') {
+    <h2>Fabricantes</h2>
+    <div class="tiles">
+      @for (b of brands(); track b.id) {
+        <a class="tile" [href]="base + '/marcas/' + b.slug"
+          ><strong>{{ b.name }}</strong
+          ><span>{{ b.summary }} →</span></a
+        >
+      } @empty {
+        <p>Nenhuma marca encontrada.</p>
+      }
+    </div>
+  }
+  @if (kind !== 'marcas') {
+    <h2>{{ kind === 'home' ? 'Veículos em destaque' : 'Resultados' }}</h2>
+    <div class="tiles">
+      @for (v of vehicles(); track v.slug) {
+        <a class="tile" [href]="base + '/veiculos/' + v.slug"
+          ><garage-photo [asset]="v.photo" /><strong>{{ v.name }}</strong
+          ><span>{{ v.brand }} · {{ v.category }}</span>
+          @if (v.match) {
+            <small>Referência encontrada · {{ v.match }}</small>
+          }
+        </a>
+      } @empty {
+        <p>Nenhum veículo encontrado para esses filtros.</p>
+      }
+    </div>
+  }
+</section>

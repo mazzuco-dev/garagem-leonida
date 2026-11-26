@@ -1,0 +1,139 @@
+import type { Catalog } from './contracts';
+export type * from './contracts';
+export const base = '/garagem-de-leonida';
+
+export function publicCatalog(data: Catalog): Catalog {
+  const brands = data.brands.filter((item) => item.status === 'published');
+  const vehicles = data.vehicles.filter(
+    (item) =>
+      item.status === 'published' && brands.some((b) => b.id === item.brandId),
+  );
+  const appearances = data.appearances.filter(
+    (item) =>
+      item.status === 'published' && brands.some((b) => b.id === item.brandId),
+  );
+  const comparisons = data.comparisons.filter(
+    (item) =>
+      item.status === 'published' &&
+      vehicles.some((v) => v.id === item.vehicleId),
+  );
+  const realModels = data.realModels.filter((item) =>
+    comparisons.some((c) => c.realModelId === item.id),
+  );
+  const usedAssets = new Set([
+    ...brands.map((b) => b.heroAssetId),
+    ...vehicles.flatMap((v) => v.assetIds),
+    ...appearances.map((a) => a.assetId),
+    ...comparisons.flatMap((c) => c.assetIds),
+  ]);
+  const assets = data.assets.filter((a) => usedAssets.has(a.id));
+  const usedSources = new Set([
+    ...assets.map((a) => a.sourceId),
+    ...vehicles.flatMap((v) => v.sourceIds),
+    ...appearances.flatMap((a) => a.sourceIds),
+    ...comparisons.flatMap((c) => [
+      ...c.sourceIds,
+      ...c.observations.flatMap((o) => o.sourceIds),
+    ]),
+  ]);
+  return {
+    version: data.version,
+    brands,
+    vehicles,
+    appearances,
+    comparisons,
+    realModels,
+    assets,
+    sources: data.sources.filter((s) => usedSources.has(s.id)),
+  };
+}
+
+export function modelName(model: Catalog['realModels'][number]) {
+  return [model.make, model.name, model.year].filter(Boolean).join(' ');
+}
+
+export function vehicleIndex(data: Catalog) {
+  return data.vehicles.map((v) => {
+    const brand = data.brands.find((b) => b.id === v.brandId)!;
+    const refs = data.comparisons
+      .filter((c) => c.vehicleId === v.id)
+      .map((c) => data.realModels.find((m) => m.id === c.realModelId)!);
+    return {
+      slug: v.slug,
+      name: v.name,
+      aliases: v.aliases,
+      category: v.class,
+      brand: brand.name,
+      brandSlug: brand.slug,
+      photo: data.assets.find((a) => a.id === v.assetIds[0]),
+      models: refs.map((m) => ({
+        label: modelName(m),
+        terms: [m.make, m.name, modelName(m), ...m.aliases],
+      })),
+    };
+  });
+}
+export type IndexItem = ReturnType<typeof vehicleIndex>[number];
+export function normalize(value: string) {
+  return value
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .trim()
+    .replace(/\s+/g, ' ')
+    .toLocaleLowerCase('pt-BR');
+}
+export function search(
+  index: IndexItem[],
+  q: string,
+  brand: string,
+  category: string,
+) {
+  const term = normalize(q);
+  const rank = (s: string) => {
+    const v = normalize(s);
+    return v === term ? 0 : v.startsWith(term) ? 1 : v.includes(term) ? 2 : 3;
+  };
+  return index
+    .filter(
+      (v) =>
+        (!brand || v.brandSlug === brand) &&
+        (!category || v.category === category),
+    )
+    .map((v) => ({
+      ...v,
+      match:
+        term && v.models.find((m) => m.terms.some((t) => rank(t) < 3))?.label,
+      score: Math.min(
+        ...[
+          v.name,
+          v.brand,
+          ...v.aliases,
+          ...v.models.flatMap((m) => m.terms),
+        ].map(rank),
+      ),
+    }))
+    .filter((v) => v.score < 3)
+    .sort((a, b) => a.score - b.score || a.name.localeCompare(b.name, 'pt-BR'));
+}
+
+export function details(
+  data: Catalog,
+  kind: string,
+  slug: string,
+): Catalog | null {
+  const vehicle =
+    kind === 'veiculos'
+      ? data.vehicles.find((v) => v.slug === slug)
+      : undefined;
+  const brand = vehicle
+    ? data.brands.find((b) => b.id === vehicle.brandId)
+    : kind === 'marcas'
+      ? data.brands.find((b) => b.slug === slug)
+      : undefined;
+  if (!brand) return null;
+  return publicCatalog({
+    ...data,
+    brands: [brand],
+    vehicles: vehicle ? [vehicle] : data.vehicles,
+  });
+}

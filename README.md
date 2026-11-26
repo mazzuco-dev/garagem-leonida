@@ -1,110 +1,58 @@
-# New Nx Repository
+# Garagem de Leonida
 
-<a alt="Nx logo" href="https://nx.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.png" width="45"></a>
+Catálogo editorial de veículos e marcas. A ficha piloto reproduz o layout da Vapid com componentes Angular próprios, ilustrações locais e comparação com o Ford Ranchero 1970.
 
-✨ Your new, shiny [Nx workspace](https://nx.dev) is ready ✨.
+## Subir com Docker
 
-[Learn more about this workspace setup and its capabilities](https://nx.dev/docs/technologies/typescript/introduction?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) or run `npx nx graph` to visually explore what was created. Now, let's get you up to speed!
-## Finish your Nx platform setup
-
-🚀 [Finish setting up your workspace](https://cloud.nx.app/connect/e25bUDyd3I) to get faster builds with remote caching, distributed task execution, and self-healing CI. [Learn more about Nx Cloud](https://nx.dev/ci/intro/why-nx-cloud).
-
-## Generate a library
+Copie a configuração e defina uma senha em `PGPASSWORD` no arquivo criado.
 
 ```sh
-npx nx g @nx/js:lib packages/pkg1 --publishable --importPath=@my-org/pkg1
+cp .env.example .env
+docker compose up -d --build
 ```
 
-## Run tasks
+Abra [a ficha da Vapid](http://localhost:4000/garagem-de-leonida/marcas/vapid) ou [a entrada do catálogo](http://localhost:4000/garagem-de-leonida). O Compose aguarda o PostgreSQL e a API antes de iniciar o servidor web. Apenas a porta web é publicada. `docker compose down` preserva o volume do banco.
 
-To build the library use:
+### Banco externo e domínio
+
+Configure `DATABASE_URL` ou informe `PGHOST`, `PGPORT`, `PGDATABASE`, `PGUSER` e `PGPASSWORD`. A API precisa de acesso a um banco existente e de permissão para criar a tabela de versões do catálogo. Para usar um PostgreSQL externo, suba apenas a configuração principal.
 
 ```sh
-npx nx run pkg1:build
+docker compose -f compose.yaml up -d --build
 ```
 
-To run any task with Nx use:
+Defina `SITE_URL` com a origem pública do site para o sitemap e a lista de hosts do SSR. `WEB_PORT` controla a porta no host. Em produção, termine o HTTPS no proxy que encaminha as requisições à web.
+
+Para testar no celular conectado à mesma rede, defina `WEB_BIND=0.0.0.0` e `SITE_URL=http://IP-DO-COMPUTADOR:4000` no arquivo `.env`. Reaplique `docker compose up -d` e abra essa origem no navegador do celular.
+
+## Organização do workspace
+
+| Projeto Nx               | Responsabilidade                                                      |
+| ------------------------ | --------------------------------------------------------------------- |
+| web                      | Servidor Angular, roteamento, metadados e hidratação                  |
+| api                      | Controllers NestJS, endpoints públicos e saúde do banco               |
+| web-feature-catalog      | Entrada, catálogos, filtros e fichas                                  |
+| web-ui-catalog           | Busca, painéis e imagens                                              |
+| web-data-access-catalog  | Carregamento dos dados e transferência entre SSR e navegador          |
+| shared-domain-catalog    | Contratos, conteúdo versionado, projeções públicas e ranking da busca |
+| api-data-access-postgres | Publicação transacional e leitura das versões em PostgreSQL           |
+
+Importe cada biblioteca por seu ponto de entrada `@garage/<escopo>/<módulo>`. O ESLint aplica `@nx/enforce-module-boundaries` nos apps e nas libs. As tags `scope:web`, `scope:api` e `scope:shared` isolam plataformas. As tags `type:*` definem as dependências permitidas entre camadas em `eslint.config.mjs`.
+
+## Desenvolvimento
+
+Use Node.js 24 e npm. Com PostgreSQL acessível, exporte as variáveis de conexão no terminal da API. Sem `API_ORIGIN`, a web usa a API em `http://localhost:3000/api`.
 
 ```sh
-npx nx run <project-name>:<target>
+npm ci
+npm exec nx -- run-many -t validate lint build
+npm exec nx -- serve api
+# Em outro terminal
+npm exec nx -- serve web
 ```
 
-These targets are either [inferred automatically](https://nx.dev/docs/concepts/inferred-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) or defined in the `project.json` or `package.json` files.
+O arquivo `libs/shared/domain-catalog/src/lib/pilot.json` é a origem editorial. O build pré-renderiza a entrada e as fichas publicadas. As listagens usam SSR por requisição para preservar filtros na URL. O navegador hidrata o HTML. A API guarda uma versão pública em JSONB por revisão de conteúdo, com inserção idempotente no início da aplicação. Publique web e API da mesma revisão.
 
-[More about running tasks in the docs &raquo;](https://nx.dev/docs/features/run-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
+A busca global leva à listagem de veículos. Experimente `/garagem-de-leonida/veiculos?q=Ranchero`. O sitemap está em `/sitemap.xml` e a saúde da API em `/api/health`. A validação do catálogo confere o schema, referências, imagens e estados de publicação antes do deploy. As imagens e observações do piloto vêm do mockup e precisam de revisão editorial para publicação como evidência de jogo.
 
-## Versioning and releasing
-
-To version and release the library use
-
-```
-npx nx release
-```
-
-Pass `--dry-run` to see what would happen without actually releasing the library.
-
-[Learn more about Nx release &raquo;](https://nx.dev/docs/features/manage-releases?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-## Keep TypeScript project references up to date
-
-Nx automatically updates TypeScript [project references](https://www.typescriptlang.org/docs/handbook/project-references.html) in `tsconfig.json` files to ensure they remain accurate based on your project dependencies (`import` or `require` statements). This sync is automatically done when running tasks such as `build` or `typecheck`, which require updated references to function correctly.
-
-To manually trigger the process to sync the project graph dependencies information to the TypeScript project references, run the following command:
-
-```sh
-npx nx sync
-```
-
-You can enforce that the TypeScript project references are always in the correct state when running in CI by adding a step to your CI job configuration that runs the following command:
-
-```sh
-npx nx sync:check
-```
-
-[Learn more about nx sync](https://nx.dev/reference/nx-commands#sync)
-
-## Nx Cloud
-
-Nx Cloud ensures a [fast and scalable CI](https://nx.dev/nx-cloud?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) pipeline. It includes features such as:
-
-- [Remote caching](https://nx.dev/docs/features/ci-features/remote-cache?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-- [Task distribution across multiple machines](https://nx.dev/docs/features/ci-features/distribute-task-execution?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-- [Automated e2e test splitting](https://nx.dev/docs/features/ci-features/split-e2e-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-- [Task flakiness detection and rerunning](https://nx.dev/docs/features/ci-features/flaky-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-### Set up CI (non-Github Actions CI)
-
-**Note:** This is only required if your CI provider is not GitHub Actions.
-
-Use the following command to configure a CI workflow for your workspace:
-
-```sh
-npx nx g ci-workflow
-```
-
-[Learn more about Nx on CI](https://nx.dev/docs/features/ci-features?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-## Install Nx Console
-
-Nx Console is an editor extension that enriches your developer experience. It lets you run tasks, generate code, and improves code autocompletion in your IDE. It is available for VSCode and IntelliJ.
-
-[Install Nx Console &raquo;](https://nx.dev/docs/getting-started/editor-setup?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-## 🔗 Learn More
-
-- [Nx Documentation](https://nx.dev/docs)
-- [Crafting Your Workspace Tutorial](https://nx.dev/docs/getting-started/tutorials/crafting-your-workspace)
-- [Module Boundaries](https://nx.dev/docs/features/enforce-module-boundaries)
-- [Releasing Packages](https://nx.dev/docs/features/manage-releases)
-- [Nx Plugins](https://nx.dev/docs/concepts/nx-plugins)
-- [Nx Cloud](https://nx.dev/nx-cloud)
-
-## 💬 Community
-
-Join the Nx community:
-
-- [Discord](https://go.nx.dev/community)
-- [X (Twitter)](https://twitter.com/nxdevtools)
-- [LinkedIn](https://www.linkedin.com/company/nrwl)
-- [YouTube](https://www.youtube.com/@nxdevtools)
-- [Blog](https://nx.dev/blog)
+Com a stack ativa, execute `node tools/smoke.mjs` para conferir o PostgreSQL, o fluxo de comparação, a busca e o 404 via HTTP. O CI também executa essa verificação pelo Compose.
