@@ -11,6 +11,8 @@ const brand = await page(base + '/marcas/vapid');
 assert.match(brand, /<h1[^>]*>Vapid Motor Company<\/h1>/);
 assert(brand.includes(base + '/veiculos/ganado#comparacao'));
 const vehicle = await page(base + '/veiculos/ganado');
+const kitCar = await page(base + '/veiculos/reynolds-kit-car');
+assert(kitCar.includes('Na foto: Kellison J4R de competição'));
 assert(
   vehicle.includes('id="comparacao"') &&
     vehicle.includes('Possível inspiração'),

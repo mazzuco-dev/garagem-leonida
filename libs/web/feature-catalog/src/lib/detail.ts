@@ -42,6 +42,11 @@ export class DetailPage {
       model: this.data!.realModels.find(
         (m) => m.id === comparison.realModelId,
       )!,
+      photoGallery: this.data!.sources.find(
+        (source) =>
+          source.type === 'Galeria fotográfica' &&
+          comparison.sourceIds.includes(source.id),
+      ),
     })) ?? [];
   readonly labels: Record<string, string> = {
     analogue: 'Referência visual',

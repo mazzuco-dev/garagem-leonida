@@ -108,6 +108,10 @@
                     [attr.aria-label]="'Ampliar foto de ' + modelName(m)"
                     ><garage-photo [asset]="photo"
                   /></a>
+                } @else if (item.photoGallery?.url; as galleryUrl) {
+                  <a class="photo-pending" [href]="galleryUrl">
+                    Ver fotos de {{ modelName(m) }} na fonte
+                  </a>
                 } @else {
                   <p class="photo-pending">Foto de referência em pesquisa</p>
                 }

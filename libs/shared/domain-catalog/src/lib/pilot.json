@@ -14736,7 +14736,8 @@
       "assetIds": [],
       "sourceIds": [
         "ficha-calder",
-        "referencia-calder-cb69"
+        "referencia-calder-cb69",
+        "galeria-real-horizon-pc60"
       ],
       "status": "published"
     },
@@ -14783,7 +14784,8 @@
       "assetIds": [],
       "sourceIds": [
         "ficha-marquis",
-        "referencia-calder-marquis"
+        "referencia-calder-marquis",
+        "galeria-real-adjutor-iate-a-vela"
       ],
       "status": "published"
     },
@@ -14830,7 +14832,8 @@
       "assetIds": [],
       "sourceIds": [
         "ficha-torlan",
-        "referencia-calder-torlan"
+        "referencia-calder-torlan",
+        "galeria-real-azimut-atlantis-45"
       ],
       "status": "published"
     },
@@ -15072,7 +15075,8 @@
       ],
       "assetIds": [],
       "sourceIds": [
-        "ficha-kayak"
+        "ficha-kayak",
+        "galeria-real-crescent-ultralite"
       ],
       "status": "published"
     },
@@ -15660,7 +15664,8 @@
       "assetIds": [],
       "sourceIds": [
         "ficha-erode",
-        "referencia-del-perro-erode"
+        "referencia-del-perro-erode",
+        "galeria-real-crestline-rs-75-50"
       ],
       "status": "published"
     },
@@ -18578,7 +18583,8 @@
       "sourceIds": [
         "ficha-squalo",
         "referencia-shitzu-squalo",
-        "gtabase-shitzu-squalo"
+        "gtabase-shitzu-squalo",
+        "galeria-real-chris-craft-stinger"
       ],
       "status": "published"
     },
@@ -19912,7 +19918,8 @@
       "sourceIds": [
         "ficha-trotter",
         "referencia-willard-95-trotter",
-        "gtabase-willard-95-trotter"
+        "gtabase-willard-95-trotter",
+        "galeria-real-rexhall-rose-air"
       ],
       "status": "published"
     },
@@ -21959,7 +21966,8 @@
       "assetIds": [],
       "sourceIds": [
         "ficha-torlan",
-        "referencia-calder-torlan"
+        "referencia-calder-torlan",
+        "galeria-real-azimut-atlantis-45"
       ],
       "status": "published"
     },
@@ -22055,7 +22063,8 @@
       "assetIds": [],
       "sourceIds": [
         "ficha-calder",
-        "referencia-calder-cb69"
+        "referencia-calder-cb69",
+        "galeria-real-horizon-pc60"
       ],
       "status": "published"
     },
@@ -23120,7 +23129,8 @@
       "assetIds": [],
       "sourceIds": [
         "ficha-erode",
-        "referencia-del-perro-erode"
+        "referencia-del-perro-erode",
+        "galeria-real-crestline-rs-75-50"
       ],
       "status": "published"
     },
@@ -23150,7 +23160,8 @@
       "assetIds": [],
       "sourceIds": [
         "ficha-erode",
-        "referencia-del-perro-erode"
+        "referencia-del-perro-erode",
+        "galeria-real-crestline-rs-75-50"
       ],
       "status": "published"
     },
@@ -27076,7 +27087,8 @@
       "sourceIds": [
         "ficha-squalo",
         "referencia-shitzu-squalo",
-        "gtabase-shitzu-squalo"
+        "gtabase-shitzu-squalo",
+        "galeria-real-chris-craft-stinger"
       ],
       "status": "published"
     },
@@ -27107,7 +27119,8 @@
       "sourceIds": [
         "ficha-squalo",
         "referencia-shitzu-squalo",
-        "gtabase-shitzu-squalo"
+        "gtabase-shitzu-squalo",
+        "galeria-real-chris-craft-stinger"
       ],
       "status": "published"
     },
@@ -27138,7 +27151,8 @@
       "sourceIds": [
         "ficha-squalo",
         "referencia-shitzu-squalo",
-        "gtabase-shitzu-squalo"
+        "gtabase-shitzu-squalo",
+        "galeria-real-chris-craft-stinger"
       ],
       "status": "published"
     },
@@ -40941,6 +40955,55 @@
       "title": "1992 Buick Skylark Sedan",
       "url": "https://www.flickr.com/photos/31411679@N08/28086837155",
       "locator": "aldenjewell · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/ · Conversão para WebP",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "galeria-real-horizon-pc60",
+      "type": "Galeria fotográfica",
+      "title": "Horizon Yachts · PC60",
+      "url": "https://horizonyacht.com/models/pc/pc60",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "galeria-real-adjutor-iate-a-vela",
+      "type": "Galeria fotográfica",
+      "title": "Northrop & Johnson · Adjutor de 85 pés",
+      "url": "https://www.northropandjohnson.com/yachts-for-sale/adjutor-85-yachting-developments",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "galeria-real-azimut-atlantis-45",
+      "type": "Galeria fotográfica",
+      "title": "Azimut Yachts · galeria do Atlantis 45",
+      "url": "https://azimutyachts.com/en/atlantis-series/atlantis-45/",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "galeria-real-crescent-ultralite",
+      "type": "Galeria fotográfica",
+      "title": "Crescent Kayaks · UltraLite Fishing Kayak",
+      "url": "https://www.crescentkayaks.com/product/ultralite-fishing-kayak/",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "galeria-real-crestline-rs-75-50",
+      "type": "Galeria fotográfica",
+      "title": "Crestline Bikes · RS 75/50 EEB",
+      "url": "https://crestlinebikes.com/shop/rs-7550/",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "galeria-real-chris-craft-stinger",
+      "type": "Galeria fotográfica",
+      "title": "Chris-Craft Stingers · história e fotografias da família Stinger",
+      "url": "https://www.chriscraftstingers.com/history.html",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "id": "galeria-real-rexhall-rose-air",
+      "type": "Galeria fotográfica",
+      "title": "Dream Finders RV · fotos do Rexhall Rose Air 2002",
+      "url": "https://dreamfindersrv.com/RV/7707444/BIG_PICS.htm",
       "checkedAt": "2026-11-26"
     }
   ],
