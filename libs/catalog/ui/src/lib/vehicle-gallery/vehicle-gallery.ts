@@ -5,7 +5,7 @@ import {
   linkedSignal,
   signal,
 } from '@angular/core';
-import { base, type IndexItem } from '@garage/catalog/domain';
+import { type IndexItem } from '@garage/catalog/domain';
 
 @Component({
   selector: 'garage-vehicle-gallery',
@@ -13,7 +13,6 @@ import { base, type IndexItem } from '@garage/catalog/domain';
   styleUrl: './vehicle-gallery.css',
 })
 export class VehicleGallery {
-  readonly base = base;
   readonly items = input.required<IndexItem[]>();
   readonly controls = input(true);
   readonly group = signal('all');

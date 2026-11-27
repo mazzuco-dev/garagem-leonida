@@ -3,7 +3,7 @@
 >
 <header>
   <nav aria-label="Principal">
-    <a class="identity" [href]="base">
+    <a class="identity" href="/">
       <span class="monogram" aria-hidden="true">RG</span>
       <span
         ><small>Refúgio Gamer</small><strong>Garagem de Leonida</strong></span
@@ -11,13 +11,13 @@
     </a>
     <div class="site-links">
       <a
-        [routerLink]="base + '/marcas'"
+        routerLink="/marcas"
         routerLinkActive="current"
         ariaCurrentWhenActive="location"
         >Marcas</a
       >
       <a
-        [routerLink]="base + '/veiculos'"
+        routerLink="/veiculos"
         routerLinkActive="current"
         ariaCurrentWhenActive="location"
         >Veículos</a

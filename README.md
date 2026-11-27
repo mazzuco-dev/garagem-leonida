@@ -11,7 +11,7 @@ cp .env.example .env
 docker compose up -d --build
 ```
 
-Abra [a ficha da Vapid](http://localhost:4000/garagem-de-leonida/marcas/vapid) ou [a entrada do catálogo](http://localhost:4000/garagem-de-leonida). O Compose aguarda o PostgreSQL e a API antes de iniciar o servidor web. Apenas a porta web é publicada. `docker compose down` preserva o volume do banco.
+Abra [a ficha da Vapid](http://localhost:4010/marcas/vapid) ou [a entrada do catálogo](http://localhost:4010/). O Compose aguarda o PostgreSQL e a API antes de iniciar o servidor web. Apenas a porta web é publicada. `docker compose down` preserva o volume do banco.
 
 ### Banco externo e domínio
 
@@ -21,9 +21,20 @@ Configure `DATABASE_URL` ou informe `PGHOST`, `PGPORT`, `PGDATABASE`, `PGUSER` e
 docker compose -f compose.yaml up -d --build
 ```
 
-Defina `SITE_URL` com a origem pública do site para o sitemap e a lista de hosts do SSR. `WEB_PORT` controla a porta no host. Em produção, termine o HTTPS no proxy que encaminha as requisições à web.
+Defina `SITE_URL` com a origem pública do site para o sitemap e a lista de hosts do SSR. Em produção, configure o proxy para encaminhar o tráfego para a porta interna 4000 de `web`. O Compose publica a porta externa `4010` do host e encaminha para a porta `4000` do contêiner. Ajuste `WEB_BIND` para escolher a interface de rede.
 
-Para testar no celular conectado à mesma rede, defina `WEB_BIND=0.0.0.0` e `SITE_URL=http://IP-DO-COMPUTADOR:4000` no arquivo `.env`. Reaplique `docker compose up -d` e abra essa origem no navegador do celular.
+Para testar no celular conectado à mesma rede, defina `WEB_BIND=0.0.0.0` e `SITE_URL=http://IP-DO-COMPUTADOR:4010` no arquivo `.env`. Reaplique `docker compose up -d` e abra essa origem no navegador do celular.
+
+## Deploy no Coolify
+
+1. Disponibilize a revisão desejada em uma branch Git acessível ao Coolify e aponte o DNS do site para o servidor.
+2. Crie uma aplicação a partir desse repositório, escolha **Docker Compose**, mantenha a raiz como diretório de build e selecione `/compose.yaml`. Esse arquivo sobe `web` e `api` e publica a porta `4010` do servidor. Essa porta precisa estar disponível.
+3. Provisione um PostgreSQL acessível pela API. Cadastre a conexão em `DATABASE_URL` como variável de execução, com usuário autorizado a criar a tabela `garage_releases`. Para um banco separado no mesmo servidor Coolify, conecte os recursos à mesma rede e use o hostname interno do banco. Se o painel atribuir outro hostname à API nessa rede, ajuste `API_ORIGIN` para `http://<hostname-da-api>:3000/api`.
+4. Configure `SITE_URL` em execução com a origem pública, por exemplo `https://garagem.exemplo.com`. Em **Domains**, selecione o serviço `web` e informe `https://garagem.exemplo.com:4000`. O navegador acessa o domínio em HTTPS e o proxy encaminha para a porta 4000 do contêiner.
+5. Para utilizar as imagens já publicadas, configure `MEDIA_CDN_URL=https://bucket.refugiogamer.com` como variável de build. Com o campo vazio, a aplicação serve os WebP incluídos na imagem Docker.
+6. Clique em **Deploy** e confira `/api/health` e `/marcas/vapid` no domínio público.
+
+[Docker Compose no Coolify](https://coolify.io/docs/applications/builds/docker-compose) · [PostgreSQL no Coolify](https://coolify.io/docs/databases/postgresql)
 
 ## Organização do workspace
 
@@ -55,22 +66,10 @@ npm exec nx -- serve web
 
 O arquivo `libs/catalog/domain/src/lib/pilot.json` é a origem editorial. O build pré-renderiza a entrada e as fichas publicadas. As listagens usam SSR por requisição para preservar filtros na URL. O navegador hidrata o HTML. A API guarda uma versão pública em JSONB por revisão de conteúdo, com inserção idempotente no início da aplicação. Publique web e API da mesma revisão.
 
-A busca global leva à listagem de veículos. Experimente `/garagem-de-leonida/veiculos?q=Ranchero`. O sitemap está em `/sitemap.xml` e a saúde da API em `/api/health`. A validação do catálogo confere o schema, referências, imagens e estados de publicação antes do deploy. As imagens e observações do piloto vêm do mockup e precisam de revisão editorial para publicação como evidência de jogo.
+A busca global leva à listagem de veículos. Experimente `/veiculos?q=Ranchero`. O sitemap está em `/sitemap.xml` e a saúde da API em `/api/health`. A validação do catálogo confere o schema, referências, imagens e estados de publicação antes do deploy. As imagens e observações do piloto vêm do mockup e precisam de revisão editorial para publicação como evidência de jogo.
 
 Com a stack ativa, execute `node tools/smoke.mjs` para conferir o PostgreSQL, o fluxo de comparação, a busca e o 404 via HTTP. O CI também executa essa verificação pelo Compose.
 
-## Fabricantes e mídia no Cloudflare R2
+## Imagens do catálogo
 
-Cada fabricante publicada tem pelo menos um veículo com fonte identificada e um arquivo `logo.webp`. As imagens de veículos e variantes usam o nome do modelo em snake_case. Os emblemas vêm da interface de GTA VI. Quando o emblema está em pesquisa, a pasta da marca recebe o ícone editorial de interrogação. As fichas incluem as fontes das imagens e dos modelos. [Catálogo de veículos do jogo](https://sixstarmods.com/wiki/vehicles/).
-
-Para publicar as imagens, associe um domínio personalizado ao bucket R2, ative-o e informe sua origem HTTPS em `MEDIA_CDN_URL`. Preencha `R2_BUCKET`, `R2_ACCOUNT_ID`, `AWS_ACCESS_KEY_ID` e `AWS_SECRET_ACCESS_KEY` no ambiente do publicador ou no arquivo local `.env`. As credenciais precisam de acesso de escrita no bucket escolhido. [Domínios personalizados no Cloudflare R2](https://developers.cloudflare.com/r2/buckets/public-buckets/).
-
-```sh
-npm ci
-node --env-file-if-exists=.env tools/media-cdn.mjs publish
-docker compose up -d --build --wait
-```
-
-O publicador envia somente as imagens do catálogo, com tipo WebP e cache de uma hora, e confere o SHA-256 dos bytes entregues pelo domínio público. Os arquivos ficam em `garagem-leonida/<marca>/`, com pastas e arquivos em snake_case, por exemplo `garagem-leonida/vapid/logo.webp` e `garagem-leonida/vapid/ganado.webp`. O bucket deste projeto é `refugio` e o domínio público é `https://bucket.refugiogamer.com`. O parâmetro de consulta `v` identifica a versão pelo hash do conteúdo e muda quando a imagem é atualizada. O build usa a mesma regra no HTML pré-renderizado, nos metadados e na API. Para desenvolvimento sem conta Cloudflare, deixe `MEDIA_CDN_URL` vazio e o servidor local entrega os arquivos.
-
-As imagens dos veículos reais ficam em `garagem-leonida/<marca>/comparacoes/`. Para publicar e verificar apenas essas imagens, execute `node --env-file=.env tools/media-cdn.mjs publish --comparacoes`. A ficha apresenta a fonte da fotografia, o crédito e a licença. Quando falta uma foto revisada, a comparação continua disponível em texto. As variantes identificam o modelo-base usado na análise.
+Os emblemas, veículos e fotos de comparação ficam em `apps/web/public/media/marcas`. As fichas mostram os créditos, a fonte e a licença de cada foto. Com `MEDIA_CDN_URL` configurada, o build aponta o catálogo para as URLs públicas correspondentes e usa um hash do arquivo local para versionar o cache. As fotos precisam estar disponíveis na CDN antes de usar essa opção.

@@ -1,6 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { Catalog, base, modelName, vehicleIndex } from '@garage/catalog/domain';
+import { Catalog, modelName, vehicleIndex } from '@garage/catalog/domain';
 import {
   CatalogPanel,
   CatalogPhoto,
@@ -19,17 +19,15 @@ export class DetailPage {
   readonly brand = this.data?.brands[0];
   readonly vehiclePage = this.route.snapshot.data['kind'] === 'veiculos';
   readonly vehicle = this.data?.vehicles[0];
-  readonly base = base;
   readonly modelName = modelName;
   readonly url =
-    base +
     '/' +
     this.route.snapshot.data['kind'] +
     '/' +
     this.route.snapshot.paramMap.get('slug');
   readonly gallery =
     this.data && !this.vehiclePage ? vehicleIndex(this.data) : [];
-  readonly brandGallery = base + '/marcas/' + this.brand?.slug + '#veiculos';
+  readonly brandGallery = '/marcas/' + this.brand?.slug + '#veiculos';
   readonly cover = this.asset(
     (!this.vehiclePage && this.brand?.heroAssetId) || this.vehicle?.assetIds[0],
   );

@@ -26,7 +26,7 @@
       </p>
     </div>
     @if (coverBrand; as featured) {
-      <a class="cover-link" [href]="base + '/marcas/' + featured.slug"
+      <a class="cover-link" [href]="'/marcas/' + featured.slug"
         >{{ featured.name }} <span aria-hidden="true">↗</span></a
       >
     }
@@ -63,15 +63,13 @@
           >
         }
         <button class="action">Filtrar</button
-        ><a [href]="base + '/' + kind">Limpar filtros</a>
+        ><a [href]="'/' + kind">Limpar filtros</a>
       </form>
     }
     @if (kind !== 'veiculos') {
       @if (kind === 'home') {
         <h2>Fabricantes</h2>
-        <a class="brand-directory" [href]="base + '/marcas'"
-          >Ver todas as marcas →</a
-        >
+        <a class="brand-directory" href="/marcas">Ver todas as marcas →</a>
       }
       @if (kind === 'marcas') {
         <h2>
@@ -83,7 +81,7 @@
           b of kind === 'home' ? brands().slice(0, 6) : brands();
           track b.id
         ) {
-          <a class="brand-tile" [href]="base + '/marcas/' + b.slug">
+          <a class="brand-tile" [href]="'/marcas/' + b.slug">
             <div class="emblem-frame">
               @if (b.logo) {
                 <img
@@ -116,9 +114,7 @@
         [controls]="kind !== 'home'"
       />
       @if (kind === 'home') {
-        <a class="brand-directory" [href]="base + '/veiculos'"
-          >Ver todos os veículos →</a
-        >
+        <a class="brand-directory" href="/veiculos">Ver todos os veículos →</a>
       }
     }
   </div>

@@ -5,7 +5,7 @@ COPY package*.json ./
 RUN npm ci --no-audit --no-fund
 COPY . .
 ARG MEDIA_CDN_URL
-RUN npm exec nx -- run catalog-domain:validate && node tools/media-cdn.mjs prepare && npm exec nx -- run-many -t build
+RUN npm exec nx -- run catalog-domain:validate && node tools/prepare-media-urls.mjs && npm exec nx -- run-many -t build
 
 FROM node:24-bookworm-slim AS api
 ENV NODE_ENV=production

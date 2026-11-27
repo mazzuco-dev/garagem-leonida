@@ -7,11 +7,7 @@ import {
 import express from 'express';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import {
-  base,
-  editorialSnapshot,
-  publicCatalog,
-} from '@garage/catalog/domain';
+import { editorialSnapshot, publicCatalog } from '@garage/catalog/domain';
 
 const app = express();
 const publicOrigin = new URL(
@@ -21,6 +17,15 @@ const angular = new AngularNodeAppEngine({
   allowedHosts: [publicOrigin.hostname, 'localhost', '127.0.0.1'],
 });
 const api = process.env['API_ORIGIN'] || 'http://localhost:3000/api';
+const legacyPrefix = '/garagem-de-leonida';
+app.get(
+  /^\/garagem-de-leonida(?:\/(?:marcas|veiculos)(?:\/[a-z0-9-]+)?)?\/?$/,
+  (req, res) => {
+    const path = req.path.slice(legacyPrefix.length) || '/';
+    const query = req.originalUrl.slice(req.path.length);
+    res.redirect(308, path + query);
+  },
+);
 app.get('/api/*', async (req, res, next) => {
   try {
     const upstream = await fetch(api + req.originalUrl.slice(4), {
@@ -37,11 +42,11 @@ app.get('/api/*', async (req, res, next) => {
 app.get('/sitemap.xml', (_req, res) => {
   const data = publicCatalog(editorialSnapshot);
   const paths = [
-    base,
-    base + '/marcas',
-    base + '/veiculos',
-    ...data.brands.map((b) => base + '/marcas/' + b.slug),
-    ...data.vehicles.map((v) => base + '/veiculos/' + v.slug),
+    '/',
+    '/marcas',
+    '/veiculos',
+    ...data.brands.map((b) => '/marcas/' + b.slug),
+    ...data.vehicles.map((v) => '/veiculos/' + v.slug),
   ];
   res
     .type('xml')

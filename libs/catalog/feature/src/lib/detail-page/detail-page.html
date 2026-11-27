@@ -9,7 +9,7 @@
       />
     }
     <nav aria-label="Trilha de navegação" class="crumb">
-      <a [href]="base + '/marcas'">Marcas</a>
+      <a href="/marcas">Marcas</a>
       <span aria-hidden="true">/</span>
       @if (vehiclePage && vehicle) {
         <a [href]="brandGallery">{{ brand.name }}</a>
@@ -137,6 +137,6 @@
 } @else {
   <section class="below">
     <h1>Página não encontrada</h1>
-    <a [href]="base + '/marcas'">Ver marcas</a>
+    <a href="/marcas">Ver marcas</a>
   </section>
 }

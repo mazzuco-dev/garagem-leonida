@@ -6,7 +6,6 @@ import {
   RouterLinkActive,
 } from '@angular/router';
 import { SearchBox } from '@garage/catalog/ui';
-import { base } from '@garage/catalog/domain';
 
 @Component({
   selector: 'app-root',
@@ -14,6 +13,5 @@ import { base } from '@garage/catalog/domain';
   templateUrl: './app.html',
 })
 export class App {
-  readonly base = base;
   readonly router = inject(Router);
 }

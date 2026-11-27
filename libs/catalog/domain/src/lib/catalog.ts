@@ -1,6 +1,5 @@
 import type { Catalog } from './contracts';
 export type * from './contracts';
-export const base = '/garagem-de-leonida';
 
 export function publicCatalog(data: Catalog): Catalog {
   const documentedVehicles = data.vehicles.filter(

@@ -2,7 +2,7 @@ import { Component, computed, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router } from '@angular/router';
 import { CatalogIndex } from '@garage/catalog/data-access-http';
-import { base, normalize, search } from '@garage/catalog/domain';
+import { normalize, search } from '@garage/catalog/domain';
 import { VehicleGallery, SearchBox } from '@garage/catalog/ui';
 
 @Component({
@@ -22,7 +22,6 @@ export class ListPage {
   readonly q = computed(() => this.params().get('q') ?? '');
   readonly marca = computed(() => this.params().get('marca') ?? '');
   readonly classe = computed(() => this.params().get('classe') ?? '');
-  readonly base = base;
   readonly classes = [...new Set(this.index.vehicles.map((v) => v.category))];
   readonly brands = computed(() =>
     this.index.brands.filter(

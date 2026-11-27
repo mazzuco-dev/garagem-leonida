@@ -17,7 +17,7 @@
 }
 <div #grid class="vehicle-grid" tabindex="-1">
   @for (v of visible(); track v.slug) {
-    <a class="vehicle-card" [href]="base + '/veiculos/' + v.slug">
+    <a class="vehicle-card" [href]="'/veiculos/' + v.slug">
       @if (v.photo; as photo) {
         <img
           loading="lazy"
