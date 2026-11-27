@@ -1,17 +1,28 @@
 # Garagem de Leonida
 
-Catálogo editorial de veículos e marcas. A ficha piloto reproduz o layout da Vapid com componentes Angular próprios, ilustrações locais e comparação com o Ford Ranchero 1970.
+Catálogo editorial do Refúgio Gamer sobre os veículos de GTA VI. A edição atual reúne 74 marcas e 553 veículos. As fichas de fabricantes dão acesso aos seus veículos, e cada ficha de veículo apresenta fontes e comparações com possíveis inspirações reais.
 
 ## Subir com Docker
 
-Copie a configuração e defina uma senha em `PGPASSWORD` no arquivo criado.
+Na raiz do repositório, crie o arquivo de configuração local caso ele ainda não exista.
 
 ```sh
-cp .env.example .env
-docker compose up -d --build
+cp -n .env.example .env
 ```
 
-Abra [a ficha da Vapid](http://localhost:4010/marcas/vapid) ou [a entrada do catálogo](http://localhost:4010/). O Compose aguarda o PostgreSQL e a API antes de iniciar o servidor web. Apenas a porta web é publicada. `docker compose down` preserva o volume do banco.
+Defina `PGPASSWORD` no `.env`. Em seguida, inicie o PostgreSQL, a API e o servidor web e aguarde as verificações de saúde.
+
+```sh
+docker compose up -d --build --wait
+```
+
+Abra o [catálogo local](http://localhost:4010/). Para explorar o conteúdo, siga estes caminhos.
+
+- Acesse o [diretório de marcas](http://localhost:4010/marcas) e selecione um fabricante para ver sua galeria.
+- Na [lista de veículos](http://localhost:4010/veiculos), busque por nome ou modelo real e filtre por marca e classe. A [busca por Ranchero na Vapid](http://localhost:4010/veiculos?q=Ranchero&marca=vapid) leva ao Ganado.
+- Abra a [ficha do Ganado](http://localhost:4010/veiculos/ganado) para consultar sua história, a comparação com o Ford Ranchero 1970 e as fontes.
+
+O Compose publica apenas a porta web. Para mudar a porta local, ajuste `WEB_PORT` e atualize `SITE_URL` no `.env`. Para encerrar os serviços e preservar o volume do banco, execute `docker compose down`.
 
 ### Banco externo e domínio
 
@@ -54,7 +65,7 @@ As skills oficiais de [Angular](https://github.com/angular/skills/tree/8be7db32d
 
 ## Desenvolvimento
 
-Use Node.js 24 e npm. Com PostgreSQL acessível, exporte as variáveis de conexão no terminal da API. Sem `API_ORIGIN`, a web usa a API em `http://localhost:3000/api`.
+Use Node.js 24 e npm. Para executar a API fora do Docker, exporte `DATABASE_URL` ou as variáveis `PG*` no terminal da API. Use um PostgreSQL acessível a partir do host. O endereço `db` do Compose só resolve na rede dos contêineres. Sem `API_ORIGIN`, a web usa a API em `http://localhost:3000/api`.
 
 ```sh
 npm ci
@@ -64,11 +75,17 @@ npm exec nx -- serve api
 npm exec nx -- serve web
 ```
 
-O arquivo `libs/catalog/domain/src/lib/pilot.json` é a origem editorial. O build pré-renderiza a entrada e as fichas publicadas. As listagens usam SSR por requisição para preservar filtros na URL. O navegador hidrata o HTML. A API guarda uma versão pública em JSONB por revisão de conteúdo, com inserção idempotente no início da aplicação. Publique web e API da mesma revisão.
+## Conteúdo e publicação
 
-A busca global leva à listagem de veículos. Experimente `/veiculos?q=Ranchero`. O sitemap está em `/sitemap.xml` e a saúde da API em `/api/health`. A validação do catálogo confere o schema, referências, imagens e estados de publicação antes do deploy. As imagens e observações do piloto vêm do mockup e precisam de revisão editorial para publicação como evidência de jogo.
+Marcas, veículos, comparações e fontes são editados em [pilot.json](libs/catalog/domain/src/lib/pilot.json). Para conferir o schema, as referências, as imagens e os estados de publicação após uma edição, execute `npm exec nx -- run catalog-domain:validate`.
 
-Com a stack ativa, execute `node tools/smoke.mjs` para conferir o PostgreSQL, o fluxo de comparação, a busca e o 404 via HTTP. O CI também executa essa verificação pelo Compose.
+O build pré-renderiza a entrada e as fichas publicadas. As listagens usam SSR por requisição para preservar filtros na URL. O navegador hidrata o HTML. A API guarda uma versão pública em JSONB por revisão de conteúdo, com inserção idempotente no início da aplicação. Publique web e API da mesma revisão.
+
+## Verificação da aplicação
+
+Com a stack Docker ativa, execute `node tools/smoke.mjs` para verificar por HTTP a conexão com o banco, as fichas, a busca com filtros, as respostas 404, o sitemap e os redirecionamentos do antigo prefixo `/garagem-de-leonida`. O script usa `http://localhost:4010` por padrão. Se alterou a origem, exporte `SITE_URL` no terminal antes de executá-lo. O CI também executa essa verificação pelo Compose.
+
+Para uma consulta rápida, abra a [saúde da API](http://localhost:4010/api/health), o [índice público em JSON](http://localhost:4010/api/index) ou o [sitemap](http://localhost:4010/sitemap.xml).
 
 ## Imagens do catálogo
 
