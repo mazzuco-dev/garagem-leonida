@@ -32,25 +32,80 @@ dl > div {
   grid-template-columns: minmax(8rem, 26%) 1fr;
   gap: 1rem;
 }
+#desempenho dl {
+  margin-block: 1rem;
+}
+#desempenho dl > div + div {
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+#desempenho :is(dl, small) + p {
+  margin-top: clamp(1.5rem, 3vw, 2rem);
+}
 dt,
 strong {
   color: var(--accent);
 }
 figure {
   margin: 0;
+  min-width: 0;
+}
+.map-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+.map-controls button {
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0.5rem;
+  font: inherit;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: inherit;
+}
+.map-controls button:disabled {
+  opacity: 0.5;
+}
+.map-controls output {
+  min-width: 4ch;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.map-viewport {
+  width: 100%;
+  aspect-ratio: 1800 / 2465;
+  overflow: auto;
+}
+.map-viewport.zoomed {
+  cursor: grab;
+  user-select: none;
+}
+.map-viewport.zoomed:active {
+  cursor: grabbing;
 }
 .map {
   position: relative;
   isolation: isolate;
+  container-type: inline-size;
 }
 .map img {
   display: block;
   width: 100%;
   height: auto;
 }
-.spot {
+.map-point {
+  display: flex;
+  align-items: center;
   position: absolute;
   transform: translate(-50%, -50%);
+}
+.spot {
+  flex: none;
   aspect-ratio: 1;
   display: grid;
   place-items: center;
@@ -66,12 +121,38 @@ figure {
     transparent 72%
   );
 }
-.locations label,
-.locations select {
-  display: block;
+[data-kind='reports'] {
+  --heat-hue: 35;
 }
-.locations select,
-.locations button {
+[data-kind='photos'] {
+  --heat-hue: 320;
+}
+[data-kind='community'] {
+  --heat-hue: 176;
+}
+[data-kind='parking'] {
+  --heat-hue: 212;
+}
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.map-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.swatch {
+  width: 0.8rem;
+  height: 0.8rem;
+  background: hsl(var(--heat-hue) 100% 55%);
+  border-radius: 50%;
+}
+.locations > div > button {
   margin: 0.4rem 0 0.9rem;
   padding: 0.55rem;
   font: inherit;
@@ -89,5 +170,8 @@ figcaption {
   }
   dl > div {
     gap: 0.25rem;
+  }
+  #desempenho dl > div {
+    gap: 0.5rem;
   }
 }

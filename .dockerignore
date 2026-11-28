@@ -4,6 +4,7 @@
 .angular
 node_modules
 dist
+tmp/adsense
 .env*
 .agents
 .codex

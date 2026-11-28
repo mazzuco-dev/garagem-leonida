@@ -58,33 +58,9 @@
     </div>
   </section>
   @if (vehiclePage && vehicle) {
-    <nav class="tabs" aria-label="Seções do veículo">
-      <a [href]="url + '#onde-encontrar'">Onde encontrar</a>
-      @if (data.measurements?.length) {
-        <a [href]="url + '#desempenho'">Desempenho</a>
-      }
-      @if (data.relatedVehicles?.length) {
-        <a [href]="url + '#variantes'">Variantes</a>
-      }
-      @if (comparisons.length) {
-        <a [href]="url + '#comparacao'">Inspirações</a>
-      }
-    </nav>
-    <div class="panels"><garage-vehicle-evidence [data]="data" /></div>
-    @if (data.relatedVehicles?.length) {
-      <div class="panels">
-        <garage-panel id="variantes" heading="Modelo e variantes">
-          @for (v of data.relatedVehicles; track v.slug) {
-            <p>
-              <a [href]="'/veiculos/' + v.slug">{{ v.name }}</a>
-            </p>
-          }
-        </garage-panel>
-      </div>
-    }
     @if (comparisons.length) {
       <div class="panels">
-        <garage-panel id="comparacao" heading="Inspiração no mundo real">
+        <garage-panel id="comparacao" heading="Inspirações">
           @for (item of comparisons; track item.comparison.id) {
             @let c = item.comparison;
             <garage-comparison-gallery
@@ -107,13 +83,19 @@
         </garage-panel>
       </div>
     }
+    <div class="panels"><garage-vehicle-evidence [data]="data" /></div>
+    @if (data.relatedVehicles?.length) {
+      <div class="panels">
+        <garage-panel id="variantes" heading="Modelo e variantes">
+          @for (v of data.relatedVehicles; track v.slug) {
+            <p>
+              <a [href]="'/veiculos/' + v.slug">{{ v.name }}</a>
+            </p>
+          }
+        </garage-panel>
+      </div>
+    }
   } @else {
-    <nav class="tabs" aria-label="Seções da marca">
-      <a [href]="url + '#veiculos'">Veículos</a>
-      @if (data.appearances.length) {
-        <a [href]="url + '#visao-geral'">A marca em Leonida</a>
-      }
-    </nav>
     <section class="below" id="veiculos">
       <h2>
         Veículos da marca

@@ -1,13 +1,13 @@
 @if (controls() && items().length) {
   <div class="gallery-toolbar">
     <label
-      >Exibir
+      >Versão
       <select
         #groupSelect
         [value]="group()"
         (change)="group.set(groupSelect.value)"
       >
-        <option value="all">Todos os veículos</option>
+        <option value="all">Todas as versões</option>
         <option value="models">Modelos-base</option>
         <option value="variants">Variantes</option>
       </select>
@@ -29,9 +29,7 @@
         />
       }
       <div>
-        <small
-          >{{ v.brand }} · {{ v.isVariant ? 'Variante' : v.category }}</small
-        >
+        <small>{{ v.brand }} · {{ v.category }}</small>
         <strong>{{ v.name }}</strong>
         @if (v.models[0]; as model) {
           <span>{{ model.label }}</span>

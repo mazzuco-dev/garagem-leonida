@@ -26,5 +26,50 @@
     <garage-search />
   </nav>
 </header>
+@if (
+  analytics.available() && (analytics.choice() === null || analytics.editing())
+) {
+  <section
+    class="analytics-choice"
+    aria-labelledby="metrics-title"
+    id="preferencias-metricas"
+  >
+    <div>
+      <h2 #metricsTitle id="metrics-title" tabindex="-1">Métricas de uso</h2>
+      <p>
+        Você permite que o Google Analytics use cookies para medir as visitas ao
+        catálogo? Você pode mudar sua escolha no rodapé.
+      </p>
+    </div>
+    @if (analytics.editing() && analytics.choice()) {
+      <p>
+        Métricas
+        {{
+          analytics.choice() === 'granted' ? 'ativadas' : 'desativadas'
+        }}
+        neste navegador.
+      </p>
+    }
+    <div class="analytics-actions">
+      <button type="button" (click)="analytics.choose('denied')">
+        Recusar
+      </button>
+      <button type="button" (click)="analytics.choose('granted')">
+        Aceitar
+      </button>
+    </div>
+  </section>
+}
 <main id="conteudo"><router-outlet /></main>
-<footer>Refúgio Gamer <span>/</span> Garagem de Leonida</footer>
+<footer>
+  Refúgio Gamer <span>/</span> Garagem de Leonida
+  @if (analytics.available() && analytics.choice() !== null) {
+    <button
+      class="analytics-preferences"
+      type="button"
+      (click)="openAnalyticsPreferences()"
+    >
+      Preferências de métricas
+    </button>
+  }
+</footer>

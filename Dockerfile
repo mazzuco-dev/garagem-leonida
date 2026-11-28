@@ -5,6 +5,8 @@ COPY package*.json ./
 RUN npm ci --no-audit --no-fund
 COPY . .
 ARG MEDIA_CDN_URL
+ARG GA4_MEASUREMENT_ID
+ARG ADSENSE_PUBLISHER_ID
 RUN npm exec nx -- run catalog-domain:validate && node tools/prepare-media-urls.mjs && npm exec nx -- run-many -t build
 
 FROM node:24-bookworm-slim AS api

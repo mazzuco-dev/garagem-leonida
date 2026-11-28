@@ -27,11 +27,6 @@ export class DetailPage {
   readonly vehiclePage = this.route.snapshot.data['kind'] === 'veiculos';
   readonly vehicle = this.data?.vehicles[0];
   readonly modelName = modelName;
-  readonly url =
-    '/' +
-    this.route.snapshot.data['kind'] +
-    '/' +
-    this.route.snapshot.paramMap.get('slug');
   readonly gallery =
     this.data && !this.vehiclePage ? vehicleIndex(this.data) : [];
   readonly brandGallery = '/marcas/' + this.brand?.slug + '#veiculos';

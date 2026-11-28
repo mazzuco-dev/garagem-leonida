@@ -1,7 +1,47 @@
 import { NgTemplateOutlet } from '@angular/common';
-import { Component, computed, input, signal } from '@angular/core';
+import {
+  afterNextRender,
+  Component,
+  computed,
+  inject,
+  Injector,
+  input,
+  signal,
+} from '@angular/core';
 import type { Catalog, Measurement } from '@garage/catalog/domain';
 import { CatalogPanel } from '@garage/catalog/ui';
+
+const mapLegend: ReadonlyArray<{
+  kind: string;
+  label: string;
+  singular: string;
+  plural: string;
+}> = [
+  {
+    kind: 'reports',
+    label: 'Avistamentos',
+    singular: 'aparição',
+    plural: 'aparições',
+  },
+  {
+    kind: 'photos',
+    label: 'Avistamentos com imagem',
+    singular: 'registro com imagem',
+    plural: 'registros com imagem',
+  },
+  {
+    kind: 'community',
+    label: 'Mapa comunitário',
+    singular: 'local comunitário',
+    plural: 'locais comunitários',
+  },
+  {
+    kind: 'parking',
+    label: 'Estacionamento',
+    singular: 'posição de estacionamento',
+    plural: 'posições de estacionamento',
+  },
+];
 
 @Component({
   selector: 'garage-vehicle-evidence',
@@ -11,8 +51,54 @@ import { CatalogPanel } from '@garage/catalog/ui';
 })
 export class VehicleEvidence {
   readonly data = input.required<Catalog>();
-  readonly selection = signal('');
   readonly revealed = signal(false);
+  readonly zoom = signal(100);
+  readonly maxZoom = 400;
+  private readonly injector = inject(Injector);
+  protected drag: { x: number; y: number; left: number; top: number } | null =
+    null;
+
+  protected setZoom(percent: number, viewport: HTMLElement) {
+    const centerX =
+      (viewport.scrollLeft + viewport.clientWidth / 2) / viewport.scrollWidth;
+    const centerY =
+      (viewport.scrollTop + viewport.clientHeight / 2) / viewport.scrollHeight;
+    this.zoom.set(percent);
+    afterNextRender(
+      () => {
+        viewport.scrollTo(
+          centerX * viewport.scrollWidth - viewport.clientWidth / 2,
+          centerY * viewport.scrollHeight - viewport.clientHeight / 2,
+        );
+      },
+      { injector: this.injector },
+    );
+  }
+
+  protected beginPan(event: PointerEvent, viewport: HTMLElement) {
+    if (
+      this.zoom() === 100 ||
+      event.pointerType !== 'mouse' ||
+      event.button !== 0
+    )
+      return;
+    viewport.setPointerCapture(event.pointerId);
+    this.drag = {
+      x: event.clientX,
+      y: event.clientY,
+      left: viewport.scrollLeft,
+      top: viewport.scrollTop,
+    };
+  }
+
+  protected pan(event: PointerEvent, viewport: HTMLElement) {
+    if (this.drag && viewport.hasPointerCapture(event.pointerId)) {
+      viewport.scrollTo(
+        this.drag.left + this.drag.x - event.clientX,
+        this.drag.top + this.drag.y - event.clientY,
+      );
+    }
+  }
   readonly hasHiddenLocations = computed(
     () =>
       !!(
@@ -21,63 +107,64 @@ export class VehicleEvidence {
       ) ||
       !!this.data().acquisitions?.some((a) => a.hasSpoiler && a.observedAtId),
   );
-  readonly layers = computed(() => {
-    const layers = [];
-    const counts = new Map<string, number>();
+  readonly mapGroups = computed(() => {
+    const groups = mapLegend.map((entry) => ({
+      ...entry,
+      counts: new Map<string, number>(),
+      sourceIds: new Set<string>(),
+    }));
+    const byKind = new Map(groups.map((group) => [group.kind, group]));
+    const reports = byKind.get('reports')!.counts;
     for (const row of this.data().acquisitions ?? []) {
-      if (row.observedAtId && (!row.hasSpoiler || this.revealed()))
-        counts.set(row.observedAtId, (counts.get(row.observedAtId) ?? 0) + 1);
-    }
-    if (counts.size)
-      layers.push({
-        id: 'reports',
-        kind: 'reports',
-        label: 'Avistamentos',
-        counts,
-        sourceIds: [] as string[],
-      });
-    if (!this.data().vehicles[0]?.lore.hasSpoiler || this.revealed()) {
-      for (const s of this.data().mapSurveys ?? []) {
-        layers.push({
-          id: s.id,
-          label:
-            s.kind === 'photos'
-              ? 'Avistamentos com imagem'
-              : s.kind === 'parking'
-                ? 'Estacionamento'
-                : 'Mapa comunitário',
-          kind: s.kind,
-          counts: new Map(s.cells.map((cell) => [cell.locationId, cell.count])),
-          sourceIds: s.sourceIds,
-        });
+      if (row.observedAtId && (!row.hasSpoiler || this.revealed())) {
+        reports.set(row.observedAtId, (reports.get(row.observedAtId) ?? 0) + 1);
       }
     }
-    const order = ['reports', 'photos', 'community', 'parking'];
-    return layers.sort((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind));
+    if (!this.data().vehicles[0]?.lore.hasSpoiler || this.revealed()) {
+      for (const survey of this.data().mapSurveys ?? []) {
+        const group = byKind.get(survey.kind);
+        if (!group) continue;
+        for (const cell of survey.cells) {
+          group.counts.set(
+            cell.locationId,
+            (group.counts.get(cell.locationId) ?? 0) + cell.count,
+          );
+        }
+        for (const id of survey.sourceIds) group.sourceIds.add(id);
+      }
+    }
+    return groups.filter((group) => group.counts.size);
   });
-  readonly layer = computed(
-    () =>
-      this.layers().find((l) => l.id === this.selection()) ??
-      this.layers().at(0),
-  );
   readonly points = computed(() => {
-    const counts = this.layer()?.counts ?? new Map<string, number>();
-    return (this.data().mapLocations ?? [])
-      .filter((loc) => counts.has(loc.id))
-      .map((loc) => {
-        const count = counts.get(loc.id)!;
-        return {
-          ...loc,
-          count,
-          size: Math.min(10.2, 5.5 + Math.log2(count) * 1.2),
-          hue: Math.max(1, 48 - Math.log2(count) * 10),
-        };
-      })
-      .sort((a, b) => b.count - a.count);
+    const groups = this.mapGroups();
+    return (this.data().mapLocations ?? []).flatMap((location) => {
+      const marks = groups.flatMap((group) => {
+        const count = group.counts.get(location.id);
+        if (!count) return [];
+        return [
+          {
+            kind: group.kind,
+            count,
+            description: `${count} ${count === 1 ? group.singular : group.plural}`,
+            size: Math.min(10.2, 5.5 + Math.log2(count) * 1.2),
+          },
+        ];
+      });
+      return marks.length
+        ? [
+            {
+              ...location,
+              marks,
+              summary: marks.map((mark) => mark.description).join(' · '),
+            },
+          ]
+        : [];
+    });
   });
   readonly measurementGroups = computed(() => {
     const groups = new Map<string, Measurement[]>();
     for (const row of this.data().measurements ?? []) {
+      if (row.origin === 'Ficha de terceiros') continue;
       const key = JSON.stringify([
         row.origin,
         row.setup,

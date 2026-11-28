@@ -35,13 +35,25 @@ assert(
 );
 const citrus = await page('/veiculos/vapid-citrus-ganado');
 assert(citrus.includes('2 aparições'));
+const devanity = await page('/veiculos/albany-59-devanity');
+const map = devanity.split('class="map-viewport"')[1]?.split('<figcaption')[0];
+assert(map?.includes('/media/mapas/leonida.webp'));
+for (const kind of ['photos', 'community', 'parking']) {
+  assert.match(map, new RegExp(`class="spot"[^>]*data-kind="${kind}"`));
+}
+assert(!devanity.includes('Dados do mapa'));
 assert(citrus.includes('Citrus Ganado') && citrus.includes('id="desempenho"'));
 const cavalcade = await page('/veiculos/albany-cavalcade-xl');
 assert(
   cavalcade.includes('Estacionamento') &&
     cavalcade.includes('/media/mapas/leonida.webp'),
 );
-assert(vehicle.indexOf('id="comparacao"') < vehicle.indexOf('id="fontes"'));
+const sections = ['comparacao', 'desempenho', 'onde-encontrar'].map((id) =>
+  vehicle.indexOf(`id="${id}"`),
+);
+assert(sections[0] >= 0 && sections[0] < sections[1] && sections[1] < sections[2]);
+assert(!vehicle.includes('class="tabs"') && !brand.includes('class="tabs"'));
+assert(vehicle.includes('aria-label="Aumentar zoom"'));
 assert(vehicle.includes('href="/marcas/vapid#veiculos"'));
 assert(
   vehicle.includes('Ford Ranchero 1970') && vehicle.includes('Mercury Cougar'),

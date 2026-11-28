@@ -1,3 +1,36 @@
+@if (measurementGroups().length) {
+  <garage-panel id="desempenho" heading="Desempenho">
+    @for (group of measurementGroups(); track group[0].id) {
+      @let protocol = group[0];
+      <p>{{ protocol.origin }} · {{ protocol.setup }}</p>
+      <dl>
+        @for (m of group; track m.id) {
+          <div>
+            <dt>{{ m.metric }}</dt>
+            <dd>
+              <strong>{{ number.format(m.value) }} {{ m.unit }}</strong>
+            </dd>
+          </div>
+        }
+      </dl>
+      @if (protocol.testedAt) {
+        <small>Teste em {{ protocol.testedAt }}</small>
+      }
+      @for (id of protocol.sourceIds; track id) {
+        @if (sources().get(id); as s) {
+          <small>
+            @if (s.url) {
+              <a [href]="s.url">{{ s.title }}</a>
+            } @else {
+              {{ s.title }}
+            }
+            · {{ s.checkedAt }}</small
+          >
+        }
+      }
+    }
+  </garage-panel>
+}
 <garage-panel id="onde-encontrar" heading="Onde encontrar">
   <div class="locations with-map">
     <div>
@@ -52,33 +85,10 @@
           Revelar locais com spoilers
         </button>
       }
-      @if (layers().length > 1) {
-        <label
-          >Dados do mapa
-          <select
-            #layerSelect
-            [value]="layer()?.id"
-            (change)="selection.set(layerSelect.value)"
-          >
-            @for (l of layers(); track l.id) {
-              <option [value]="l.id">{{ l.label }}</option>
-            }
-          </select>
-        </label>
-      }
-      @if (layer(); as current) {
-        @if (current.id !== 'reports') {
-          <h3>{{ current.label }}</h3>
-          <p>
-            {{
-              current.kind === 'photos'
-                ? 'Registros com imagem publicados na GTA Base, agrupados pela região indicada na fonte.'
-                : current.kind === 'parking'
-                  ? 'Posições de estacionamento atribuídas a esta versão na Gameta, agrupadas por quadrícula.'
-                  : 'Locais de aparição registrados no mapa comunitário, agrupados por quadrícula.'
-            }}
-          </p>
-          @for (id of current.sourceIds; track id) {
+      @for (group of mapGroups(); track group.kind) {
+        @if (group.sourceIds.size) {
+          <h3>{{ group.label }}</h3>
+          @for (id of group.sourceIds; track id) {
             @if (sources().get(id); as s) {
               <small
                 ><a [href]="s.url">{{ s.title }}</a> · {{ s.checkedAt }}</small
@@ -86,10 +96,11 @@
             }
           }
         }
-      } @else {
+      }
+      @if (!points().length) {
         <p>
           {{
-            hasHiddenLocations()
+            hasHiddenLocations() && !revealed()
               ? 'Os locais desta ficha contêm spoilers.'
               : 'Ainda não há avistamentos com localização documentada para esta versão.'
           }}
@@ -97,50 +108,93 @@
       }
     </div>
     <figure>
-      <div class="map">
-        <img
-          src="/media/mapas/leonida.webp"
-          width="1800"
-          height="2465"
-          loading="lazy"
-          alt="Mapa oficial do estado de Leonida"
-        />
-        @for (p of points(); track p.id) {
-          <span
-            aria-hidden="true"
-            class="spot"
-            [style.left.%]="p.x"
-            [style.top.%]="p.y"
-            [style.width.%]="p.size"
-            [style.--heat-hue]="p.hue"
-            >{{ p.count }}</span
-          >
-        }
+      <div class="map-controls" role="group" aria-label="Zoom do mapa">
+        <button
+          type="button"
+          aria-label="Diminuir zoom"
+          [disabled]="zoom() === 100"
+          (click)="setZoom(zoom() - 50, viewport)"
+        >
+          −
+        </button>
+        <output aria-label="Zoom atual">{{ zoom() }}%</output>
+        <button
+          type="button"
+          aria-label="Aumentar zoom"
+          [disabled]="zoom() === maxZoom"
+          (click)="setZoom(zoom() + 50, viewport)"
+        >
+          +
+        </button>
+        <button
+          type="button"
+          [disabled]="zoom() === 100"
+          (click)="setZoom(100, viewport)"
+        >
+          Ver mapa inteiro
+        </button>
+      </div>
+      <div
+        #viewport
+        class="map-viewport"
+        role="region"
+        aria-label="Mapa de avistamentos"
+        [attr.tabindex]="zoom() > 100 ? 0 : null"
+        [class.zoomed]="zoom() > 100"
+        (pointerdown)="beginPan($event, viewport)"
+        (pointermove)="pan($event, viewport)"
+        (lostpointercapture)="drag = null"
+      >
+        <div class="map" [style.width.%]="zoom()">
+          <img
+            src="/media/mapas/leonida.webp"
+            width="1800"
+            height="2465"
+            loading="lazy"
+            draggable="false"
+            alt="Mapa oficial do estado de Leonida"
+          />
+          @for (p of points(); track p.id) {
+            <span
+              aria-hidden="true"
+              class="map-point"
+              [style.left.%]="p.x"
+              [style.top.%]="p.y"
+              [title]="p.label + ' · ' + p.summary"
+            >
+              @for (mark of p.marks; track mark.kind) {
+                <span
+                  class="spot"
+                  [attr.data-kind]="mark.kind"
+                  [style.width.cqw]="mark.size"
+                  >{{ mark.count }}</span
+                >
+              }
+            </span>
+          }
+        </div>
       </div>
       <figcaption>
         @if (points().length) {
-          <strong>{{
-            layer()?.kind === 'reports' || layer()?.kind === 'photos'
-              ? 'Aparições documentadas por região'
-              : 'Locais documentados por quadrícula'
-          }}</strong>
+          <ul class="map-legend" aria-label="Legenda do mapa">
+            @for (group of mapGroups(); track group.kind) {
+              <li>
+                <span
+                  class="swatch"
+                  [attr.data-kind]="group.kind"
+                  aria-hidden="true"
+                ></span
+                >{{ group.label }}
+              </li>
+            }
+          </ul>
           <p>
-            Manchas maiores indicam mais registros. As posições são aproximadas.
+            O número em cada mancha indica a quantidade de registros daquele
+            tipo na área. As posições são aproximadas.
           </p>
           <ng-template #counts>
             @for (p of points(); track p.id) {
-              <p>
-                {{ p.label }} · {{ p.count }}
-                {{
-                  layer()?.kind === 'reports' || layer()?.kind === 'photos'
-                    ? p.count === 1
-                      ? 'aparição'
-                      : 'aparições'
-                    : p.count === 1
-                      ? 'posição'
-                      : 'posições'
-                }}
-              </p>
+              <p>{{ p.label }} · {{ p.summary }}</p>
             }
           </ng-template>
           @if (points().length > 5) {
@@ -162,39 +216,6 @@
     </figure>
   </div>
 </garage-panel>
-@if (data().measurements?.length) {
-  <garage-panel id="desempenho" heading="Desempenho">
-    @for (group of measurementGroups(); track group[0].id) {
-      @let protocol = group[0];
-      <p>{{ protocol.origin }} · {{ protocol.setup }}</p>
-      <dl>
-        @for (m of group; track m.id) {
-          <div>
-            <dt>{{ m.metric }}</dt>
-            <dd>
-              <strong>{{ number.format(m.value) }} {{ m.unit }}</strong>
-            </dd>
-          </div>
-        }
-      </dl>
-      @if (protocol.testedAt) {
-        <small>Teste em {{ protocol.testedAt }}</small>
-      }
-      @for (id of protocol.sourceIds; track id) {
-        @if (sources().get(id); as s) {
-          <small>
-            @if (s.url) {
-              <a [href]="s.url">{{ s.title }}</a>
-            } @else {
-              {{ s.title }}
-            }
-            · {{ s.checkedAt }}</small
-          >
-        }
-      }
-    }
-  </garage-panel>
-}
 @if (data().attributes?.length) {
   <garage-panel heading="Ficha técnica">
     @for (a of data().attributes; track a.id) {

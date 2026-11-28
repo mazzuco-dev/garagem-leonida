@@ -116,28 +116,6 @@
 .story summary + p {
   margin-top: 0.5rem;
 }
-.tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin: 0 var(--gutter);
-  border-bottom: 1px solid var(--border);
-}
-.tabs a {
-  padding: 0.75rem 0.2rem;
-  min-height: 44px;
-  border-bottom: 2px solid transparent;
-  font-weight: 700;
-}
-.tabs a:first-child {
-  border-color: var(--primary);
-}
-:host:has(#visao-geral:target) .tabs a {
-  border-color: transparent;
-}
-:host:has(#visao-geral:target) .tabs a[href$='#visao-geral'] {
-  border-color: var(--primary);
-}
 .brand-vehicle-count {
   font:
     400 1rem 'DM Sans',

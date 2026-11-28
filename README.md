@@ -47,6 +47,24 @@ Para testar no celular conectado à mesma rede, defina `WEB_BIND=0.0.0.0` e `SIT
 
 [Docker Compose no Coolify](https://coolify.io/docs/applications/builds/docker-compose) · [PostgreSQL no Coolify](https://coolify.io/docs/databases/postgresql)
 
+## Anúncios do Google AdSense
+
+A web oferece anúncios automáticos. O build usa `ADSENSE_PUBLISHER_ID` para incluir a metatag de verificação nas páginas e publicar a autorização do Google em `/ads.txt`. O catálogo carrega o script de anúncios uma vez por documento, após renderizar o conteúdo. Deixe a variável vazia para desativar a integração.
+
+1. Cadastre o domínio público em **Sites** no AdSense. Copie o ID de editor da conta, no formato `pub-` seguido de 16 dígitos.
+2. No Coolify, defina `ADSENSE_PUBLISHER_ID` como variável de **build** e refaça o deploy. Com Compose, defina o valor no `.env` e execute `docker compose up -d --build web`.
+3. Confira o ID em `/ads.txt` no domínio publicado. Em **Sites**, escolha a verificação pela metatag ou pelo ads.txt e solicite a análise. [Conectar o site ao AdSense](https://support.google.com/adsense/answer/7584263?hl=pt-BR)
+4. Atualize a política de privacidade do site com os fornecedores de publicidade e as opções do visitante. Em **Privacidade e mensagens**, configure o consentimento aplicável ao público do site. [Divulgações de privacidade](https://support.google.com/adsense/answer/1348695?hl=pt-BR) · [Gestão de consentimento](https://support.google.com/adsense/answer/13554116?hl=pt-BR)
+5. Em **Anúncios**, edite o domínio, ative **Anúncios automáticos** e aplique as configurações. Os formatos e as posições são administrados pela conta. [Configurar anúncios automáticos](https://support.google.com/adsense/answer/9261307?hl=pt-BR)
+
+## Métricas de uso com Google Analytics 4
+
+No Coolify, configure a variável de build `GA4_MEASUREMENT_ID` com o ID do fluxo da Web da propriedade GA4 (formato `G-XXXXXXXXXX`) e refaça o deploy. No Compose, defina o ID no `.env` e execute `docker compose up -d --build web`. Com o campo vazio, as métricas e o aviso de consentimento ficam desativados.
+
+O visitante pode aceitar ou recusar as métricas. O navegador guarda a escolha e só carrega a tag do GA4 após o aceite. O botão **Preferências de métricas**, no rodapé, permite rever a decisão. Ao retirar o aceite, o site desativa a coleta e recarrega a página. A escolha se aplica apenas às métricas do catálogo. [Modo de consentimento básico do Google](https://developers.google.com/tag-platform/security/concepts/consent-mode?hl=pt-br)
+
+Para medir a navegação entre páginas do Angular, habilite as visualizações por mudança no histórico na medição otimizada do fluxo da Web. A tag do GA4 registra essas visualizações automaticamente. [Medição de aplicativos de página única](https://developers.google.com/analytics/devguides/collection/ga4/single-page-applications?hl=pt-br)
+
 ## Organização do workspace
 
 | Projeto Nx                   | Responsabilidade                                                      |
@@ -77,7 +95,7 @@ npm exec nx -- serve web
 
 ## Conteúdo e publicação
 
-Marcas, veículos, comparações e fontes são editados em [pilot.json](libs/catalog/domain/src/lib/pilot.json). Em `acquisitions`, cada avistamento independente tem um registro e suas fontes. Use `observedAtId` apenas quando essas fontes situarem o veículo na região. Relatos derivados da mesma captura entram no mesmo registro. As coordenadas de `mapLocations` são percentuais a partir do canto superior esquerdo do pôster integral da Rockstar. As fichas também apresentam levantamentos em `mapSurveys`. A camada de avistamentos com imagem conta registros da GTA Base por região. Os marcadores comunitários e as posições de estacionamento ficam em camadas próprias. Na compilação, marcadores espelhados pelo GTA Town e pelo Open GTA 6 Map usam uma única base por veículo. As coordenadas de estacionamento foram alinhadas com o pôster e agrupadas por quadrícula. Áreas de busca sem contagem documentada aparecem apenas no texto.
+Marcas, veículos, comparações e fontes são editados em [pilot.json](libs/catalog/domain/src/lib/pilot.json). Em `acquisitions`, cada avistamento independente tem um registro e suas fontes. Use `observedAtId` apenas quando essas fontes situarem o veículo na região. Relatos derivados da mesma captura entram no mesmo registro. As coordenadas de `mapLocations` são percentuais a partir do canto superior esquerdo do pôster integral da Rockstar. As fichas também apresentam levantamentos em `mapSurveys`. O mesmo mapa exibe os relatos, os avistamentos com imagem da GTA Base, os locais comunitários e as posições de estacionamento. Cada área apresenta a contagem por tipo de registro. Na compilação, marcadores espelhados pelo GTA Town e pelo Open GTA 6 Map usam uma única base por veículo. As coordenadas de estacionamento foram alinhadas com o pôster e agrupadas por quadrícula. Áreas de busca sem contagem documentada aparecem apenas no texto.
 
 As fichas creditam a fonte de cada levantamento. Os dados do [GTA Town](https://gtatown.com/creators/data) e do [Open GTA 6 Map](https://github.com/fbritoferreira/gta6) são distribuídos sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). O catálogo traduz os rótulos e agrega as posições por área. Indicadores do jogo preservam a escala publicada. Quando a fonte informa velocidade em mph, a ficha também apresenta a conversão arredondada em km/h.
 

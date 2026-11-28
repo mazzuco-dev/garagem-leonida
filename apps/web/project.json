@@ -6,15 +6,36 @@
   "sourceRoot": "apps/web/src",
   "tags": ["scope:web", "type:app"],
   "targets": {
+    "prepare-adsense": {
+      "command": "node tools/prepare-adsense.mjs",
+      "cache": true,
+      "inputs": [
+        "{workspaceRoot}/tools/prepare-adsense.mjs",
+        "{projectRoot}/src/index.html",
+        { "env": "GA4_MEASUREMENT_ID" },
+        { "env": "ADSENSE_PUBLISHER_ID" }
+      ],
+      "outputs": ["{workspaceRoot}/tmp/adsense"]
+    },
     "build": {
       "executor": "@angular/build:application",
+      "dependsOn": ["prepare-adsense", "^build"],
+      "inputs": [
+        "production",
+        "^production",
+        { "env": "GA4_MEASUREMENT_ID" },
+        { "env": "ADSENSE_PUBLISHER_ID" },
+        "{workspaceRoot}/tools/prepare-adsense.mjs"
+      ],
       "outputs": ["{options.outputPath}"],
       "defaultConfiguration": "production",
       "options": {
         "outputPath": "dist/apps/web",
+        "index": { "input": "tmp/adsense/index.html", "output": "index.html" },
         "browser": "apps/web/src/main.ts",
         "tsConfig": "apps/web/tsconfig.app.json",
         "assets": [
+          { "glob": "ads.txt", "input": "tmp/adsense", "output": "/" },
           {
             "glob": "**/*",
             "input": "apps/web/public"
@@ -54,6 +75,7 @@
       }
     },
     "serve": {
+      "dependsOn": ["prepare-adsense"],
       "continuous": true,
       "readyWhen": {
         "signal": true
