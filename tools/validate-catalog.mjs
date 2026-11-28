@@ -3,9 +3,7 @@ import assert from 'node:assert/strict';
 import Ajv from 'ajv';
 
 const catalog = JSON.parse(
-  readFileSync(
-    process.argv[2] ?? 'libs/catalog/domain/src/lib/pilot.json',
-  ),
+  readFileSync(process.argv[2] ?? 'libs/catalog/domain/src/lib/pilot.json'),
 );
 const schema = JSON.parse(
   readFileSync(new URL('./catalog.schema.json', import.meta.url)),
@@ -27,7 +25,9 @@ for (const [collection, records] of Object.entries(catalog)) {
 }
 const links = {
   brandId: 'brands',
+  observedAtId: 'mapLocations',
   vehicleId: 'vehicles',
+  locationId: 'mapLocations',
   vehicleAssetId: 'assets',
   variantOfId: 'vehicles',
   realModelId: 'realModels',
@@ -55,6 +55,14 @@ function checkLinks(owner, item) {
 }
 for (const { collection, record } of byId.values()) {
   checkLinks(record, record);
+  if (collection === 'mapSurveys') {
+    assert.equal(
+      new Set(record.cells.map((cell) => cell.locationId)).size,
+      record.cells.length,
+      'Quadrícula duplicada: ' + record.id,
+    );
+    for (const cell of record.cells) checkLinks(record, cell);
+  }
   if (collection === 'brands' && record.status === 'published') {
     assert(
       catalog.vehicles.some(

@@ -1,3 +1,4 @@
+import { VehicleEvidence } from './vehicle-evidence';
 import { Component, inject } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { Catalog, modelName, vehicleIndex } from '@garage/catalog/domain';
@@ -9,7 +10,13 @@ import {
 } from '@garage/catalog/ui';
 
 @Component({
-  imports: [CatalogPanel, CatalogPhoto, ComparisonGallery, VehicleGallery],
+  imports: [
+    VehicleEvidence,
+    CatalogPanel,
+    CatalogPhoto,
+    ComparisonGallery,
+    VehicleGallery,
+  ],
   templateUrl: './detail-page.html',
   styleUrl: './detail-page.css',
 })

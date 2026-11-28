@@ -28,7 +28,19 @@ assert(
   vehicleIntro?.includes('id="lore"') && vehicleIntro.includes('Jason Duval'),
 );
 assert(!vehicleIntro.includes('Lore no jogo'));
-assert(!vehicle.includes('class="tabs"'));
+assert(vehicle.includes('id="desempenho"') && vehicle.includes('4,7'));
+assert(
+  vehicle.includes('Key Lento') &&
+    vehicle.includes('/media/mapas/leonida.webp'),
+);
+const citrus = await page('/veiculos/vapid-citrus-ganado');
+assert(citrus.includes('2 aparições'));
+assert(citrus.includes('Citrus Ganado') && citrus.includes('id="desempenho"'));
+const cavalcade = await page('/veiculos/albany-cavalcade-xl');
+assert(
+  cavalcade.includes('Estacionamento') &&
+    cavalcade.includes('/media/mapas/leonida.webp'),
+);
 assert(vehicle.indexOf('id="comparacao"') < vehicle.indexOf('id="fontes"'));
 assert(vehicle.includes('href="/marcas/vapid#veiculos"'));
 assert(

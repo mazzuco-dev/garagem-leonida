@@ -58,6 +58,30 @@
     </div>
   </section>
   @if (vehiclePage && vehicle) {
+    <nav class="tabs" aria-label="Seções do veículo">
+      <a [href]="url + '#onde-encontrar'">Onde encontrar</a>
+      @if (data.measurements?.length) {
+        <a [href]="url + '#desempenho'">Desempenho</a>
+      }
+      @if (data.relatedVehicles?.length) {
+        <a [href]="url + '#variantes'">Variantes</a>
+      }
+      @if (comparisons.length) {
+        <a [href]="url + '#comparacao'">Inspirações</a>
+      }
+    </nav>
+    <div class="panels"><garage-vehicle-evidence [data]="data" /></div>
+    @if (data.relatedVehicles?.length) {
+      <div class="panels">
+        <garage-panel id="variantes" heading="Modelo e variantes">
+          @for (v of data.relatedVehicles; track v.slug) {
+            <p>
+              <a [href]="'/veiculos/' + v.slug">{{ v.name }}</a>
+            </p>
+          }
+        </garage-panel>
+      </div>
+    }
     @if (comparisons.length) {
       <div class="panels">
         <garage-panel id="comparacao" heading="Inspiração no mundo real">

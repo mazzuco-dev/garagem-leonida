@@ -24,6 +24,27 @@ export function publicCatalog(data: Catalog): Catalog {
   const realModels = data.realModels.filter((item) =>
     comparisons.some((c) => c.realModelId === item.id),
   );
+  const vehicleIds = new Set(vehicles.map((v) => v.id));
+  function evidence<
+    T extends { status: string; vehicleId: string; sourceIds: string[] },
+  >(rows?: T[]) {
+    return (rows ?? []).filter(
+      (r) =>
+        r.status === 'published' &&
+        vehicleIds.has(r.vehicleId) &&
+        r.sourceIds.length,
+    );
+  }
+  const measurements = evidence(data.measurements);
+  const mapSurveys = evidence(data.mapSurveys);
+  const acquisitions = evidence(data.acquisitions);
+  const attributes = evidence(data.attributes);
+  const observedLocations = new Set([
+    ...acquisitions.map((row) => row.observedAtId),
+    ...mapSurveys.flatMap((s) => s.cells.map((c) => c.locationId)),
+  ]);
+  const mapLocations =
+    data.mapLocations?.filter((loc) => observedLocations.has(loc.id)) ?? [];
   const usedAssets = new Set([
     ...brands.flatMap((b) => [b.heroAssetId, b.logoAssetId]),
     ...vehicles.flatMap((v) => v.assetIds),
@@ -34,6 +55,9 @@ export function publicCatalog(data: Catalog): Catalog {
   const usedSources = new Set([
     ...brands.flatMap((b) => b.sourceIds ?? []),
     ...assets.map((a) => a.sourceId),
+    ...[...measurements, ...acquisitions, ...attributes, ...mapSurveys].flatMap(
+      (row) => row.sourceIds,
+    ),
     ...vehicles.flatMap((v) => [...v.sourceIds, ...v.lore.sourceIds]),
     ...appearances.flatMap((a) => a.sourceIds),
     ...comparisons.flatMap((c) => [
@@ -43,6 +67,11 @@ export function publicCatalog(data: Catalog): Catalog {
   ]);
   return {
     version: data.version,
+    measurements,
+    acquisitions,
+    attributes,
+    mapLocations,
+    mapSurveys,
     brands,
     vehicles,
     appearances,
@@ -149,9 +178,26 @@ export function details(
       ? data.brands.find((b) => b.slug === slug)
       : undefined;
   if (!brand) return null;
-  return publicCatalog({
+  const page = publicCatalog({
     ...data,
+    ...(!vehicle && {
+      measurements: [],
+      acquisitions: [],
+      mapSurveys: [],
+      attributes: [],
+    }),
     brands: [brand],
     vehicles: vehicle ? [vehicle] : data.vehicles,
   });
+  if (vehicle) {
+    page.relatedVehicles = data.vehicles
+      .filter(
+        (v) =>
+          v.status === 'published' &&
+          v.sourceIds.length &&
+          (v.variantOfId === vehicle.id || v.id === vehicle.variantOfId),
+      )
+      .map(({ name, slug }) => ({ name, slug }));
+  }
+  return page;
 }

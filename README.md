@@ -20,7 +20,7 @@ Abra o [catálogo local](http://localhost:4010/). Para explorar o conteúdo, sig
 
 - Acesse o [diretório de marcas](http://localhost:4010/marcas) e selecione um fabricante para ver sua galeria.
 - Na [lista de veículos](http://localhost:4010/veiculos), busque por nome ou modelo real e filtre por marca e classe. A [busca por Ranchero na Vapid](http://localhost:4010/veiculos?q=Ranchero&marca=vapid) leva ao Ganado.
-- Abra a [ficha do Ganado](http://localhost:4010/veiculos/ganado) para consultar sua história, a comparação com o Ford Ranchero 1970 e as fontes.
+- Abra a [ficha do Ganado](http://localhost:4010/veiculos/ganado) para consultar os indicadores de desempenho, a ficha técnica e onde encontrar o veículo. O mapa oficial de Leonida reúne as aparições documentadas por região. Cada variante tem sua própria contagem.
 
 O Compose publica apenas a porta web. Para mudar a porta local, ajuste `WEB_PORT` e atualize `SITE_URL` no `.env`. Para encerrar os serviços e preservar o volume do banco, execute `docker compose down`.
 
@@ -77,7 +77,11 @@ npm exec nx -- serve web
 
 ## Conteúdo e publicação
 
-Marcas, veículos, comparações e fontes são editados em [pilot.json](libs/catalog/domain/src/lib/pilot.json). Para conferir o schema, as referências, as imagens e os estados de publicação após uma edição, execute `npm exec nx -- run catalog-domain:validate`.
+Marcas, veículos, comparações e fontes são editados em [pilot.json](libs/catalog/domain/src/lib/pilot.json). Em `acquisitions`, cada avistamento independente tem um registro e suas fontes. Use `observedAtId` apenas quando essas fontes situarem o veículo na região. Relatos derivados da mesma captura entram no mesmo registro. As coordenadas de `mapLocations` são percentuais a partir do canto superior esquerdo do pôster integral da Rockstar. As fichas também apresentam levantamentos em `mapSurveys`. A camada de avistamentos com imagem conta registros da GTA Base por região. Os marcadores comunitários e as posições de estacionamento ficam em camadas próprias. Na compilação, marcadores espelhados pelo GTA Town e pelo Open GTA 6 Map usam uma única base por veículo. As coordenadas de estacionamento foram alinhadas com o pôster e agrupadas por quadrícula. Áreas de busca sem contagem documentada aparecem apenas no texto.
+
+As fichas creditam a fonte de cada levantamento. Os dados do [GTA Town](https://gtatown.com/creators/data) e do [Open GTA 6 Map](https://github.com/fbritoferreira/gta6) são distribuídos sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). O catálogo traduz os rótulos e agrega as posições por área. Indicadores do jogo preservam a escala publicada. Quando a fonte informa velocidade em mph, a ficha também apresenta a conversão arredondada em km/h.
+
+Para conferir o schema, as referências, as imagens e os estados de publicação após uma edição, execute `npm exec nx -- run catalog-domain:validate`.
 
 O build pré-renderiza a entrada e as fichas publicadas. As listagens usam SSR por requisição para preservar filtros na URL. O navegador hidrata o HTML. A API guarda uma versão pública em JSONB por revisão de conteúdo, com inserção idempotente no início da aplicação. Publique web e API da mesma revisão.
 

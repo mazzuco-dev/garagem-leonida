@@ -1,0 +1,93 @@
+:host {
+  display: grid;
+  gap: 1.5rem;
+}
+.locations {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+}
+.with-map {
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 26rem);
+}
+article + article,
+dl > div + div {
+  border-top: 1px solid var(--border);
+  margin-top: 0.8rem;
+  padding-top: 0.8rem;
+}
+p,
+small {
+  margin-top: 0.35rem;
+}
+small {
+  display: block;
+  color: var(--muted);
+}
+a {
+  text-decoration: underline;
+}
+dl > div {
+  display: grid;
+  grid-template-columns: minmax(8rem, 26%) 1fr;
+  gap: 1rem;
+}
+dt,
+strong {
+  color: var(--accent);
+}
+figure {
+  margin: 0;
+}
+.map {
+  position: relative;
+  isolation: isolate;
+}
+.map img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.spot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  color: #25150a;
+  font-size: 0.8rem;
+  font-weight: 800;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    #fff7cc 17%,
+    hsl(var(--heat-hue) 100% 55%) 45%,
+    hsl(var(--heat-hue) 100% 48% / 0.55) 62%,
+    transparent 72%
+  );
+}
+.locations label,
+.locations select {
+  display: block;
+}
+.locations select,
+.locations button {
+  margin: 0.4rem 0 0.9rem;
+  padding: 0.55rem;
+  font: inherit;
+}
+figcaption details {
+  margin-block: 0.6rem;
+}
+figcaption {
+  padding-top: 0.7rem;
+}
+@media (max-width: 700px) {
+  .with-map,
+  dl > div {
+    grid-template-columns: 1fr;
+  }
+  dl > div {
+    gap: 0.25rem;
+  }
+}

@@ -1,0 +1,241 @@
+<garage-panel id="onde-encontrar" heading="Onde encontrar">
+  <div class="locations with-map">
+    <div>
+      @for (a of data().acquisitions; track a.id) {
+        <article>
+          <h3>{{ a.method }}</h3>
+          <ng-template #report>
+            <p>{{ a.summary }}</p>
+            @if (a.location) {
+              <p>{{ a.location }}</p>
+            }
+            @if (a.conditions) {
+              <p>{{ a.conditions }}</p>
+            }
+            @if (a.priceGtaDollars != null) {
+              <p>Preço · GTA$ {{ number.format(a.priceGtaDollars) }}</p>
+            }
+            <p>
+              {{
+                a.isObtainable === null
+                  ? 'Obtenção em verificação'
+                  : a.isObtainable
+                    ? 'Obtenção confirmada'
+                    : 'Indisponível para obtenção'
+              }}
+            </p>
+            <small>Verificado em {{ a.checkedAt }}</small>
+            @for (id of a.sourceIds; track id) {
+              @if (sources().get(id); as s) {
+                <small>
+                  @if (s.url) {
+                    <a [href]="s.url">{{ s.title }}</a>
+                  } @else {
+                    {{ s.title }}
+                  }
+                </small>
+              }
+            }
+          </ng-template>
+          @if (a.hasSpoiler) {
+            <details>
+              <summary>Ver detalhes com spoilers</summary>
+              <ng-container [ngTemplateOutlet]="report" />
+            </details>
+          } @else {
+            <ng-container [ngTemplateOutlet]="report" />
+          }
+        </article>
+      }
+      @if (hasHiddenLocations() && !revealed()) {
+        <button type="button" (click)="revealed.set(true)">
+          Revelar locais com spoilers
+        </button>
+      }
+      @if (layers().length > 1) {
+        <label
+          >Dados do mapa
+          <select
+            #layerSelect
+            [value]="layer()?.id"
+            (change)="selection.set(layerSelect.value)"
+          >
+            @for (l of layers(); track l.id) {
+              <option [value]="l.id">{{ l.label }}</option>
+            }
+          </select>
+        </label>
+      }
+      @if (layer(); as current) {
+        @if (current.id !== 'reports') {
+          <h3>{{ current.label }}</h3>
+          <p>
+            {{
+              current.kind === 'photos'
+                ? 'Registros com imagem publicados na GTA Base, agrupados pela região indicada na fonte.'
+                : current.kind === 'parking'
+                  ? 'Posições de estacionamento atribuídas a esta versão na Gameta, agrupadas por quadrícula.'
+                  : 'Locais de aparição registrados no mapa comunitário, agrupados por quadrícula.'
+            }}
+          </p>
+          @for (id of current.sourceIds; track id) {
+            @if (sources().get(id); as s) {
+              <small
+                ><a [href]="s.url">{{ s.title }}</a> · {{ s.checkedAt }}</small
+              >
+            }
+          }
+        }
+      } @else {
+        <p>
+          {{
+            hasHiddenLocations()
+              ? 'Os locais desta ficha contêm spoilers.'
+              : 'Ainda não há avistamentos com localização documentada para esta versão.'
+          }}
+        </p>
+      }
+    </div>
+    <figure>
+      <div class="map">
+        <img
+          src="/media/mapas/leonida.webp"
+          width="1800"
+          height="2465"
+          loading="lazy"
+          alt="Mapa oficial do estado de Leonida"
+        />
+        @for (p of points(); track p.id) {
+          <span
+            aria-hidden="true"
+            class="spot"
+            [style.left.%]="p.x"
+            [style.top.%]="p.y"
+            [style.width.%]="p.size"
+            [style.--heat-hue]="p.hue"
+            >{{ p.count }}</span
+          >
+        }
+      </div>
+      <figcaption>
+        @if (points().length) {
+          <strong>{{
+            layer()?.kind === 'reports' || layer()?.kind === 'photos'
+              ? 'Aparições documentadas por região'
+              : 'Locais documentados por quadrícula'
+          }}</strong>
+          <p>
+            Manchas maiores indicam mais registros. As posições são aproximadas.
+          </p>
+          <ng-template #counts>
+            @for (p of points(); track p.id) {
+              <p>
+                {{ p.label }} · {{ p.count }}
+                {{
+                  layer()?.kind === 'reports' || layer()?.kind === 'photos'
+                    ? p.count === 1
+                      ? 'aparição'
+                      : 'aparições'
+                    : p.count === 1
+                      ? 'posição'
+                      : 'posições'
+                }}
+              </p>
+            }
+          </ng-template>
+          @if (points().length > 5) {
+            <details>
+              <summary>Consultar as {{ points().length }} áreas</summary>
+              <ng-container [ngTemplateOutlet]="counts" />
+            </details>
+          } @else {
+            <ng-container [ngTemplateOutlet]="counts" />
+          }
+        }
+        <small
+          >Mapa ©
+          <a href="https://www.rockstargames.com/VI/media"
+            >Rockstar Games</a
+          ></small
+        >
+      </figcaption>
+    </figure>
+  </div>
+</garage-panel>
+@if (data().measurements?.length) {
+  <garage-panel id="desempenho" heading="Desempenho">
+    @for (group of measurementGroups(); track group[0].id) {
+      @let protocol = group[0];
+      <p>{{ protocol.origin }} · {{ protocol.setup }}</p>
+      <dl>
+        @for (m of group; track m.id) {
+          <div>
+            <dt>{{ m.metric }}</dt>
+            <dd>
+              <strong>{{ number.format(m.value) }} {{ m.unit }}</strong>
+            </dd>
+          </div>
+        }
+      </dl>
+      @if (protocol.testedAt) {
+        <small>Teste em {{ protocol.testedAt }}</small>
+      }
+      @for (id of protocol.sourceIds; track id) {
+        @if (sources().get(id); as s) {
+          <small>
+            @if (s.url) {
+              <a [href]="s.url">{{ s.title }}</a>
+            } @else {
+              {{ s.title }}
+            }
+            · {{ s.checkedAt }}</small
+          >
+        }
+      }
+    }
+  </garage-panel>
+}
+@if (data().attributes?.length) {
+  <garage-panel heading="Ficha técnica">
+    @for (a of data().attributes; track a.id) {
+      <dl>
+        @if (a.bodyStyle) {
+          <div>
+            <dt>Carroceria</dt>
+            <dd>{{ a.bodyStyle }}</dd>
+          </div>
+        }
+        @if (a.seats) {
+          <div>
+            <dt>Lugares</dt>
+            <dd>{{ a.seats }}</dd>
+          </div>
+        }
+        @if (a.drivetrain) {
+          <div>
+            <dt>Tração</dt>
+            <dd>{{ a.drivetrain }}</dd>
+          </div>
+        }
+        @if (a.customizationNotes) {
+          <div>
+            <dt>Personalização</dt>
+            <dd>{{ a.customizationNotes }}</dd>
+          </div>
+        }
+      </dl>
+      @for (id of a.sourceIds; track id) {
+        @if (sources().get(id); as s) {
+          <small>
+            @if (s.url) {
+              <a [href]="s.url">{{ s.title }}</a>
+            } @else {
+              {{ s.title }}
+            }
+            · {{ s.checkedAt }}</small
+          >
+        }
+      }
+    }
+  </garage-panel>
+}

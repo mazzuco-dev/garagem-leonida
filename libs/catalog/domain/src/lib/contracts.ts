@@ -33,7 +33,52 @@ export interface Asset {
   kind: string;
   sourceId?: string;
 }
+interface VehicleEvidence extends Publication {
+  vehicleId: string;
+  sourceIds: string[];
+}
+export interface Measurement extends VehicleEvidence {
+  metric: string;
+  value: number;
+  unit: string;
+  origin: string;
+  setup: string;
+  testedAt?: string;
+}
+export interface Acquisition extends VehicleEvidence {
+  method: string;
+  summary: string;
+  location?: string;
+  observedAtId?: string;
+  conditions?: string;
+  priceGtaDollars?: number;
+  isObtainable: boolean | null;
+  hasSpoiler: boolean;
+  checkedAt: string;
+}
+export interface VehicleAttributes extends VehicleEvidence {
+  seats?: number;
+  drivetrain?: string;
+  bodyStyle?: string;
+  customizationNotes?: string;
+}
+export interface MapLocation {
+  id: string;
+  label: string;
+  x: number;
+  y: number;
+}
+export interface MapSurvey extends VehicleEvidence {
+  kind: string;
+  cells: { locationId: string; count: number }[];
+}
 export interface Catalog {
+  mapSurveys?: MapSurvey[];
+  measurements?: Measurement[];
+  acquisitions?: Acquisition[];
+  attributes?: VehicleAttributes[];
+  mapLocations?: MapLocation[];
+  relatedVehicles?: Pick<Vehicle, 'name' | 'slug'>[];
   version: number;
   brands: Brand[];
   vehicles: Vehicle[];
