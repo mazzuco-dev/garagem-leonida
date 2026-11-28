@@ -2,7 +2,11 @@ import { Component, computed, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router } from '@angular/router';
 import { CatalogIndex } from '@garage/catalog/data-access-http';
-import { normalize, search } from '@garage/catalog/domain';
+import {
+  normalize,
+  performanceIndicators,
+  search,
+} from '@garage/catalog/domain';
 import { VehicleGallery, SearchBox } from '@garage/catalog/ui';
 
 @Component({
@@ -22,6 +26,19 @@ export class ListPage {
   readonly q = computed(() => this.params().get('q') ?? '');
   readonly marca = computed(() => this.params().get('marca') ?? '');
   readonly classe = computed(() => this.params().get('classe') ?? '');
+  readonly indicators = computed(() =>
+    performanceIndicators.map((indicator) => {
+      const raw = this.params().get(indicator.key)?.trim().replace(',', '.');
+      const value = raw ? Number(raw) : NaN;
+      return {
+        ...indicator,
+        minimum:
+          value >= 0 && value <= 10 && Number.isInteger(value * 10)
+            ? value
+            : null,
+      };
+    }),
+  );
   readonly classes = [...new Set(this.index.vehicles.map((v) => v.category))];
   readonly brands = computed(() =>
     this.index.brands.filter(
@@ -31,7 +48,17 @@ export class ListPage {
     ),
   );
   readonly vehicles = computed(() =>
-    search(this.index.vehicles, this.q(), this.marca(), this.classe()),
+    search(
+      this.index.vehicles,
+      this.q(),
+      this.marca(),
+      this.classe(),
+      this.kind === 'veiculos'
+        ? this.indicators().flatMap(({ key, minimum }) =>
+            minimum === null ? [] : [{ key, minimum }],
+          )
+        : [],
+    ),
   );
   filter(event: SubmitEvent) {
     event.preventDefault();

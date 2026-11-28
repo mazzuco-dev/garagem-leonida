@@ -19,7 +19,7 @@ docker compose up -d --build --wait
 Abra o [catálogo local](http://localhost:4010/). Para explorar o conteúdo, siga estes caminhos.
 
 - Acesse o [diretório de marcas](http://localhost:4010/marcas) e selecione um fabricante para ver sua galeria.
-- Na [lista de veículos](http://localhost:4010/veiculos), busque por nome ou modelo real e filtre por marca e classe. A [busca por Ranchero na Vapid](http://localhost:4010/veiculos?q=Ranchero&marca=vapid) leva ao Ganado.
+- Na [lista de veículos](http://localhost:4010/veiculos), busque por nome ou modelo real e combine marca, classe e notas mínimas de desempenho. Os cinco indicadores do jogo usam uma escala de 0 a 10. Cada filtro considera apenas os veículos com nota publicada naquele indicador. A [busca por Ranchero na Vapid](http://localhost:4010/veiculos?q=Ranchero&marca=vapid) leva ao Ganado.
 - Abra a [ficha do Ganado](http://localhost:4010/veiculos/ganado) para consultar os indicadores de desempenho, a ficha técnica e onde encontrar o veículo. O mapa oficial de Leonida reúne as aparições documentadas por região. Cada variante tem sua própria contagem.
 
 O Compose publica apenas a porta web. Para mudar a porta local, ajuste `WEB_PORT` e atualize `SITE_URL` no `.env`. Para encerrar os serviços e preservar o volume do banco, execute `docker compose down`.

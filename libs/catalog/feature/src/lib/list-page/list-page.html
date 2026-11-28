@@ -61,6 +61,26 @@
               }
             </select></label
           >
+          <fieldset class="performance-filters">
+            <legend>Desempenho · nota mínima de 0 a 10</legend>
+            <div>
+              @for (indicator of indicators(); track indicator.key) {
+                <label>
+                  {{ indicator.label }}
+                  <input
+                    type="number"
+                    min="0"
+                    max="10"
+                    step="0.1"
+                    inputmode="decimal"
+                    [name]="indicator.key"
+                    [value]="indicator.minimum ?? ''"
+                    placeholder="Qualquer"
+                  />
+                </label>
+              }
+            </div>
+          </fieldset>
         }
         <button class="action">Filtrar</button
         ><a [href]="'/' + kind">Limpar filtros</a>

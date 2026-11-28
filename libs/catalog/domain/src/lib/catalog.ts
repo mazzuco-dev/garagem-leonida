@@ -98,7 +98,31 @@ export function modelName(model: Catalog['realModels'][number]) {
   return [model.make, model.name, model.year].filter(Boolean).join(' ');
 }
 
+export const performanceIndicators = [
+  { key: 'velocidade', label: 'Velocidade' },
+  { key: 'aceleracao', label: 'Aceleração' },
+  { key: 'asfalto', label: 'Controle no asfalto' },
+  { key: 'fora-de-estrada', label: 'Controle fora de estrada' },
+  { key: 'resistencia', label: 'Resistência' },
+] as const;
+type IndicatorKey = (typeof performanceIndicators)[number]['key'];
+type PerformanceScores = Partial<Record<IndicatorKey, number>>;
+
 export function vehicleIndex(data: Catalog) {
+  const scores = new Map<string, PerformanceScores>();
+  for (const row of data.measurements ?? []) {
+    if (row.origin !== 'Indicador do jogo' || row.unit !== '/10') continue;
+    const indicator = performanceIndicators.find(
+      (item) => item.label === row.metric,
+    );
+    if (!indicator) continue;
+    const vehicleScores = scores.get(row.vehicleId) ?? {};
+    vehicleScores[indicator.key] = Math.max(
+      vehicleScores[indicator.key] ?? row.value,
+      row.value,
+    );
+    scores.set(row.vehicleId, vehicleScores);
+  }
   return data.vehicles.map((v) => {
     const brand = data.brands.find((b) => b.id === v.brandId)!;
     const refs = data.comparisons
@@ -110,6 +134,7 @@ export function vehicleIndex(data: Catalog) {
       name: v.name,
       aliases: v.aliases,
       category: v.class,
+      performance: scores.get(v.id),
       brand: brand.name,
       brandSlug: brand.slug,
       photo: data.assets.find((a) => a.id === v.assetIds[0]),
@@ -134,6 +159,7 @@ export function search(
   q: string,
   brand: string,
   category: string,
+  minimums: ReadonlyArray<{ key: IndicatorKey; minimum: number }> = [],
 ) {
   const term = normalize(q);
   const rank = (s: string) => {
@@ -144,7 +170,11 @@ export function search(
     .filter(
       (v) =>
         (!brand || v.brandSlug === brand) &&
-        (!category || v.category === category),
+        (!category || v.category === category) &&
+        minimums.every(({ key, minimum }) => {
+          const score = v.performance?.[key];
+          return score !== undefined && score >= minimum;
+        }),
     )
     .map((v) => ({
       ...v,

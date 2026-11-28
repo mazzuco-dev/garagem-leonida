@@ -76,6 +76,16 @@ for (const q of ['Ganado', 'Ranchero']) {
   const results = await page('/veiculos?q=' + q + '&marca=vapid');
   assert(results.includes('href="/veiculos/ganado"'));
 }
+const ganadoFilters = '/veiculos?q=Ranchero&marca=vapid&velocidade=4.7';
+assert(
+  (await page(ganadoFilters + '&aceleracao=5.3')).includes('href="/veiculos/ganado"'),
+);
+assert(
+  !(await page(ganadoFilters + '&aceleracao=5.4')).includes('href="/veiculos/ganado"'),
+);
+assert(
+  (await page('/veiculos?velocidade=0&q=Golfer&marca=vapid')).includes('Nenhum veículo encontrado'),
+);
 assert(
   (await page('/veiculos?q=Ranchero&classe=Inexistente')).includes(
     'Nenhum veículo encontrado',
